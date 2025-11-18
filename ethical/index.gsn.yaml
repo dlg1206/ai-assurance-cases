@@ -1,0 +1,290 @@
+G_0:
+  text: The Model is Ethical.
+  supportedBy: [ S_0 ]
+  horizontalIndex:
+    absolute: last
+
+S_0:
+  text: Argument by decomposition into core ethical principles.
+  supportedBy: [ G_1, G_2, G_3 ]
+
+# Model Training
+G_1:
+  text: Model is trained ethically
+  supportedBy: [ S_1 ]
+
+S_1:
+  text: Argument by demonstrating all aspects of training are ethical.
+  supportedBy: [ G_1.1, G_1.2, G_1.3 ]
+
+G_1.1:
+  text: Data is sourced ethically
+  supportedBy: [ S_1.1 ]
+
+S_1.1:
+  text: Argument by demonstrating responsible data acquisition, documentation, and consent.
+  inContextOf: [ C_1.1 ]
+  supportedBy: [ G_1.1.1, G_1.1.2, G_1.1.3 ]
+
+C_1.1:
+  text: Organizational data governance policies.
+
+G_1.1.1:
+  text: Data provenance is verified
+  supportedBy: [ Sn_1.1.1 ]
+
+Sn_1.1.1:
+  text: Evidence of data audits and datasheets.
+
+G_1.1.2:
+  text: Data collection complies with legal and ethical standards
+  supportedBy: [ Sn_1.1.2 ]
+
+Sn_1.1.2:
+  text: Data licensing and consent documentation.
+
+G_1.1.3:
+  text: Data labeling processes are fair and transparent
+  undeveloped: true
+
+G_1.2:
+  text: The model has an acceptable amount of bias
+  supportedBy: [ S_1.2 ]
+
+S_1.2:
+  text: Argument by demonstrating bias identification, mitigation, and monitoring.
+  inContextOf: [ C_1.2 ]
+  supportedBy: [ G_1.2.1, G_1.2.2 ]
+
+C_1.2:
+  text: Defined fairness requirements and protected groups
+
+G_1.2.1:
+  text: Bias is measured using appropriate metrics
+  supportedBy: [ Sn_1.2.1 ]
+
+Sn_1.2.1:
+  text: Bias evaluation reports.
+
+G_1.2.2:
+  text: Bias mitigation techniques are applied and validated
+  supportedBy: [ Sn_1.2.2 ]
+
+Sn_1.2.2:
+  text: Fairness policy and acceptance criteria.
+
+G_1.3:
+  text: The model has sufficient human oversight during training
+  supportedBy: [ S_1.3 ]
+
+S_1.3:
+  text: Argument by demonstrating sufficient human oversight during training
+  supportedBy: [ G_1.3.1, G_1.3.2 ]
+
+G_1.3.1:
+  text: The development process followed responsible governance and documentation practices
+  supportedBy: [ S_1.3.1 ]
+
+S_1.3.1:
+  text: Argument by demonstrating transparent lifecycle documentation.
+  inContextOf: [ C_1.3.1 ]
+  supportedBy: [ G_1.3.1.1, G_1.3.1.2, G_1.3.1.3 ]
+
+C_1.3.1:
+  text: Organizational ML governance framework.
+
+G_1.3.1.1:
+  text: Design decisions are documented and justified
+  undeveloped: true
+
+G_1.3.1.2:
+  text: Versioning and lineage are tracked
+  undeveloped: true
+
+G_1.3.1.3:
+  text: Ethical reviews and approvals were conducted
+  supportedBy: [ Sn_1.3.1.3 ]
+
+Sn_1.3.1.3:
+  text: Model documentation, model cards, version logs.
+
+G_1.3.2:
+  text: Stakeholder impacts and inclusiveness have been considered
+  supportedBy: [ S_1.3.2 ]
+
+S_1.3.2:
+  text: Argument by demonstrating participatory design and impact assessment.
+  inContextOf: [ C_1.3.2 ]
+  supportedBy: [ G_1.3.2.1, G_1.3.2.2, G_1.3.2.3 ]
+
+C_1.3.2:
+  text: Identified stakeholder groups
+
+G_1.3.2.1:
+  text: Stakeholder concerns were incorporated into design
+  undeveloped: true
+
+G_1.3.2.2:
+  text: System is accessible and inclusive for relevant users
+  undeveloped: true
+
+G_1.3.2.3:
+  text: Societal impacts were evaluated
+  supportedBy: [ Sn_1.3.2.3 ]
+
+Sn_1.3.2.3:
+  text: Stakeholder feedback reports and accessibility assessments
+
+# Model Transparency
+G_2:
+  text: The model is sufficiently explainable
+  supportedBy: [ S_2 ]
+
+S_2:
+  text: Argument by demonstrating explainability for intended users and use cases
+  inContextOf: [ C_2 ]
+  supportedBy: [ G_2.1, G_2.2, G_2.3, G_2.4 ]
+
+C_2:
+  text: Explainability requirements and stakeholder personas
+
+G_2.1:
+  text: The model adheres to the Explanation principle
+  inContextOf: [ C_2.1 ]
+  undeveloped: true
+
+C_2.1:
+  text: A system delivers or contains accompanying evidence or reason(s) for outputs and/or processes
+
+G_2.2:
+  text: The model adheres to the Meaningful principle
+  inContextOf: [ C_2.2 ]
+  undeveloped: true
+
+C_2.2:
+  text: A system provides explanations that are understandable to the intended consumer(s)
+
+G_2.3:
+  text: The model adheres to the Explanation Accuracy principle
+  inContextOf: [ C_2.3 ]
+  undeveloped: true
+
+C_2.3:
+  text: An explanation correctly reflects the reason for generating the output and/or accurately reflects the system’s process
+
+G_2.4:
+  text: The model adheres to the Knowledge Limits principle
+  inContextOf: [ C_2.4 ]
+  undeveloped: true
+
+C_2.4:
+  text: A system only operates under conditions for which it was designed and when it reaches sufficient confidence in its output
+
+# Model Operation
+G_3:
+  text: The model operates in an ethical manner
+  supportedBy: [ S_3 ]
+
+S_3:
+  text: Argument by demonstrating all aspects of operation are ethical
+  supportedBy: [ G_3.1, G_3.2, G_3.3, G_3.4 ]
+
+G_3.1:
+  text: The model operates safely and avoids unacceptable harm
+  supportedBy: [ S_3.1 ]
+
+S_3.1:
+  text: Argument by demonstrating robustness, hazard analysis, and risk controls
+  inContextOf: [ C_3.1 ]
+  supportedBy: [ G_3.1.1, G_3.1.2, G_3.1.3, G_3.1.4 ]
+
+C_3.1:
+  text: Defined risk thresholds and hazard models
+
+G_3.1.1:
+  text: Model is robust under perturbations and edge conditions
+  undeveloped: true
+
+G_3.1.2:
+  text: Harmful outputs are detected and constrained
+  undeveloped: true
+
+G_3.1.3:
+  text: Incident response and rollback processes are defined
+  undeveloped: true
+
+G_3.1.4:
+  text: Post-deployment monitoring is in place for drift-related bias
+  undeveloped: true
+
+G_3.2:
+  text: The model is appropriate for its intended use and context
+  supportedBy: [ S_3.2 ]
+
+S_3.2:
+  text: Argument by demonstrating contextual integrity and suitability
+  inContextOf: [ C_3.2 ]
+  supportedBy: [ G_3.2.1, G_3.2.2, G_3.2.3 ]
+
+C_3.2:
+  text: Intended use definition and misuse analysis
+
+G_3.2.1:
+  text: The use case is ethically and socially justified
+  undeveloped: true
+
+G_3.2.2:
+  text: Safeguards exist to prevent foreseeable misuse
+  undeveloped: true
+
+G_3.2.3:
+  text: Model outputs remain acceptable within operational context
+  undeveloped: true
+
+G_3.3:
+  text: The model respects privacy and data protection requirements
+  supportedBy: [ S_3.3 ]
+
+S_3.3:
+  text: Argument by demonstrating compliance with privacy principles and technical safeguards
+  inContextOf: [ C_3.3 ]
+  supportedBy: [ G_3.3.1, G_3.3.2, G_3.3.3 ]
+
+C_3.3:
+  text: Applicable privacy regulations
+
+G_3.3.1:
+  text: Personal data is minimized and properly protected
+  undeveloped: true
+
+G_3.3.2:
+  text: Reidentification risk is assessed and minimized
+  undeveloped: true
+
+G_3.3.3:
+  text: User data rights are supported
+  undeveloped: true
+
+G_3.4:
+  text: The model is subject to accountability and human oversight
+  supportedBy: [ S_3.4 ]
+
+S_3.4:
+  text: Argument by demonstrating responsible governance and qualified oversight
+  inContextOf: [ C_3.4 ]
+  supportedBy: [ G_3.4.1, G_3.4.2, G_3.4.3 ]
+
+C_3.4:
+  text: Defined human-in-the-loop or human-on-the-loop policy
+
+G_3.4.1:
+  text: Responsibilities for decisions and failures are clearly assigned
+  undeveloped: true
+
+G_3.4.2:
+  text: Human oversight is effective and meaningful
+  undeveloped: true
+
+G_3.4.3:
+  text: System operates with adequate auditability and logging
+  undeveloped: true

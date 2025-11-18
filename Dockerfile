@@ -16,5 +16,3 @@ COPY --from=build /tmp/target/release/gsn2x /usr/local/bin
 WORKDIR /gsn2x
 USER gsn2x
 ENTRYPOINT ["gsn2x"]
-CMD ["-h"]
-

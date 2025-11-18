@@ -20,3 +20,13 @@ docker run --rm -v "$(pwd):/gsn2x" gsn2x <your-gsn-file.yaml>
 ```
 
 See https://jonasthewolf.github.io/gsn2x for advanced usage
+
+## Assurance Cases
+
+### Ethical
+
+<img src="ethical/svg/index.gsn.svg" alt="ethical gsn assurance cases">
+
+```bash
+docker run --rm -v "$(pwd)/ethical:/gsn2x" gsn2x --wrap=20 --output-dir=svg
+```
