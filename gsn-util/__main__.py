@@ -1,5 +1,6 @@
 from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal
+from xml.dom import minidom
 
 import cairosvg
 import yaml
@@ -9,7 +10,7 @@ from node import ComplexGSNNode, create_node, GSNNode, Goal
 """
 File: __main__.py
 
-Description: Convert a GSN text-based notation to gsn2x syntax for a graphically representation
+Description: Util scripts for converting GSN text-based notation to gsn2x syntax for a graphically representation
 
 @author Derek Garcia
 """
@@ -18,6 +19,7 @@ PROG_NAME = "gsn-util"
 DEFAULT_GSN2X_YAML = "index.gsn.yaml"
 DEFAULT_GSN2X_PNG = "index.gsn.png"
 DEFAULT_GSN2X_BACKGROUND = "#FFFFFF"
+GSN2X_SVG_BACKGROUND_TAG = "background-rect"
 
 
 def _current_depth(line: str) -> int:
@@ -172,6 +174,41 @@ def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> Non
         yaml.dump(gsn_dict, f, sort_keys=True)
 
 
+def set_svg_background(svg_file_path: str, svg_output_path: str, color: str) -> None:
+    """
+    Set the background color of a svg file
+
+    :param svg_file_path: Path to svg file
+    :param svg_output_path: Path to save svg file to
+    :param color: Hex Background color to set
+    """
+    doc = minidom.parse(svg_file_path)
+    svg = doc.getElementsByTagName("svg")[0]
+
+    # Try to find the existing background rect by id
+    existing_rect = None
+    for rect in svg.getElementsByTagName("rect"):
+        if rect.getAttribute("id") == GSN2X_SVG_BACKGROUND_TAG:
+            existing_rect = rect
+            break
+
+    if existing_rect:
+        # Update the fill color
+        existing_rect.setAttribute("fill", color)
+    else:
+        # Create a new rect with the custom id
+        rect = doc.createElement("rect")
+        rect.setAttribute("id", GSN2X_SVG_BACKGROUND_TAG)
+        rect.setAttribute("width", "100%")
+        rect.setAttribute("height", "100%")
+        rect.setAttribute("fill", color)
+        svg.insertBefore(rect, svg.firstChild)
+
+    # Write the modified SVG to file
+    with open(svg_output_path, "w", encoding="utf-8") as f:
+        f.write(doc.toxml())
+
+
 def svg_to_png(svg_file_path: str, png_output_path: str, color: str = None) -> None:
     """
     Set the SVG background color
@@ -215,30 +252,37 @@ def _create_parser() -> ArgumentParser:
                          help=f"Path to write gsn2x output file (Default: {DEFAULT_GSN2X_YAML})",
                          default=DEFAULT_GSN2X_YAML
                          )
+    # shared args
+    svg_in_args = {'metavar': "<gsn-svg-file>", 'type': str, 'help': "Path to GSN svg file"}
+    hex_code_args = {'metavar': "<hex-code>",
+                     'type': str, 'nargs': "?",
+                     'help': f"Optional hex code of background color (Default if flag: {DEFAULT_GSN2X_BACKGROUND})",
+                     'const': DEFAULT_GSN2X_BACKGROUND,
+                     'default': None}
 
+    # set-background command
+    set_background = commands.add_parser('set-background',
+                                         help="Set the background color of the SVG file",
+                                         description="Set the background color of the SVG file")
+    set_background.add_argument('gsn_svg_file', **svg_in_args)
+    set_background.add_argument('-o', '--svg-outfile',
+                                metavar="<svg-outfile>",
+                                type=str,
+                                help=f"Path to write png output file. Will update in place if no output provided"
+                                )
+    set_background.add_argument('-c', '--hex-code', **hex_code_args, required=True)
     # to-png command
     to_png = commands.add_parser('to-png',
-                                 help="Convert SVG file to png",
-                                 description="Convert SVG file to png")
-    to_png.add_argument('gsn_svg_file',
-                        metavar="<gsn-svg-file>",
-                        type=str,
-                        help="Path to GSN svg file"
-                        )
+                                 help="Convert SVG file to PNG",
+                                 description="Convert SVG file to PNG")
+    to_png.add_argument('gsn_svg_file', **svg_in_args)
     to_png.add_argument('-o', '--png-outfile',
                         metavar="<png-outfile>",
                         type=str,
                         help=f"Path to write png output file (Default: {DEFAULT_GSN2X_PNG})",
                         default=DEFAULT_GSN2X_PNG
                         )
-    to_png.add_argument('-c', '--hex-code',
-                        metavar="<hex-code>",
-                        type=str,
-                        nargs="?",
-                        help=f"Optional hex code of background color (Default if flag: {DEFAULT_GSN2X_BACKGROUND})",
-                        const=DEFAULT_GSN2X_BACKGROUND,
-                        default=None
-                        )
+    to_png.add_argument('-c', '--hex-code', **hex_code_args)
 
     return parser
 
@@ -251,6 +295,10 @@ def main() -> None:
     match args.command:
         case 'to-yaml':
             text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
+        case 'set-background':
+            set_svg_background(args.gsn_svg_file,
+                               args.svg_outfile
+                               if args.svg_outfile else args.gsn_svg_file, args.hex_code)
         case 'to-png':
             svg_to_png(args.gsn_svg_file, args.png_outfile, args.hex_code)
 
