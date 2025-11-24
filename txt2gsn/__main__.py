@@ -1,7 +1,9 @@
 import sys
-from typing import List
+from typing import List, Dict, Any, Literal
 
-from txt2gsn.node import Goal, ComplexGSNNode, create_node
+import yaml
+
+from node import ComplexGSNNode, create_node, GSNNode, Goal
 
 """
 File: __main__.py
@@ -23,7 +25,7 @@ def _current_depth(line: str) -> int:
     return len(line) - len(line.lstrip('\t'))
 
 
-def _parse_gsn_block(lines: List[str], depth=0) -> List[Goal]:
+def _parse_gsn_block(lines: List[str], depth: int = 0) -> List[ComplexGSNNode]:
     """
     Parse the current depth of a text-based GSN file
 
@@ -38,6 +40,7 @@ def _parse_gsn_block(lines: List[str], depth=0) -> List[Goal]:
         # skip empty lines or comments
         if not line.strip() or line.strip().startswith('#'):
             continue
+        line = line.replace(4 * ' ', '\t')  # ensure tabs
 
         current_depth = _current_depth(line)
         # reset if going up or down
@@ -75,18 +78,96 @@ def _parse_gsn_block(lines: List[str], depth=0) -> List[Goal]:
     return goals
 
 
-def main(gsn_outline_file_path: str) -> None:
+def _to_gsn2x_dict(nodes: List[GSNNode],
+                   gsn2x_prefix: str = "",
+                   gsn2x_id: int = 0,
+                   gsn2x_id_map: Dict[GSNNode, str] = None) -> Dict[str, Any]:
+    """
+    Convert the GSN Data structure into gsn2x notation
+    gsn2x_id = 0 is special main goal
+
+    :param nodes: List of GSN nodes
+    :param gsn2x_prefix: Optional numbering prefix (Default: "")
+    :param gsn2x_id: Optional id of current node (Default: 0)
+    :param gsn2x_id_map: Optional ID map to use existing node if it exists (Default: None)
+    :return: Dict of gsn2x objects and mapped claims
+    """
+    # init data structures
+    gsn2x_yaml = dict()
+    if not gsn2x_id_map:
+        gsn2x_id_map = dict()
+
+    for node in nodes:
+        # update map if new node
+        if node not in gsn2x_id_map:
+            gsn2x_id_map[node] = f"{node.gsn2x_tag}_{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id}"
+
+        parent_body: Dict[str, Any] = {'text': node.text}  # all nodes have text
+        # update subfields if complex
+        if isinstance(node, ComplexGSNNode):
+            def __add_subfield(subnodes: List[GSNNode], subnodes_key: Literal['inContextOf', 'supportedBy'], prefix,
+                               gid: int = 1) -> None:
+                """
+                Util subfunction that recursive parses a list of subnodes
+
+                :param subnodes: List of subnodes to process
+                :param subnodes_key: gsn2x key to save subnodes
+                :param prefix: gsn2x numeric prefix to use for subnodes
+                :param gid: Optional id of the parent node (Default: 1)
+                """
+                # recursive parse subnodes
+                subfields_dict = _to_gsn2x_dict(subnodes, prefix, gid, gsn2x_id_map)
+                # add new nodes if any
+                gsn2x_yaml.update(subfields_dict)
+                # update parent body field
+                subnode_ids = [gsn2x_id_map[n] for n in subnodes]
+                parent_body[subnodes_key] = parent_body.get(subnodes_key, []) + subnode_ids
+
+            # add in context of nodes
+            if node.in_context_of:
+                __add_subfield(node.in_context_of, 'inContextOf', gsn2x_prefix, gsn2x_id)
+
+            # add supported by nodes
+            if node.supported_by:
+                __add_subfield(node.supported_by, 'supportedBy', gsn2x_prefix, gsn2x_id)
+
+            if node.subgoals:
+                gsn2x_sub_prefix = "" if not gsn2x_id else f"{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id}"
+                __add_subfield(node.subgoals, 'supportedBy', gsn2x_sub_prefix)
+
+            # missing supporting nodes
+            if not (node.supported_by or node.subgoals):
+                parent_body['undeveloped'] = True
+
+        # update main dict
+        gsn2x_yaml[gsn2x_id_map[node]] = parent_body
+        gsn2x_id += 1
+
+    return gsn2x_yaml
+
+
+def main(gsn_outline_file_path: str, gsn2x_yaml_output_path: str = "index.gsn.yaml") -> None:
     """
     Parse GSN text file into gsn2x yaml syntax
 
+
     :param gsn_outline_file_path: Path to GSN text file
+    :param gsn2x_yaml_output_path: Path to write converted gsn2x yaml (Default: index.gsn.yaml)
     """
     # load file
     with open(gsn_outline_file_path, 'r') as f:
         lines = f.readlines()
     # recursive parse the GSN file
-    data = _parse_gsn_block(lines)
+    gsn_data = _parse_gsn_block(lines)
+
+    # convert to gsn2x format and save to file
+    gsn_dict = _to_gsn2x_dict(gsn_data)
+    with open(gsn2x_yaml_output_path, "w") as f:
+        yaml.dump(gsn_dict, f, sort_keys=True)
 
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    if len(sys.argv) > 2:
+        main(sys.argv[1], sys.argv[2])
+    else:
+        main(sys.argv[1])

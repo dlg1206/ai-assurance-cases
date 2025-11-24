@@ -45,13 +45,23 @@ class GSNNode(abc.ABC):
     Generic GSN node
     """
 
-    def __init__(self, text: str):
+    def __init__(self, gsn2x_tag: str, text: str):
         """
         Create new node
 
+        :param gsn2x_tag: Identifier for gsn2x
         :param text: Text for node
         """
+        self._gsn2x_tag = gsn2x_tag
         self._text = text.strip()
+
+    @property
+    def gsn2x_tag(self) -> str:
+        return self._gsn2x_tag
+
+    @property
+    def text(self) -> str:
+        return self._text
 
     def __hash__(self):
         """
@@ -71,18 +81,21 @@ class ComplexGSNNode(GSNNode):
     Complex node with supporting / context
     """
 
-    def __init__(self, text: str):
+    def __init__(self, gsn2x_tag: str, text: str):
         """
         Create new complex node
 
+        :param gsn2x_tag: Identifier for gsn2x
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__(gsn2x_tag, text)
         # https://jonasthewolf.github.io/gsn2x/yaml_syntax.html#attributes
-        self._supported_by: List[Union["Goal", "Strategy", "Solution"]] = []
+        self._supported_by: List[Union["Strategy", "Solution"]] = []
         self._in_context_of: List[Union["Justification", "Context", "Assumption"]] = []
+        # children
+        self._subgoals: List["Goal"] = []
 
-    def add_node(self, node: "GSNNode") -> None:
+    def add_node(self, node: GSNNode) -> None:
         """
         Generic add that adds the node to the correct association type
 
@@ -90,21 +103,28 @@ class ComplexGSNNode(GSNNode):
         :raises TypeError: Attempt to add and invalid node type
         """
         # supportedBy types
-        if isinstance(node, (Goal, Strategy, Solution)):
+        if isinstance(node, (Strategy, Solution)):
             self._supported_by.append(node)
         # inContextOf types
         elif isinstance(node, (Justification, Context, Assumption)):
             self._in_context_of.append(node)
+        # sub goals / claim
+        elif isinstance(node, Goal):
+            self.subgoals.append(node)
         else:
             raise TypeError(f"Unsupported node type: {type(node).__name__}")
 
     @property
-    def supported_by(self) -> List[Union["Goal", "Strategy", "Solution"]]:
+    def supported_by(self) -> List[Union["Strategy", "Solution"]]:
         return self._supported_by
 
     @property
     def in_context_of(self) -> List[Union["Justification", "Context", "Assumption"]]:
         return self._in_context_of
+
+    @property
+    def subgoals(self) -> List["Goal"]:
+        return self._subgoals
 
 
 #
@@ -124,7 +144,7 @@ class Goal(ComplexGSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('G', text)
 
 
 class Strategy(ComplexGSNNode):
@@ -140,7 +160,7 @@ class Strategy(ComplexGSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('S', text)
 
 
 class Context(GSNNode):
@@ -156,7 +176,7 @@ class Context(GSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('C', text)
 
 
 class Justification(GSNNode):
@@ -172,7 +192,7 @@ class Justification(GSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('J', text)
 
 
 class Assumption(GSNNode):
@@ -188,7 +208,7 @@ class Assumption(GSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('A', text)
 
 
 class Solution(GSNNode):
@@ -204,7 +224,7 @@ class Solution(GSNNode):
 
         :param text: Text for node
         """
-        super().__init__(text)
+        super().__init__('Sn', text)
 
 
 def _create_node(key: str, text: str) -> GSNNode:
