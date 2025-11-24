@@ -1,6 +1,7 @@
 from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal
 
+import cairosvg
 import yaml
 
 from node import ComplexGSNNode, create_node, GSNNode, Goal
@@ -15,6 +16,8 @@ Description: Convert a GSN text-based notation to gsn2x syntax for a graphically
 
 PROG_NAME = "gsn-util"
 DEFAULT_GSN2X_YAML = "index.gsn.yaml"
+DEFAULT_GSN2X_PNG = "index.gsn.png"
+DEFAULT_GSN2X_BACKGROUND = "#FFFFFF"
 
 
 def _current_depth(line: str) -> int:
@@ -169,6 +172,20 @@ def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> Non
         yaml.dump(gsn_dict, f, sort_keys=True)
 
 
+def svg_to_png(svg_file_path: str, png_output_path: str, color: str = None) -> None:
+    """
+    Set the SVG background color
+
+    :param svg_file_path: Path to svg file
+    :param png_output_path: Path to save png file to
+    :param color: Hex Background color to set (Default: None)
+    """
+    params = {'url': svg_file_path, 'write_to': png_output_path}
+    if color:
+        params['background_color'] = color if color.startswith('#') else f"#{color}"
+    cairosvg.svg2png(**params)
+
+
 def _create_parser() -> ArgumentParser:
     """
    Create the Arg parser
@@ -199,6 +216,30 @@ def _create_parser() -> ArgumentParser:
                          default=DEFAULT_GSN2X_YAML
                          )
 
+    # to-png command
+    to_png = commands.add_parser('to-png',
+                                 help="Convert SVG file to png",
+                                 description="Convert SVG file to png")
+    to_png.add_argument('gsn_svg_file',
+                        metavar="<gsn-svg-file>",
+                        type=str,
+                        help="Path to GSN svg file"
+                        )
+    to_png.add_argument('-o', '--png-outfile',
+                        metavar="<png-outfile>",
+                        type=str,
+                        help=f"Path to write png output file (Default: {DEFAULT_GSN2X_PNG})",
+                        default=DEFAULT_GSN2X_PNG
+                        )
+    to_png.add_argument('-c', '--hex-code',
+                        metavar="<hex-code>",
+                        type=str,
+                        nargs="?",
+                        help=f"Optional hex code of background color (Default if flag: {DEFAULT_GSN2X_BACKGROUND})",
+                        const=DEFAULT_GSN2X_BACKGROUND,
+                        default=None
+                        )
+
     return parser
 
 
@@ -210,6 +251,8 @@ def main() -> None:
     match args.command:
         case 'to-yaml':
             text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
+        case 'to-png':
+            svg_to_png(args.gsn_svg_file, args.png_outfile, args.hex_code)
 
 
 if __name__ == '__main__':
