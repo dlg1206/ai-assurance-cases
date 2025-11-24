@@ -1,0 +1,92 @@
+Goal: The Model is Ethical.
+Strategy: Argument by decomposition into core ethical principles.
+
+	# Model Training
+	Goal: Model is trained ethically
+	Strategy: Argument by demonstrating all aspects of training are ethical
+
+		Goal: Data is sourced ethically.
+		Strategy: Argument by demonstrating responsible data acquisition, documentation, and consent.
+		Context: Organizational data governance policies.
+            Goal: Data provenance is verified.
+            Solution: Evidence of data audits and datasheets.
+            Goal: Data collection complies with legal and ethical standards.
+            Solution: Data licensing and consent documentation.
+            Goal: Data labeling processes are fair and transparent.
+
+		Goal: The model has an acceptable amount of bias.
+		Strategy: Argument by demonstrating bias identification, mitigation, and monitoring.
+		Context: Defined fairness requirements and protected groups.
+			Goal: Bias is measured using appropriate metrics.
+			Solution: Bias evaluation reports.
+			Goal: Bias mitigation techniques are applied and validated.
+			Solution: Fairness policy and acceptance criteria.
+
+
+		Goal: The model has sufficient human oversight during training
+		Strategy: Argument by demonstrating sufficient human oversight during training
+
+			Goal: The development process followed responsible governance and documentation practices.
+			Strategy: Argument by demonstrating transparent lifecycle documentation.
+			Context: Organizational ML governance framework.
+				Goal: Design decisions are documented and justified.
+				Goal: Versioning and lineage are tracked.
+				Goal: Ethical reviews and approvals were conducted.
+				Solution: Model documentation, model cards, version logs.
+
+			Goal: Stakeholder impacts and inclusiveness have been considered.
+			Strategy: Argument by demonstrating participatory design and impact assessment.
+			Context: Identified stakeholder groups.
+				Goal: Stakeholder concerns were incorporated into design.
+				Goal: System is accessible and inclusive for relevant users.
+				Goal: Societal impacts were evaluated.
+				Solution: Stakeholder feedback reports and accessibility assessments.
+
+	# Model Transparency
+	Goal: The model is sufficiently explainable.
+	Strategy: Argument by demonstrating explainability for intended users and use cases.
+	Context: Explainability requirements and stakeholder personas.
+		Goal: The model adheres to the Explanation principle
+		Context: A system delivers or contains accompanying evidence or reason(s) for outputs and/or processes.
+		Goal: The model adheres to the Meaningful principle
+		Context: A system provides explanations that are understandable to the intended consumer(s).
+		Goal: The model adheres to the Explanation Accuracy principle
+		Context: An explanation correctly reflects the reason for generating the output and/or accurately reflects the system’s process.
+		Goal: The model adheres to the Knowledge Limits principle
+		Context: A system only operates under conditions for which it was designed and when it reaches sufficient confidence in its output.
+
+	# Model Operation
+	Goal: Model is operates in an ethical manner
+	Strategy: Argument by demonstrating all aspects of operation are ethical
+
+		Goal: The model operates safely and avoids unacceptable harm.
+		Strategy: Argument by demonstrating robustness, hazard analysis, and risk controls.
+		Context: Defined risk thresholds and hazard models.
+			Goal: Model is robust under perturbations and edge conditions.
+			Goal: Harmful outputs are detected and constrained.
+			Goal: Incident response and rollback processes are defined.
+			Goal: Post-deployment monitoring is in place for drift-related bias.
+
+
+		Goal: The model is appropriate for its intended use and context.
+		Strategy: Argument by demonstrating contextual integrity and suitability.
+		Context: Intended use definition and misuse analysis.
+			Goal: The use case is ethically and socially justified.
+			Goal: Safeguards exist to prevent foreseeable misuse.
+			Goal: Model outputs remain acceptable within operational context.
+
+
+		Goal: The model respects privacy and data protection requirements.
+		Strategy: Argument by demonstrating compliance with privacy principles and technical safeguards.
+		Context: Applicable privacy regulations.
+			Goal: Personal data is minimized and properly protected.
+			Goal: Reidentification risk is assessed and minimized.
+			Goal: User data rights are supported.
+
+
+		Goal: The model is subject to accountability and human oversight.
+		Strategy: Argument by demonstrating responsible governance and qualified oversight.
+		Context: Defined human-in-the-loop or human-on-the-loop policy.
+			Goal: Responsibilities for decisions and failures are clearly assigned.
+			Goal: Human oversight is effective and meaningful.
+			Goal: System operates with adequate auditability and logging.

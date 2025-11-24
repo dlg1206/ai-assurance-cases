@@ -21,7 +21,7 @@ List of Evidence
 
    index_gsn_yaml
 
-6. Sn_1.3.2.3: Stakeholder feedback reports and accessibility assessments
+6. Sn_1.3.2.3: Stakeholder feedback reports and accessibility assessments.
 
    index_gsn_yaml
 
