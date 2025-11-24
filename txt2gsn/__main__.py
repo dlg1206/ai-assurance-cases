@@ -1,4 +1,4 @@
-import sys
+from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal
 
 import yaml
@@ -12,6 +12,9 @@ Description: Convert a GSN text-based notation to gsn2x syntax for a graphically
 
 @author Derek Garcia
 """
+
+PROG_NAME = "gsn-util"
+DEFAULT_GSN2X_YAML = "index.gsn.yaml"
 
 
 def _current_depth(line: str) -> int:
@@ -146,13 +149,13 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
     return gsn2x_yaml
 
 
-def main(gsn_outline_file_path: str, gsn2x_yaml_output_path: str = "index.gsn.yaml") -> None:
+def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> None:
     """
     Parse GSN text file into gsn2x yaml syntax
 
 
     :param gsn_outline_file_path: Path to GSN text file
-    :param gsn2x_yaml_output_path: Path to write converted gsn2x yaml (Default: index.gsn.yaml)
+    :param gsn2x_yaml_output_path: Path to write converted gsn2x yaml
     """
     # load file
     with open(gsn_outline_file_path, 'r') as f:
@@ -166,8 +169,48 @@ def main(gsn_outline_file_path: str, gsn2x_yaml_output_path: str = "index.gsn.ya
         yaml.dump(gsn_dict, f, sort_keys=True)
 
 
+def _create_parser() -> ArgumentParser:
+    """
+   Create the Arg parser
+
+   :return: Arg parser
+   """
+    parser = ArgumentParser(
+        prog=PROG_NAME,
+        description="Util scripts for generating Goal Structured Notation graphs"
+    )
+
+    # Create subparsers for different commands
+    commands = parser.add_subparsers(dest='command', required=True)
+
+    # to-yaml command
+    to_yaml = commands.add_parser('to-yaml',
+                                  help="Convert a text based GSN document to a valid gsn2x yaml file",
+                                  description="Convert a text based GSN document to a valid gsn2x yaml file")
+    to_yaml.add_argument('gsn_text_file',
+                         metavar="<gsn-text-file>",
+                         type=str,
+                         help="Path to GSN text file"
+                         )
+    to_yaml.add_argument('-o', '--gsn2x-outfile',
+                         metavar="<gsn2x-outfile>",
+                         type=str,
+                         help=f"Path to write gsn2x output file (Default: {DEFAULT_GSN2X_YAML})",
+                         default=DEFAULT_GSN2X_YAML
+                         )
+
+    return parser
+
+
+def main() -> None:
+    """
+    Parse initial arguments and execute commands
+    """
+    args = _create_parser().parse_args()
+    match args.command:
+        case 'to-yaml':
+            text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
+
+
 if __name__ == '__main__':
-    if len(sys.argv) > 2:
-        main(sys.argv[1], sys.argv[2])
-    else:
-        main(sys.argv[1])
+    main()
