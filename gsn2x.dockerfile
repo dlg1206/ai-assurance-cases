@@ -8,21 +8,11 @@ RUN git clone "$GSN2X_SRC" . && git checkout "v$GSN2X_VERSION"
 RUN cargo build --release
 
 # runtime
-FROM python:3.12-slim AS runtime
-# install prereqs
-RUN apt update && apt install -y --no-install-recommends libcairo2 && rm -rf /var/lib/apt/lists/*
-# setup gsn-util
-WORKDIR /gsn
-COPY pyproject.toml /gsn
-COPY gsn-util gsn_util
-RUN pip install --no-cache-dir --prefer-binary .
-# setup gsn2x
+FROM debian:trixie-slim AS runtime
 ARG GSN2X_VERSION=4.2.1
 ENV GSN2X_VERSION=$GSN2X_VERSION
+RUN useradd -M -s /usr/sbin/nologin gsn2x
 COPY --from=build /tmp/target/release/gsn2x /usr/local/bin
-
-RUN useradd -M -s /usr/sbin/nologin gsn-util
-USER gsn-util
 WORKDIR /gsn2x
-ENTRYPOINT ["gsn-util"]
-CMD ["-h"]
+USER gsn2x
+ENTRYPOINT ["gsn2x"]
