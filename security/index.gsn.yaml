@@ -1,0 +1,113 @@
+A_1.2:
+  text: Security policies for access control are up-to-date
+A_3:
+  text: Data encryption and anonymization mechanisms are correctly implemented
+C_1:
+  text: System exposes APIs and stores sensitive data and models
+C_2:
+  text: AI system processes sensitive data
+G_0:
+  supportedBy:
+  - S_0
+  text: The model is sufficiently secure
+G_1:
+  supportedBy:
+  - S_1
+  text: The model is used as intended
+G_1.1:
+  inContextOf:
+  - J_1.1
+  supportedBy:
+  - Sn_1.1
+  text: The model enforces authentication and authorization
+G_1.2:
+  inContextOf:
+  - A_1.2
+  - J_1.3
+  supportedBy:
+  - Sn_1.2
+  text: Input is sanitized before passed to model
+G_2:
+  supportedBy:
+  - S_2
+  text: Ensure data integrity and confidentiality
+G_2.1:
+  supportedBy:
+  - Sn_2.1
+  text: Maintain confidentiality of training data
+G_2.2:
+  supportedBy:
+  - Sn_2.2
+  text: Protect model parameters from theft or tampering
+G_2.3:
+  supportedBy:
+  - Sn_2.3
+  text: Ensure inference outputs do not leak sensitive data
+G_3:
+  supportedBy:
+  - S_3
+  text: The model is sufficiently secure against attacks
+G_3.1:
+  supportedBy:
+  - Sn_3.1
+  text: Ensure model is resilient to adversarial input attacks
+G_3.2:
+  supportedBy:
+  - Sn_3.2
+  - Sn_3.3
+  text: Ensure model is resilient to poisoning attacks
+G_3.3:
+  supportedBy:
+  - Sn_3.3
+  text: Ensure system is resilient to model inversion and extraction attacks
+J_1.1:
+  text: Unauthorized access could compromise data confidentiality, integrity, and
+    model performance
+J_1.3:
+  text: Unsanitized input can lead to unexpected behavior
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  - G_3
+  text: Decompose security assurance into access control, data protection, and robustness
+    against attacks
+S_1:
+  inContextOf:
+  - C_1
+  supportedBy:
+  - G_1.1
+  - G_1.2
+  text: Ensure access control, authentication, and monitoring mechanisms are implemented
+S_2:
+  inContextOf:
+  - C_2
+  - A_3
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  - G_2.3
+  text: Protect training data, model parameters, and inference outputs
+S_3:
+  supportedBy:
+  - G_3.1
+  - G_3.2
+  - G_3.3
+  text: Apply threat modeling, robustness testing, and continuous monitoring
+Sn_1.1:
+  text: Enforce role-based access control, token-based authentication, and API key
+    validation
+Sn_1.2:
+  text: Prevent user direct access to model
+Sn_2.1:
+  text: Encrypt training datasets and anonymize sensitive records
+Sn_2.2:
+  text: Store models securely with hash verification and access control
+Sn_2.3:
+  text: Implement differential privacy and monitor output logs
+Sn_3.1:
+  text: Perform adversarial testing and evaluate robustness metrics
+Sn_3.2:
+  text: Validate training data and monitor for anomalies
+Sn_3.3:
+  text: Implement query rate limiting, monitor API requests, and run attack simulations

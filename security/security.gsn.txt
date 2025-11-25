@@ -1,0 +1,45 @@
+Goal: The model is sufficiently secure
+Strategy: Decompose security assurance into access control, data protection, and robustness against attacks
+
+	Goal: The model is used as intended
+	Strategy: Ensure access control, authentication, and monitoring mechanisms are implemented
+	Context: System exposes APIs and stores sensitive data and models
+
+        Goal: The model enforces authentication and authorization
+		Justification: Unauthorized access could compromise data confidentiality, integrity, and model performance
+		Solution: Enforce role-based access control, token-based authentication, and API key validation
+
+        Goal: Input is sanitized before passed to model
+		Assumption: Security policies for access control are up-to-date
+		Justification: Unsanitized input can lead to unexpected behavior
+		Solution: Prevent user direct access to model
+
+
+
+    Goal: Ensure data integrity and confidentiality
+	Strategy: Protect training data, model parameters, and inference outputs
+	Context: AI system processes sensitive data
+	Assumption: Data encryption and anonymization mechanisms are correctly implemented
+
+        Goal: Maintain confidentiality of training data
+		Solution: Encrypt training datasets and anonymize sensitive records
+
+        Goal: Protect model parameters from theft or tampering
+		Solution: Store models securely with hash verification and access control
+
+        Goal: Ensure inference outputs do not leak sensitive data
+		Solution: Implement differential privacy and monitor output logs
+
+
+    Goal: The model is sufficiently secure against attacks
+	Strategy: Apply threat modeling, robustness testing, and continuous monitoring
+
+		Goal: Ensure model is resilient to adversarial input attacks
+		Solution: Perform adversarial testing and evaluate robustness metrics
+
+		Goal: Ensure model is resilient to poisoning attacks
+		Solution: Validate training data and monitor for anomalies
+		Solution: Ensure a chain of custody for the data
+
+		Goal: Ensure system is resilient to model inversion and extraction attacks
+		Solution: Implement query rate limiting, monitor API requests, and run attack simulations

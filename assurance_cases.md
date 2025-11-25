@@ -2,6 +2,14 @@
 
 Collection of AI-based assurance cases generated using [gsn2x](https://github.com/jonasthewolf/gsn)
 
+## Security
+
+<img src="security/svg/index.gsn.svg" alt="security gsn assurance cases">
+
+```bash
+docker run --rm -v "$(pwd)/security:/gsn2x" gsn-util txt2graph security.gsn.txt --gsn2x-out-dir svg -w 20 -
+```
+
 ## Ethical
 
 <img src="ethical/svg/index.gsn.svg" alt="ethical gsn assurance cases">
