@@ -1,3 +1,4 @@
+import subprocess
 from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal
 from xml.dom import minidom
@@ -5,7 +6,8 @@ from xml.dom import minidom
 import cairosvg
 import yaml
 
-from node import ComplexGSNNode, create_node, GSNNode, Goal
+# '.' is needed for pip install .
+from .node import ComplexGSNNode, create_node, GSNNode, Goal
 
 """
 File: __main__.py
@@ -17,8 +19,10 @@ Description: Util scripts for converting GSN text-based notation to gsn2x syntax
 
 PROG_NAME = "gsn-util"
 DEFAULT_GSN2X_YAML = "index.gsn.yaml"
+DEFAULT_GSN2X_SVG = "index.gsn.svg"
 DEFAULT_GSN2X_PNG = "index.gsn.png"
 DEFAULT_GSN2X_BACKGROUND = "#FFFFFF"
+DEFAULT_CHAR_WRAP = 20
 GSN2X_SVG_BACKGROUND_TAG = "background-rect"
 
 
@@ -154,10 +158,36 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
     return gsn2x_yaml
 
 
+def text_to_graph(gsn_outline_file_path: str,
+                  gsn2x_yaml_output_path: str,
+                  gsn2x_svg_output_dir: str,
+                  char_wrap: int = None, color: str = None) -> None:
+    """
+    Convert GSN text file to GSN graph
+
+    :param gsn_outline_file_path: Path to GSN text file
+    :param gsn2x_yaml_output_path: Output file for generated gsn2x yaml file
+    :param gsn2x_svg_output_dir: Output directory to save svg file to
+    :param char_wrap: Optional character wrap (Default: None)
+    :param color: Optional color to set the svg background to (Default: None)
+    """
+    # convert txt to yaml
+    text_to_yaml(gsn_outline_file_path, gsn2x_yaml_output_path)
+    # generate svg
+    gsn2x_args = ["gsn2x", gsn2x_yaml_output_path, f"--output-dir={gsn2x_svg_output_dir}"]
+    if char_wrap:
+        gsn2x_args.append(f"--wrap={char_wrap}")
+    subprocess.run(gsn2x_args, check=True)
+    # set color if requested
+    if color:
+        set_svg_background(f"{gsn2x_svg_output_dir}/{DEFAULT_GSN2X_SVG}",
+                           f"{gsn2x_svg_output_dir}/{DEFAULT_GSN2X_SVG}",
+                           color)
+
+
 def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> None:
     """
     Parse GSN text file into gsn2x yaml syntax
-
 
     :param gsn_outline_file_path: Path to GSN text file
     :param gsn2x_yaml_output_path: Path to write converted gsn2x yaml
@@ -237,28 +267,50 @@ def _create_parser() -> ArgumentParser:
     # Create subparsers for different commands
     commands = parser.add_subparsers(dest='command', required=True)
 
-    # to-yaml command
-    to_yaml = commands.add_parser('to-yaml',
-                                  help="Convert a text based GSN document to a valid gsn2x yaml file",
-                                  description="Convert a text based GSN document to a valid gsn2x yaml file")
-    to_yaml.add_argument('gsn_text_file',
-                         metavar="<gsn-text-file>",
-                         type=str,
-                         help="Path to GSN text file"
-                         )
-    to_yaml.add_argument('-o', '--gsn2x-outfile',
-                         metavar="<gsn2x-outfile>",
-                         type=str,
-                         help=f"Path to write gsn2x output file (Default: {DEFAULT_GSN2X_YAML})",
-                         default=DEFAULT_GSN2X_YAML
-                         )
     # shared args
+    txt_in_args = {'metavar': "<gsn-text-file>", 'type': str, 'help': "Path to GSN text file"}
     svg_in_args = {'metavar': "<gsn-svg-file>", 'type': str, 'help': "Path to GSN svg file"}
+    gsn_out_args = {'metavar': '<gsn2x-outfile>',
+                    'type': str,
+                    'help': f"Path to write gsn2x output file (Default: {DEFAULT_GSN2X_YAML})",
+                    'default': DEFAULT_GSN2X_YAML
+                    }
     hex_code_args = {'metavar': "<hex-code>",
                      'type': str, 'nargs': "?",
                      'help': f"Optional hex code of background color (Default if flag: {DEFAULT_GSN2X_BACKGROUND})",
                      'const': DEFAULT_GSN2X_BACKGROUND,
-                     'default': None}
+                     'default': None
+                     }
+
+    # txt2graph command
+    text2graph = commands.add_parser('txt2graph',
+                                     help="Convert a text based GSN document to a GSN diagram",
+                                     description="Convert a text based GSN document to a GSN diagram")
+    text2graph.add_argument('gsn_text_file', **txt_in_args)
+    text2graph.add_argument('--gsn2x-out-dir',
+                            metavar="<gsn2x-out-dir>",
+                            type=str,
+                            help="Path to directory to save SVG to",
+                            required=True)
+    text2graph.add_argument('--gsn2x-yaml-outfile', **gsn_out_args)
+    text2graph.add_argument('--gsn2x-png-outfile',
+                            metavar="<gsn2x-png-outfile>",
+                            type=str,
+                            help="Optional path to save png version of graph"
+                            )
+    text2graph.add_argument('-w', '--wrap',
+                            metavar="<char wrap>",
+                            type=int,
+                            help="Character line wrap"
+                            )
+    text2graph.add_argument('-c', '--hex-code', **hex_code_args)
+
+    # to-yaml command
+    to_yaml = commands.add_parser('to-yaml',
+                                  help="Convert a text based GSN document to a valid gsn2x yaml file",
+                                  description="Convert a text based GSN document to a valid gsn2x yaml file")
+    to_yaml.add_argument('gsn_text_file', **txt_in_args)
+    to_yaml.add_argument('-o', '--gsn2x-outfile', **gsn_out_args)
 
     # set-background command
     set_background = commands.add_parser('set-background',
@@ -293,6 +345,10 @@ def main() -> None:
     """
     args = _create_parser().parse_args()
     match args.command:
+        case 'txt2graph':
+            text_to_graph(args.gsn_text_file, args.gsn2x_yaml_outfile, args.gsn2x_out_dir, args.wrap, args.hex_code)
+            if args.gsn2x_png_outfile:
+                svg_to_png(f"{args.gsn2x_out_dir}/{DEFAULT_GSN2X_SVG}", args.sn2x_png_outfile, args.hex_code)
         case 'to-yaml':
             text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
         case 'set-background':

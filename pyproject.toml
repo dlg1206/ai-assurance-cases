@@ -1,0 +1,13 @@
+[project]
+name = "gsn-util"
+version = "0.1.0"
+description = "GSN Utility tool"
+requires-python = ">=3.12"
+
+dependencies = [
+    "PyYAML==6.0.3",
+    "CairoSVG==2.8.2"
+]
+
+[project.scripts]
+gsn-util = "gsn_util.__main__:main"

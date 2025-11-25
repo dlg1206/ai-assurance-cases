@@ -13,9 +13,9 @@ FROM python:3.12-slim AS runtime
 RUN apt update && apt install -y --no-install-recommends libcairo2 && rm -rf /var/lib/apt/lists/*
 # setup gsn-util
 WORKDIR /gsn
-COPY gsn-util gsn-util
-COPY requirements.txt /gsn
-RUN pip install --no-cache-dir --prefer-binary -r requirements.txt
+COPY pyproject.toml /gsn
+COPY gsn-util gsn_util
+RUN pip install --no-cache-dir --prefer-binary .
 # setup gsn2x
 ARG GSN2X_VERSION=4.2.1
 ENV GSN2X_VERSION=$GSN2X_VERSION
@@ -23,5 +23,6 @@ COPY --from=build /tmp/target/release/gsn2x /usr/local/bin
 
 RUN useradd -M -s /usr/sbin/nologin gsn-util
 USER gsn-util
-ENTRYPOINT ["python3", "gsn-util"]
+WORKDIR /gsn2x
+ENTRYPOINT ["gsn-util"]
 CMD ["-h"]
