@@ -1,0 +1,795 @@
+<?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 4517 1241"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF"/>
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9"/>
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1"/>
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_0">
+<title>G_0</title>
+<path class="border" d="M2168,20 L2272,20 L2272,78 L2168,78 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2175" y="40">G_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2175" y="58">The model is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2175" y="71">sufficiently safe</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_0">
+<title>S_0</title>
+<path class="border" d="M2153,118 L2301,118 L2287,214 L2139,214 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2160" y="138">S_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2158" y="156">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2156" y="169">demonstrating all</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2154" y="182">aspects of operation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2152" y="195">ensure safety and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2150" y="208">minimize harm.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M320,261 L448,261 L448,331 L320,331 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="327" y="281">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="327" y="299">Safety considerations</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="327" y="312">are integrated during</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="327" y="325">model training.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2">
+<title>G_2</title>
+<path class="border" d="M1093,261 L1207,261 L1207,331 L1093,331 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1100" y="281">G_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1100" y="299">The model's safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1100" y="312">mechanisms are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1100" y="325">explainable.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3">
+<title>G_3</title>
+<path class="border" d="M2174,254 L2282,254 L2282,338 L2174,338 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2181" y="274">G_3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2181" y="292">The AI system</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2181" y="305">operates safely in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2181" y="318">real-world</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2181" y="331">conditions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4">
+<title>G_4</title>
+<path class="border" d="M3267,254 L3385,254 L3385,338 L3267,338 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3274" y="274">G_4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="292">All potential safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="305">risks are proactively</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="318">identified and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="331">managed.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_5">
+<title>G_5</title>
+<path class="border" d="M3997,254 L4115,254 L4115,338 L3997,338 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4004" y="274">G_5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4004" y="292">The AI system is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4004" y="305">governed with clear</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4004" y="318">responsibility for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4004" y="331">safety.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1">
+<title>S_1</title>
+<path class="border" d="M316,384 L466,384 L452,494 L302,494 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="323" y="404">S_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="322" y="422">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="321" y="435">demonstrating safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="320" y="448">is embedded in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="319" y="461">design, training</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="318" y="474">data, and development</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="317" y="487">process.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2">
+<title>S_2</title>
+<path class="border" d="M1083,378 L1231,378 L1217,500 L1069,500 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1090" y="398">S_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1089" y="416">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1088" y="429">demonstrating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1087" y="442">explainability and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1086" y="455">transparency of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1085" y="468">safety mechanisms to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1084" y="481">relevant</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1083" y="494">stakeholders.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_3">
+<title>S_3</title>
+<path class="border" d="M2161,378 L2309,378 L2295,500 L2147,500 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2168" y="398">S_3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2167" y="416">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2166" y="429">demonstrating that</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2165" y="442">the model is safe</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2164" y="455">during deployment,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2163" y="468">operation, and in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2162" y="481">response to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2161" y="494">real-world scenarios.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_4">
+<title>S_4</title>
+<path class="border" d="M3259,384 L3407,384 L3393,494 L3245,494 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3266" y="404">S_4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3265" y="422">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3264" y="435">demonstrating a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3263" y="448">comprehensive safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3262" y="461">risk management</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3261" y="474">framework throughout</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3260" y="487">the lifecycle.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_5">
+<title>S_5</title>
+<path class="border" d="M3989,384 L4137,384 L4123,494 L3975,494 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3996" y="404">S_5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3995" y="422">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3994" y="435">demonstrating clear</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3993" y="448">governance and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3992" y="461">accountability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3991" y="474">structures to ensure</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3990" y="487">model safety.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1">
+<title>G_1.1</title>
+<path class="border" d="M130,553 L244,553 L244,623 L130,623 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="137" y="573">G_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="137" y="591">Data used for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="137" y="604">training is safe and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="137" y="617">poses no harm.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_2">
+<title>G_1.2</title>
+<path class="border" d="M525,546 L637,546 L637,630 L525,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="532" y="566">G_1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="532" y="584">Safety risks during</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="532" y="597">training are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="532" y="610">identified and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="532" y="623">mitigated.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1">
+<title>G_2.1</title>
+<path class="border" d="M902,546 L1020,546 L1020,630 L902,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="909" y="566">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="909" y="584">Safety features and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="909" y="597">safeguards are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="909" y="610">understandable to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="909" y="623">users and auditors.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
+<title>G_2.2</title>
+<path class="border" d="M1273,553 L1405,553 L1405,623 L1273,623 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1280" y="573">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1280" y="591">The model’s behavior</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1280" y="604">can be traced to its</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1280" y="617">safety features.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_1">
+<title>G_3.1</title>
+<path class="border" d="M1614,540 L1736,540 L1736,636 L1614,636 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1621" y="560">G_3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1621" y="578">The model is robust</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1621" y="591">and resilient under a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1621" y="604">wide range of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1621" y="617">operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1621" y="630">conditions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_2">
+<title>G_3.2</title>
+<path class="border" d="M1958,553 L2078,553 L2078,623 L1958,623 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1965" y="573">G_3.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1965" y="591">Model is resistant to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1965" y="604">adversarial or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1965" y="617">malicious attacks.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_3">
+<title>G_3.3</title>
+<path class="border" d="M2137,546 L2275,546 L2275,630 L2137,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2144" y="566">G_3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2144" y="584">Model can handle edge</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2144" y="597">cases and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2144" y="610">perturbations without</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2144" y="623">failure.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_4">
+<title>G_3.4</title>
+<path class="border" d="M2329,546 L2465,546 L2465,630 L2329,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2336" y="566">G_3.4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2336" y="584">The model detects and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2336" y="597">mitigates unsafe</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2336" y="610">behavior during</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2336" y="623">operation.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_5">
+<title>G_3.5</title>
+<path class="border" d="M2721,546 L2841,546 L2841,630 L2721,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2728" y="566">G_3.5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2728" y="584">The model is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2728" y="597">regularly audited for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2728" y="610">safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2728" y="623">post-deployment.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4_1">
+<title>G_4.1</title>
+<path class="border" d="M3078,559 L3208,559 L3208,617 L3078,617 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3085" y="579">G_4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3085" y="597">Risk assessments are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3085" y="610">conducted regularly.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4_2">
+<title>G_4.2</title>
+<path class="border" d="M3444,553 L3574,553 L3574,623 L3444,623 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3451" y="573">G_4.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3451" y="591">Safety thresholds and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3451" y="604">boundaries are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3451" y="617">well-defined.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_5_1">
+<title>G_5.1</title>
+<path class="border" d="M3804,553 L3922,553 L3922,623 L3804,623 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3811" y="573">G_5.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3811" y="591">Clear</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3811" y="604">responsibilities are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3811" y="617">assigned for safety.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_5_2">
+<title>G_5.2</title>
+<path class="border" d="M4191,546 L4309,546 L4309,630 L4191,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4198" y="566">G_5.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4198" y="584">Human oversight of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4198" y="597">safety-related</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4198" y="610">decisions is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4198" y="623">effective.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_1">
+<title>S_1.1</title>
+<path class="border" d="M120,703 L268,703 L254,799 L106,799 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="127" y="723">S_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="125" y="741">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="123" y="754">demonstrating data</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="121" y="767">safety during</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="119" y="780">collection and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="117" y="793">validation.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_1">
+<title>C_1.1</title>
+<path class="border" d="M311,716 L439,716 C449,716,449,786,439,786 L311,786 C301,786,301,716,311,716" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="318" y="736">C_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="318" y="754">Data governance and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="318" y="767">risk management</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="318" y="780">policies.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_2">
+<title>S_1.2</title>
+<path class="border" d="M514,703 L662,703 L648,799 L500,799 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="521" y="723">S_1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="519" y="741">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="517" y="754">demonstrating risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="515" y="767">assessment and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="513" y="780">mitigation during</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="511" y="793">model training.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_2">
+<title>C_1.2</title>
+<path class="border" d="M705,716 L831,716 C841,716,841,786,831,786 L705,786 C695,786,695,716,705,716" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="712" y="736">C_1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="712" y="754">Risk management</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="712" y="767">framework and threat</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="712" y="780">models.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_1">
+<title>S_2.1</title>
+<path class="border" d="M894,709 L1042,709 L1028,793 L880,793 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="901" y="729">S_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="899" y="747">Argument by providing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="897" y="760">clear documentation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="895" y="773">and transparency of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="893" y="786">safety mechanisms.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_1">
+<title>C_2.1</title>
+<path class="border" d="M1085,722 L1215,722 C1225,722,1225,780,1215,780 L1085,780 C1075,780,1075,722,1085,722" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1092" y="742">C_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1092" y="760">Safety documentation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1092" y="773">requirements.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_2">
+<title>S_2.2</title>
+<path class="border" d="M1272,696 L1420,696 L1406,806 L1258,806 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1279" y="716">S_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1278" y="734">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1277" y="747">demonstrating model</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1276" y="760">explainability and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1275" y="773">traceability for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1274" y="786">safety-critical</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1273" y="799">decisions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_2">
+<title>C_2.2</title>
+<path class="border" d="M1463,709 L1567,709 C1577,709,1577,793,1567,793 L1463,793 C1453,793,1453,709,1463,709" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1470" y="729">C_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1470" y="747">Traceability and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1470" y="760">auditability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1470" y="773">requirements for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1470" y="786">safety systems.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_3_1">
+<title>S_3.1</title>
+<path class="border" d="M1624,700 L1740,700 L1726,802 L1610,802 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1624" y="720">S_3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1624" y="738">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1624" y="751">demonstrating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1624" y="764">robustness against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1624" y="777">perturbations and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1624" y="790">adversarial attacks.</text>
+<path d="M1675,802 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3_1">
+<title>C_3.1</title>
+<path class="border" d="M1783,709 L1895,709 C1905,709,1905,793,1895,793 L1783,793 C1773,793,1773,709,1783,709" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1790" y="729">C_3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1790" y="747">Defined safety risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1790" y="760">thresholds and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1790" y="773">adversarial threat</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1790" y="786">models.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_2">
+<title>Sn_3.2</title>
+<path class="border" d="M1945,751 a73,73,0,1,0,146,0 a73,73,0,1,0,-146,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1966" y="730">Sn_3.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1966" y="748">Adversarial testing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1966" y="761">reports and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1966" y="774">robustness metrics.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_3">
+<title>Sn_3.3</title>
+<path class="border" d="M2131,751 a75,75,0,1,0,150,0 a75,75,0,1,0,-150,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2152" y="730">Sn_3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2152" y="748">Test results showing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2152" y="761">robustness in outlier</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2152" y="774">conditions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_3_4">
+<title>S_3.4</title>
+<path class="border" d="M2328,703 L2480,703 L2466,799 L2314,799 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2336" y="723">S_3.4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2334" y="741">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2332" y="754">demonstrating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2330" y="767">real-time safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2328" y="780">monitoring and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2326" y="793">response mechanisms.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3_4">
+<title>C_3.4</title>
+<path class="border" d="M2523,716 L2657,716 C2667,716,2667,786,2657,786 L2523,786 C2513,786,2513,716,2523,716" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2530" y="736">C_3.4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2530" y="754">Continuous monitoring</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2530" y="767">and incident response</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2530" y="780">systems.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_3_5">
+<title>S_3.5</title>
+<path class="border" d="M2714,696 L2862,696 L2848,806 L2700,806 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2721" y="716">S_3.5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2720" y="734">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2719" y="747">demonstrating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2718" y="760">post-deployment</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2717" y="773">safety audits and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2716" y="786">continuous</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2715" y="799">monitoring.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3_5">
+<title>C_3.5</title>
+<path class="border" d="M2905,709 L3019,709 C3029,709,3029,793,3019,793 L2905,793 C2895,793,2895,709,2905,709" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2912" y="729">C_3.5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2912" y="747">Continuous safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2912" y="760">auditing framework</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2912" y="773">and monitoring</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2912" y="786">infrastructure.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_4_1">
+<title>S_4.1</title>
+<path class="border" d="M3076,709 L3224,709 L3210,793 L3062,793 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3083" y="729">S_4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3081" y="747">Argument by showing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3079" y="760">regular and ongoing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3077" y="773">safety risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3075" y="786">evaluations.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_4_1">
+<title>C_4.1</title>
+<path class="border" d="M3267,709 L3385,709 C3395,709,3395,793,3385,793 L3267,793 C3257,793,3257,709,3267,709" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3274" y="729">C_4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="747">Risk management</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="760">framework, hazard</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="773">analysis, and safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3274" y="786">reviews.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_4_2">
+<title>S_4.2</title>
+<path class="border" d="M3442,709 L3590,709 L3576,793 L3428,793 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3449" y="729">S_4.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3447" y="747">Argument by showing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3445" y="760">safety-related</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3443" y="773">acceptance criteria</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3441" y="786">and thresholds.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_4_2">
+<title>C_4.2</title>
+<path class="border" d="M3633,709 L3739,709 C3749,709,3749,793,3739,793 L3633,793 C3623,793,3623,709,3633,709" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3640" y="729">C_4.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3640" y="747">Defined risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3640" y="760">thresholds for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3640" y="773">acceptable safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3640" y="786">levels.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_5_1">
+<title>S_5.1</title>
+<path class="border" d="M3796,703 L3944,703 L3930,799 L3782,799 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3803" y="723">S_5.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3801" y="741">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3799" y="754">demonstrating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3797" y="767">governance policies</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3795" y="780">with defined safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3793" y="793">roles.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_5_1">
+<title>C_5.1</title>
+<path class="border" d="M3987,716 L4125,716 C4135,716,4135,786,4125,786 L3987,786 C3977,786,3977,716,3987,716" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3994" y="736">C_5.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3994" y="754">Governance framework</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3994" y="767">and responsibility</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3994" y="780">matrices.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_5_2">
+<title>S_5.2</title>
+<path class="border" d="M4182,709 L4332,709 L4318,793 L4168,793 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4189" y="729">S_5.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4187" y="747">Argument by showing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4185" y="760">sufficient</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4183" y="773">human-in-the-loop and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4181" y="786">oversight mechanisms.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_5_2">
+<title>C_5.2</title>
+<path class="border" d="M4375,703 L4487,703 C4497,703,4497,799,4487,799 L4375,799 C4365,799,4365,703,4375,703" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4382" y="723">C_5.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4382" y="741">Defined</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4382" y="754">human-in-the-loop</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4382" y="767">policies and safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4382" y="780">decision review</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4382" y="793">protocols.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1">
+<title>G_1.1.1</title>
+<path class="border" d="M27,873 L157,873 L157,943 L27,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="34" y="893">G_1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="34" y="911">Data does not contain</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="34" y="924">harmful or biased</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="34" y="937">information.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_2">
+<title>G_1.1.2</title>
+<path class="border" d="M222,873 L344,873 L344,943 L222,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="229" y="893">G_1.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="229" y="911">Data labeling is safe</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="229" y="924">and does not</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="229" y="937">introduce risk.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_2_1">
+<title>G_1.2.1</title>
+<path class="border" d="M419,866 L547,866 L547,950 L419,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="426" y="886">G_1.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="426" y="904">Model does not</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="426" y="917">overfit or behave</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="426" y="930">unpredictably in edge</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="426" y="943">cases.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_2_2">
+<title>G_1.2.2</title>
+<path class="border" d="M627,873 L731,873 L731,943 L627,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="634" y="893">G_1.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="634" y="911">Safety-related</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="634" y="924">failures are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="634" y="937">minimized.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1_1">
+<title>G_2.1.1</title>
+<path class="border" d="M799,873 L937,873 L937,943 L799,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="806" y="893">G_2.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="806" y="911">Safety mechanisms are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="806" y="924">effectively</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="806" y="937">communicated.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1_2">
+<title>G_2.1.2</title>
+<path class="border" d="M1002,866 L1106,866 L1106,950 L1002,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1009" y="886">G_2.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1009" y="904">Safety-related</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1009" y="917">explanations are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1009" y="930">accessible for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1009" y="943">intended users.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2_1">
+<title>G_2.2.1</title>
+<path class="border" d="M1278,873 L1400,873 L1400,943 L1278,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1285" y="893">G_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1285" y="911">Safety decisions are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1285" y="924">backed by verifiable</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1285" y="937">evidence.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_4_1">
+<title>G_3.4.1</title>
+<path class="border" d="M1465,873 L1597,873 L1597,943 L1465,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1472" y="893">G_3.4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1472" y="911">Harmful behaviors are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1472" y="924">identified and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1472" y="937">constrained.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_4_2">
+<title>G_3.4.2</title>
+<path class="border" d="M1656,866 L1786,866 L1786,950 L1656,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1663" y="886">G_3.4.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1663" y="904">The model has a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1663" y="917">well-defined incident</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1663" y="930">response and rollback</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1663" y="943">procedure.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_5_1">
+<title>G_3.5.1</title>
+<path class="border" d="M1843,873 L1969,873 L1969,943 L1843,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1850" y="893">G_3.5.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1850" y="911">Post-deployment drift</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1850" y="924">or unforeseen risks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1850" y="937">are detected.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_5_2">
+<title>G_3.5.2</title>
+<path class="border" d="M2033,866 L2159,866 L2159,950 L2033,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2040" y="886">G_3.5.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="904">The model operates</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="917">with sufficient human</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="930">oversight and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="943">accountability.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4_1_1">
+<title>G_4.1.1</title>
+<path class="border" d="M3079,866 L3207,866 L3207,950 L3079,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3086" y="886">G_4.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3086" y="904">Model safety risks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3086" y="917">are evaluated at each</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3086" y="930">stage of the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3086" y="943">lifecycle.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4_2_1">
+<title>G_4.2.1</title>
+<path class="border" d="M3450,866 L3568,866 L3568,950 L3450,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3457" y="886">G_4.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3457" y="904">The model’s safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3457" y="917">performance is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3457" y="930">quantifiable and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3457" y="943">measurable.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_5_1_1">
+<title>G_5.1.1</title>
+<path class="border" d="M3801,873 L3925,873 L3925,943 L3801,943 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3808" y="893">G_5.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3808" y="911">Safety decisions and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3808" y="924">failures are tracked</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3808" y="937">and documented.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_5_2_1">
+<title>G_5.2.1</title>
+<path class="border" d="M4196,866 L4304,866 L4304,950 L4196,950 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4203" y="886">G_5.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4203" y="904">Human oversight</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4203" y="917">ensures timely</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4203" y="930">intervention in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4203" y="943">unsafe scenarios.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_1_1">
+<title>Sn_1.1.1</title>
+<path class="border" d="M20,1071 a72,72,0,1,0,144,0 a72,72,0,1,0,-144,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="41" y="1050">Sn_1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="41" y="1068">Data validation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="41" y="1081">reports and checks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="41" y="1094">for harmful content.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_1_2">
+<title>Sn_1.1.2</title>
+<path class="border" d="M204,1071 a79,79,0,1,0,158,0 a79,79,0,1,0,-158,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="225" y="1050">Sn_1.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="225" y="1068">Safe labeling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="225" y="1081">practices documented</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="225" y="1094">and monitored.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_2_1">
+<title>Sn_1.2.1</title>
+<path class="border" d="M402,1071 a81,81,0,1,0,162,0 a81,81,0,1,0,-162,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="425" y="1043">Sn_1.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="425" y="1061">Test cases and stress</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="425" y="1074">tests showing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="425" y="1087">robustness under</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="425" y="1100">perturbations.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_2_2">
+<title>Sn_1.2.2</title>
+<path class="border" d="M604,1071 a75,75,0,1,0,150,0 a75,75,0,1,0,-150,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="628" y="1043">Sn_1.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="628" y="1061">Safety-specific loss</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="628" y="1074">functions or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="628" y="1087">constraints applied</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="628" y="1100">during training.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_1_1">
+<title>Sn_2.1.1</title>
+<path class="border" d="M794,1071 a74,74,0,1,0,148,0 a74,74,0,1,0,-148,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="824" y="1037">Sn_2.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="824" y="1055">Model cards and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="824" y="1068">safety-specific</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="824" y="1081">documentation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="824" y="1094">explaining safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="824" y="1107">decisions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_1_2">
+<title>Sn_2.1.2</title>
+<path class="border" d="M982,1071 a72,72,0,1,0,144,0 a72,72,0,1,0,-144,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1003" y="1050">Sn_2.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1003" y="1068">User-friendly safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1003" y="1081">explanations for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1003" y="1094">non-experts.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_2_1">
+<title>Sn_2.2.1</title>
+<path class="border" d="M1265,1071 a74,74,0,1,0,148,0 a74,74,0,1,0,-148,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1286" y="1050">Sn_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1286" y="1068">Audit logs and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1286" y="1081">traceability reports</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1286" y="1094">for safety decisions.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_4_1">
+<title>Sn_3.4.1</title>
+<path class="border" d="M1453,1071 a78,78,0,1,0,156,0 a78,78,0,1,0,-156,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1477" y="1043">Sn_3.4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1477" y="1061">Safety monitoring</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1477" y="1074">tools and automated</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1477" y="1087">responses to unsafe</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1477" y="1100">outputs.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_4_2">
+<title>Sn_3.4.2</title>
+<path class="border" d="M1649,1071 a72,72,0,1,0,144,0 a72,72,0,1,0,-144,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1670" y="1050">Sn_3.4.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1670" y="1068">Incident response</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1670" y="1081">documentation and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1670" y="1094">rollback protocols.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_5_1">
+<title>Sn_3.5.1</title>
+<path class="border" d="M1833,1071 a73,73,0,1,0,146,0 a73,73,0,1,0,-146,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1854" y="1050">Sn_3.5.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1854" y="1068">Safety audit reports</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1854" y="1081">and real-time drift</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1854" y="1094">monitoring.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_5_2">
+<title>Sn_3.5.2</title>
+<path class="border" d="M2019,1071 a77,77,0,1,0,154,0 a77,77,0,1,0,-154,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2040" y="1050">Sn_3.5.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="1068">Human-in-the-loop or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="1081">human-on-the-loop</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2040" y="1094">oversight reports.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_4_1_1">
+<title>Sn_4.1.1</title>
+<path class="border" d="M3064,1071 a79,79,0,1,0,158,0 a79,79,0,1,0,-158,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3088" y="1043">Sn_4.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3088" y="1061">Regular safety</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3088" y="1074">reviews, hazard</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3088" y="1087">analysis reports, and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3088" y="1100">risk registers.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_4_2_1">
+<title>Sn_4.2.1</title>
+<path class="border" d="M3438,1071 a71,71,0,1,0,142,0 a71,71,0,1,0,-142,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3463" y="1043">Sn_4.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3463" y="1061">Safety metrics,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3463" y="1074">performance</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3463" y="1087">benchmarks, and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3463" y="1100">pass/fail criteria.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_5_1_1">
+<title>Sn_5.1.1</title>
+<path class="border" d="M3785,1071 a78,78,0,1,0,156,0 a78,78,0,1,0,-156,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="3809" y="1043">Sn_5.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3809" y="1061">Governance</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3809" y="1074">documentation,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3809" y="1087">incident reports, and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="3809" y="1100">safety logs.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_5_2_1">
+<title>Sn_5.2.1</title>
+<path class="border" d="M4172,1071 a78,78,0,1,0,156,0 a78,78,0,1,0,-156,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="4193" y="1050">Sn_5.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4193" y="1068">Oversight reports and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4193" y="1081">effectiveness</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4193" y="1094">evaluations.</text>
+</g>
+<path class="gsnedge gsninspby" d="M2220,78 C2220,108,2220,88,2220,108" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M384,331 C384,361,384,354,384,374" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M187,623 C187,653,187,673,187,693" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M92,943 C92,973,92,969,92,989" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M283,943 C283,973,283,962,283,982" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M581,630 C581,660,581,673,581,693" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M483,950 C483,980,483,960,483,980" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M679,943 C679,973,679,966,679,986" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1150,331 C1150,361,1150,348,1150,368" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M961,630 C961,660,961,679,961,699" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M868,943 C868,973,868,967,868,987" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1054,950 C1054,980,1054,969,1054,989" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1339,623 C1339,653,1339,666,1339,686" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1339,943 C1339,973,1339,967,1339,987" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,338 C2228,368,2228,348,2228,368" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1675,636 C1675,666,1675,670,1675,690" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2018,623 C2018,653,2018,648,2018,668" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2206,630 C2206,660,2206,646,2206,666" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2397,630 C2397,660,2397,673,2397,693" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1531,943 C1531,973,1531,963,1531,983" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1721,950 C1721,980,1721,969,1721,989" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2781,630 C2781,660,2781,666,2781,686" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1906,943 C1906,973,1906,968,1906,988" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2096,950 C2096,980,2096,964,2096,984" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3326,338 C3326,368,3326,354,3326,374" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3143,617 C3143,647,3143,679,3143,699" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3143,950 C3143,980,3143,962,3143,982" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3509,623 C3509,653,3509,679,3509,699" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3509,950 C3509,980,3509,970,3509,990" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4056,338 C4056,368,4056,354,4056,374" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3863,623 C3863,653,3863,673,3863,693" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3863,943 C3863,973,3863,963,3863,983" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4250,630 C4250,660,4250,679,4250,699" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4250,950 C4250,980,4250,963,4250,983" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2220,214 C2220,244,384,231,384,251" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2220,214 C2220,244,1150,231,1150,251" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2220,214 C2220,244,2228,224,2228,244" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2220,214 C2220,244,3326,224,3326,244" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2220,214 C2220,244,4056,224,4056,244" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M384,494 C384,524,187,523,187,543" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M384,494 C384,524,581,516,581,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M261,751 C291,751,271,751,291,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M187,799 C187,829,92,843,92,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M187,799 C187,829,283,843,283,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M655,751 C685,751,665,751,685,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M581,799 C581,829,483,836,483,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M581,799 C581,829,679,843,679,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1150,500 C1150,530,961,516,961,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1150,500 C1150,530,1339,523,1339,543" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M1035,751 C1065,751,1045,751,1065,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M961,793 C961,823,868,843,868,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M961,793 C961,823,1054,836,1054,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M1413,751 C1443,751,1423,751,1443,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M1339,806 C1339,836,1339,843,1339,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,500 C2228,530,1675,510,1675,530" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,500 C2228,530,2018,523,2018,543" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,500 C2228,530,2206,516,2206,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,500 C2228,530,2397,516,2397,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2228,500 C2228,530,2781,516,2781,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M1733,751 C1763,751,1743,751,1763,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M2473,751 C2503,751,2483,751,2503,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2397,799 C2397,829,1531,843,1531,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2397,799 C2397,829,1721,836,1721,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M2855,751 C2885,751,2865,751,2885,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2781,806 C2781,836,1906,843,1906,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M2781,806 C2781,836,2096,836,2096,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3326,494 C3326,524,3143,529,3143,549" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3326,494 C3326,524,3509,523,3509,543" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M3217,751 C3247,751,3227,751,3247,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3143,793 C3143,823,3143,836,3143,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M3583,751 C3613,751,3593,751,3613,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3509,793 C3509,823,3509,836,3509,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4056,494 C4056,524,3863,523,3863,543" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4056,494 C4056,524,4250,516,4250,536" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M3937,751 C3967,751,3947,751,3967,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M3863,799 C3863,829,3863,843,3863,863" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M4325,751 C4355,751,4335,751,4355,751" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M4250,793 C4250,823,4250,836,4250,856" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4231" y="1208">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="4231" y="1221">Generated on: 2025-12-23T20:41:25.432284420Z</text>
+</g>
+</svg>

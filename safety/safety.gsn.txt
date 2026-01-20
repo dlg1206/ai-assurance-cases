@@ -1,0 +1,118 @@
+# docker run --rm -v "$(pwd)/safety:/gsn2x" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# AI Safety Assurance Argument
+
+Goal: The model is sufficiently safe
+Strategy: Argument by demonstrating all aspects of operation ensure safety and minimize harm.
+
+
+	### 1. Model Training for Safety
+	Goal: Safety considerations are integrated during model training.
+	Strategy: Argument by demonstrating safety is embedded in the design, training data, and development process.
+	
+		 Goal: Data used for training is safe and poses no harm.
+		 Strategy: Argument by demonstrating data safety during collection and validation.
+		 Context: Data governance and risk management policies.
+		 
+			Goal: Data does not contain harmful or biased information.
+			Solution: Data validation reports and checks for harmful content.
+			 
+			Goal: Data labeling is safe and does not introduce risk.
+			Solution: Safe labeling practices documented and monitored.
+	
+		Goal: Safety risks during training are identified and mitigated.
+		Strategy: Argument by demonstrating risk assessment and mitigation during model training.
+		Context: Risk management framework and threat models.
+			Goal: Model does not overfit or behave unpredictably in edge cases.
+			Solution: Test cases and stress tests showing robustness under perturbations.
+
+			Goal: Safety-related failures are minimized.
+			Solution: Safety-specific loss functions or constraints applied during training.
+	
+	
+	### 2. Model Transparency for Safety
+	Goal: The model's safety mechanisms are explainable.
+	Strategy: Argument by demonstrating explainability and transparency of safety mechanisms to relevant stakeholders.
+	
+		Goal: Safety features and safeguards are understandable to users and auditors.
+		Strategy: Argument by providing clear documentation and transparency of safety mechanisms.
+		Context: Safety documentation requirements.
+
+			Goal: Safety mechanisms are effectively communicated.
+			Solution: Model cards and safety-specific documentation explaining safety decisions.
+
+			Goal: Safety-related explanations are accessible for intended users.
+			Solution: User-friendly safety explanations for non-experts.
+
+		Goal: The model’s behavior can be traced to its safety features.
+		Strategy: Argument by demonstrating model explainability and traceability for safety-critical decisions.
+		Context: Traceability and auditability requirements for safety systems.
+
+			Goal: Safety decisions are backed by verifiable evidence.
+			Solution: Audit logs and traceability reports for safety decisions.
+	
+	
+	### 3. Model Operation for Safety
+	Goal: The AI system operates safely in real-world conditions.
+	Strategy: Argument by demonstrating that the model is safe during deployment, operation, and in response to real-world scenarios.
+	
+		Goal: The model is robust and resilient under a wide range of operational conditions.
+		Strategy: Argument by demonstrating robustness against perturbations and adversarial attacks.
+		Context: Defined safety risk thresholds and adversarial threat models.
+
+		Goal: Model is resistant to adversarial or malicious attacks.
+		Solution: Adversarial testing reports and robustness metrics.
+
+		Goal: Model can handle edge cases and perturbations without failure.
+		Solution: Test results showing robustness in outlier conditions.
+	
+		Goal: The model detects and mitigates unsafe behavior during operation.
+		Strategy: Argument by demonstrating real-time safety monitoring and response mechanisms.
+		Context: Continuous monitoring and incident response systems.
+			Goal: Harmful behaviors are identified and constrained.
+			Solution: Safety monitoring tools and automated responses to unsafe outputs.
+			
+			Goal: The model has a well-defined incident response and rollback procedure.
+			Solution: Incident response documentation and rollback protocols.
+	
+		Goal: The model is regularly audited for safety post-deployment.
+		Strategy: Argument by demonstrating post-deployment safety audits and continuous monitoring.
+		Context: Continuous safety auditing framework and monitoring infrastructure.
+			Goal: Post-deployment drift or unforeseen risks are detected.
+			Solution: Safety audit reports and real-time drift monitoring.
+			
+			Goal: The model operates with sufficient human oversight and accountability.
+			Solution: Human-in-the-loop or human-on-the-loop oversight reports.
+	
+	
+	### 4. Safety Risk Management
+	Goal: All potential safety risks are proactively identified and managed.
+	Strategy: Argument by demonstrating a comprehensive safety risk management framework throughout the lifecycle.
+	
+		Goal: Risk assessments are conducted regularly.
+		Strategy: Argument by showing regular and ongoing safety risk evaluations.
+		Context: Risk management framework, hazard analysis, and safety reviews.
+			Goal: Model safety risks are evaluated at each stage of the lifecycle.
+			Solution: Regular safety reviews, hazard analysis reports, and risk registers.
+	
+		Goal: Safety thresholds and boundaries are well-defined.
+		Strategy: Argument by showing safety-related acceptance criteria and thresholds.
+		Context: Defined risk thresholds for acceptable safety levels.
+			Goal: The model’s safety performance is quantifiable and measurable.
+			Solution: Safety metrics, performance benchmarks, and pass/fail criteria.
+	
+	
+	### 5. Accountability and Governance for Safety
+	Goal: The AI system is governed with clear responsibility for safety.
+	Strategy: Argument by demonstrating clear governance and accountability structures to ensure model safety.
+	
+		Goal: Clear responsibilities are assigned for safety.
+		Strategy: Argument by demonstrating governance policies with defined safety roles.
+		Context: Governance framework and responsibility matrices.
+			Goal: Safety decisions and failures are tracked and documented.
+			Solution: Governance documentation, incident reports, and safety logs.
+	
+		Goal: Human oversight of safety-related decisions is effective.
+		Strategy: Argument by showing sufficient human-in-the-loop and oversight mechanisms.
+		Context: Defined human-in-the-loop policies and safety decision review protocols.
+			Goal: Human oversight ensures timely intervention in unsafe scenarios.
+			Solution: Oversight reports and effectiveness evaluations.

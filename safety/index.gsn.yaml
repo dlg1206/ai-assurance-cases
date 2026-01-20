@@ -1,0 +1,306 @@
+C_1.1:
+  text: Data governance and risk management policies.
+C_1.2:
+  text: Risk management framework and threat models.
+C_2.1:
+  text: Safety documentation requirements.
+C_2.2:
+  text: Traceability and auditability requirements for safety systems.
+C_3.1:
+  text: Defined safety risk thresholds and adversarial threat models.
+C_3.4:
+  text: Continuous monitoring and incident response systems.
+C_3.5:
+  text: Continuous safety auditing framework and monitoring infrastructure.
+C_4.1:
+  text: Risk management framework, hazard analysis, and safety reviews.
+C_4.2:
+  text: Defined risk thresholds for acceptable safety levels.
+C_5.1:
+  text: Governance framework and responsibility matrices.
+C_5.2:
+  text: Defined human-in-the-loop policies and safety decision review protocols.
+G_0:
+  supportedBy:
+  - S_0
+  text: The model is sufficiently safe
+G_1:
+  supportedBy:
+  - S_1
+  text: Safety considerations are integrated during model training.
+G_1.1:
+  supportedBy:
+  - S_1.1
+  text: Data used for training is safe and poses no harm.
+G_1.1.1:
+  supportedBy:
+  - Sn_1.1.1
+  text: Data does not contain harmful or biased information.
+G_1.1.2:
+  supportedBy:
+  - Sn_1.1.2
+  text: Data labeling is safe and does not introduce risk.
+G_1.2:
+  supportedBy:
+  - S_1.2
+  text: Safety risks during training are identified and mitigated.
+G_1.2.1:
+  supportedBy:
+  - Sn_1.2.1
+  text: Model does not overfit or behave unpredictably in edge cases.
+G_1.2.2:
+  supportedBy:
+  - Sn_1.2.2
+  text: Safety-related failures are minimized.
+G_2:
+  supportedBy:
+  - S_2
+  text: The model's safety mechanisms are explainable.
+G_2.1:
+  supportedBy:
+  - S_2.1
+  text: Safety features and safeguards are understandable to users and auditors.
+G_2.1.1:
+  supportedBy:
+  - Sn_2.1.1
+  text: Safety mechanisms are effectively communicated.
+G_2.1.2:
+  supportedBy:
+  - Sn_2.1.2
+  text: Safety-related explanations are accessible for intended users.
+G_2.2:
+  supportedBy:
+  - S_2.2
+  text: "The model\u2019s behavior can be traced to its safety features."
+G_2.2.1:
+  supportedBy:
+  - Sn_2.2.1
+  text: Safety decisions are backed by verifiable evidence.
+G_3:
+  supportedBy:
+  - S_3
+  text: The AI system operates safely in real-world conditions.
+G_3.1:
+  supportedBy:
+  - S_3.1
+  text: The model is robust and resilient under a wide range of operational conditions.
+G_3.2:
+  supportedBy:
+  - Sn_3.2
+  text: Model is resistant to adversarial or malicious attacks.
+G_3.3:
+  supportedBy:
+  - Sn_3.3
+  text: Model can handle edge cases and perturbations without failure.
+G_3.4:
+  supportedBy:
+  - S_3.4
+  text: The model detects and mitigates unsafe behavior during operation.
+G_3.4.1:
+  supportedBy:
+  - Sn_3.4.1
+  text: Harmful behaviors are identified and constrained.
+G_3.4.2:
+  supportedBy:
+  - Sn_3.4.2
+  text: The model has a well-defined incident response and rollback procedure.
+G_3.5:
+  supportedBy:
+  - S_3.5
+  text: The model is regularly audited for safety post-deployment.
+G_3.5.1:
+  supportedBy:
+  - Sn_3.5.1
+  text: Post-deployment drift or unforeseen risks are detected.
+G_3.5.2:
+  supportedBy:
+  - Sn_3.5.2
+  text: The model operates with sufficient human oversight and accountability.
+G_4:
+  supportedBy:
+  - S_4
+  text: All potential safety risks are proactively identified and managed.
+G_4.1:
+  supportedBy:
+  - S_4.1
+  text: Risk assessments are conducted regularly.
+G_4.1.1:
+  supportedBy:
+  - Sn_4.1.1
+  text: Model safety risks are evaluated at each stage of the lifecycle.
+G_4.2:
+  supportedBy:
+  - S_4.2
+  text: Safety thresholds and boundaries are well-defined.
+G_4.2.1:
+  supportedBy:
+  - Sn_4.2.1
+  text: "The model\u2019s safety performance is quantifiable and measurable."
+G_5:
+  supportedBy:
+  - S_5
+  text: The AI system is governed with clear responsibility for safety.
+G_5.1:
+  supportedBy:
+  - S_5.1
+  text: Clear responsibilities are assigned for safety.
+G_5.1.1:
+  supportedBy:
+  - Sn_5.1.1
+  text: Safety decisions and failures are tracked and documented.
+G_5.2:
+  supportedBy:
+  - S_5.2
+  text: Human oversight of safety-related decisions is effective.
+G_5.2.1:
+  supportedBy:
+  - Sn_5.2.1
+  text: Human oversight ensures timely intervention in unsafe scenarios.
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  - G_3
+  - G_4
+  - G_5
+  text: Argument by demonstrating all aspects of operation ensure safety and minimize
+    harm.
+S_1:
+  supportedBy:
+  - G_1.1
+  - G_1.2
+  text: Argument by demonstrating safety is embedded in the design, training data,
+    and development process.
+S_1.1:
+  inContextOf:
+  - C_1.1
+  supportedBy:
+  - G_1.1.1
+  - G_1.1.2
+  text: Argument by demonstrating data safety during collection and validation.
+S_1.2:
+  inContextOf:
+  - C_1.2
+  supportedBy:
+  - G_1.2.1
+  - G_1.2.2
+  text: Argument by demonstrating risk assessment and mitigation during model training.
+S_2:
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  text: Argument by demonstrating explainability and transparency of safety mechanisms
+    to relevant stakeholders.
+S_2.1:
+  inContextOf:
+  - C_2.1
+  supportedBy:
+  - G_2.1.1
+  - G_2.1.2
+  text: Argument by providing clear documentation and transparency of safety mechanisms.
+S_2.2:
+  inContextOf:
+  - C_2.2
+  supportedBy:
+  - G_2.2.1
+  text: Argument by demonstrating model explainability and traceability for safety-critical
+    decisions.
+S_3:
+  supportedBy:
+  - G_3.1
+  - G_3.2
+  - G_3.3
+  - G_3.4
+  - G_3.5
+  text: Argument by demonstrating that the model is safe during deployment, operation,
+    and in response to real-world scenarios.
+S_3.1:
+  inContextOf:
+  - C_3.1
+  text: Argument by demonstrating robustness against perturbations and adversarial
+    attacks.
+  undeveloped: true
+S_3.4:
+  inContextOf:
+  - C_3.4
+  supportedBy:
+  - G_3.4.1
+  - G_3.4.2
+  text: Argument by demonstrating real-time safety monitoring and response mechanisms.
+S_3.5:
+  inContextOf:
+  - C_3.5
+  supportedBy:
+  - G_3.5.1
+  - G_3.5.2
+  text: Argument by demonstrating post-deployment safety audits and continuous monitoring.
+S_4:
+  supportedBy:
+  - G_4.1
+  - G_4.2
+  text: Argument by demonstrating a comprehensive safety risk management framework
+    throughout the lifecycle.
+S_4.1:
+  inContextOf:
+  - C_4.1
+  supportedBy:
+  - G_4.1.1
+  text: Argument by showing regular and ongoing safety risk evaluations.
+S_4.2:
+  inContextOf:
+  - C_4.2
+  supportedBy:
+  - G_4.2.1
+  text: Argument by showing safety-related acceptance criteria and thresholds.
+S_5:
+  supportedBy:
+  - G_5.1
+  - G_5.2
+  text: Argument by demonstrating clear governance and accountability structures to
+    ensure model safety.
+S_5.1:
+  inContextOf:
+  - C_5.1
+  supportedBy:
+  - G_5.1.1
+  text: Argument by demonstrating governance policies with defined safety roles.
+S_5.2:
+  inContextOf:
+  - C_5.2
+  supportedBy:
+  - G_5.2.1
+  text: Argument by showing sufficient human-in-the-loop and oversight mechanisms.
+Sn_1.1.1:
+  text: Data validation reports and checks for harmful content.
+Sn_1.1.2:
+  text: Safe labeling practices documented and monitored.
+Sn_1.2.1:
+  text: Test cases and stress tests showing robustness under perturbations.
+Sn_1.2.2:
+  text: Safety-specific loss functions or constraints applied during training.
+Sn_2.1.1:
+  text: Model cards and safety-specific documentation explaining safety decisions.
+Sn_2.1.2:
+  text: User-friendly safety explanations for non-experts.
+Sn_2.2.1:
+  text: Audit logs and traceability reports for safety decisions.
+Sn_3.2:
+  text: Adversarial testing reports and robustness metrics.
+Sn_3.3:
+  text: Test results showing robustness in outlier conditions.
+Sn_3.4.1:
+  text: Safety monitoring tools and automated responses to unsafe outputs.
+Sn_3.4.2:
+  text: Incident response documentation and rollback protocols.
+Sn_3.5.1:
+  text: Safety audit reports and real-time drift monitoring.
+Sn_3.5.2:
+  text: Human-in-the-loop or human-on-the-loop oversight reports.
+Sn_4.1.1:
+  text: Regular safety reviews, hazard analysis reports, and risk registers.
+Sn_4.2.1:
+  text: Safety metrics, performance benchmarks, and pass/fail criteria.
+Sn_5.1.1:
+  text: Governance documentation, incident reports, and safety logs.
+Sn_5.2.1:
+  text: Oversight reports and effectiveness evaluations.
