@@ -38,7 +38,7 @@ def _current_depth(line: str) -> int:
     return len(line) - len(line.lstrip('\t'))
 
 
-def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 1) -> Tuple[List[ComplexGSNNode], int]:
+def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tuple[List[ComplexGSNNode], int]:
     """
     Parse the current depth of a text-based GSN file
 
@@ -69,7 +69,7 @@ def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 1) -> Tup
 
         # next depth, recursive parse next depth to add to current
         if current_depth > depth:
-            children, line_num = _parse_gsn_block(lines, depth + 1, line_num - 1)   # -1 since not finished with line
+            children, line_num = _parse_gsn_block(lines, depth + 1, line_num - 1)  # -1 since not finished with line
             for child in children:
                 current_complex_node.add_node(child)
             continue
@@ -121,7 +121,9 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
         parent_body: Dict[str, Any] = {'text': node.text}  # all nodes have text
         # update subfields if complex
         if isinstance(node, ComplexGSNNode):
-            def __add_subfield(subnodes: List[GSNNode], subnodes_key: Literal['inContextOf', 'supportedBy'], prefix,
+            def __add_subfield(subnodes: List[GSNNode],
+                               subnodes_key: Literal['inContextOf', 'supportedBy'],
+                               prefix: str,
                                gid: int = 1) -> None:
                 """
                 Util subfunction that recursive parses a list of subnodes
@@ -257,6 +259,59 @@ def svg_to_png(svg_file_path: str, png_output_path: str, color: str = None) -> N
     cairosvg.svg2png(**params)
 
 
+def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
+    """
+    Lint and validate a file for formatting and spacing
+
+    :param gsn_outline_file_path: Path to GSN text file
+    :param format_inplace: Format the GSN text file inplace (Default: False)
+    """
+    # load file
+    with open(gsn_outline_file_path, 'r') as f:
+        lines = f.readlines()
+
+    # validate first
+    try:
+        _parse_gsn_block(lines.copy())  # copy to so lines are not empty later
+        print(f"GSN text file is valid")
+        # skip inplace linting if not requested
+        if not format_inplace:
+            return
+    except InvalidNodeSyntaxException as e:
+        print(f"Invalid GSN text file\n{e}", file=sys.stderr)
+        return
+
+    # lint in place: replace spaces with tabs and remove whitespace
+    print(f"Linting '{gsn_outline_file_path}' in place")
+    linted_lines = []
+
+    # lint each line
+    for l in lines:
+        # enforce tabs
+        cur_line = l.replace(4 * ' ', '\t')
+        # remove extraneous spaces
+        tab_prefix = _current_depth(cur_line) * '\t'
+        cur_line = f"{tab_prefix}{cur_line.removeprefix(tab_prefix).strip()}\n"
+        linted_lines.append(cur_line)
+
+    # verify ok
+    try:
+        _parse_gsn_block(linted_lines.copy())
+    except InvalidNodeSyntaxException as e:
+        print(f"Failed to verify linted file\n{e}\nSkipping file write", file=sys.stderr)
+        return
+
+    # linted lines valid, write to file
+    try:
+        with open(gsn_outline_file_path, 'w') as f:
+            f.writelines(linted_lines)
+    except Exception as e:
+        print(e)
+        exit(1)
+
+    print("Lint in-place completed")
+
+
 def _create_parser() -> ArgumentParser:
     """
    Create the Arg parser
@@ -285,6 +340,16 @@ def _create_parser() -> ArgumentParser:
                      'const': DEFAULT_GSN2X_BACKGROUND,
                      'default': None
                      }
+    # lint command
+    lint = commands.add_parser('lint',
+                               help="Lint a GSN document",
+                               description="Lint a GSN document")
+    lint.add_argument('gsn_text_file', **txt_in_args)
+    lint.add_argument('-f', '--format',
+                      action='store_true',
+                      help=f"Format the GSN document in place (Default: False)"
+                      )
+
 
     # txt2graph command
     text2graph = commands.add_parser('txt2graph',
@@ -316,6 +381,19 @@ def _create_parser() -> ArgumentParser:
     txt2yaml.add_argument('gsn_text_file', **txt_in_args)
     txt2yaml.add_argument('-o', '--gsn2x-outfile', **gsn_out_args)
 
+    # svg2png command
+    svg2png = commands.add_parser('svg2png',
+                                  help="Convert SVG file to PNG",
+                                  description="Convert SVG file to PNG")
+    svg2png.add_argument('gsn_svg_file', **svg_in_args)
+    svg2png.add_argument('-o', '--png-outfile',
+                         metavar="<png-outfile>",
+                         type=str,
+                         help=f"Path to write png output file (Default: {DEFAULT_GSN2X_PNG})",
+                         default=DEFAULT_GSN2X_PNG
+                         )
+    svg2png.add_argument('-c', '--hex-code', **hex_code_args)
+
     # set-background command
     set_background = commands.add_parser('set-background',
                                          help="Set the background color of the SVG file",
@@ -327,19 +405,6 @@ def _create_parser() -> ArgumentParser:
                                 help=f"Path to write png output file. Will update in place if no output provided"
                                 )
     set_background.add_argument('-c', '--hex-code', **hex_code_args, required=True)
-
-    # svg2png command
-    svg2png = commands.add_parser('svg2png',
-                                 help="Convert SVG file to PNG",
-                                 description="Convert SVG file to PNG")
-    svg2png.add_argument('gsn_svg_file', **svg_in_args)
-    svg2png.add_argument('-o', '--png-outfile',
-                        metavar="<png-outfile>",
-                        type=str,
-                        help=f"Path to write png output file (Default: {DEFAULT_GSN2X_PNG})",
-                        default=DEFAULT_GSN2X_PNG
-                        )
-    svg2png.add_argument('-c', '--hex-code', **hex_code_args)
 
     return parser
 
@@ -370,6 +435,9 @@ def main() -> None:
                                if args.svg_outfile else args.gsn_svg_file, args.hex_code)
         case 'svg2png':
             svg_to_png(args.gsn_svg_file, args.png_outfile, args.hex_code)
+
+        case 'lint':
+            lint_file(args.gsn_text_file, args.format)
 
 
 if __name__ == '__main__':

@@ -21,16 +21,18 @@ docker run --rm gsn-util
 ```
 
 ```
-usage: gsn-util [-h] {txt2graph,txt2yaml,set-background,svg2png} ...
+usage: gsn-util [-h] {lint,txt2graph,txt2yaml,svg2png,set-background} ...
 
 Util scripts for generating Goal Structured Notation graphs
 
 positional arguments:
-  {txt2graph,txt2yaml,set-background,svg2png}
+  {lint,txt2graph,txt2yaml,svg2png,set-background}
+    lint                Lint a GSN document
     txt2graph           Convert a text based GSN document to a GSN diagram
-    txt2yaml            Convert a text based GSN document to a valid gsn2x yaml file
-    set-background      Set the background color of the SVG file
+    txt2yaml            Convert a text based GSN document to a valid gsn2x
+                        yaml file
     svg2png             Convert SVG file to PNG
+    set-background      Set the background color of the SVG file
 
 options:
   -h, --help            show this help message and exit
