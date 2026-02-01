@@ -1,4 +1,5 @@
 import subprocess
+import sys
 from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal, Tuple
 from xml.dom import minidom
@@ -7,7 +8,7 @@ import cairosvg
 import yaml
 
 # '.' is needed for pip install .
-from .node import ComplexGSNNode, create_node, GSNNode, Goal
+from .node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException
 
 """
 File: __main__.py
@@ -349,11 +350,19 @@ def main() -> None:
     args = _create_parser().parse_args()
     match args.command:
         case 'txt2graph':
-            text_to_graph(args.gsn_text_file, args.gsn2x_yaml_outfile, args.gsn2x_out_dir, args.wrap, args.hex_code)
-            if args.gsn2x_png_outfile:
-                svg_to_png(f"{args.gsn2x_out_dir}/{DEFAULT_GSN2X_SVG}", args.sn2x_png_outfile, args.hex_code)
+            try:
+                text_to_graph(args.gsn_text_file, args.gsn2x_yaml_outfile, args.gsn2x_out_dir, args.wrap, args.hex_code)
+                if args.gsn2x_png_outfile:
+                    svg_to_png(f"{args.gsn2x_out_dir}/{DEFAULT_GSN2X_SVG}", args.sn2x_png_outfile, args.hex_code)
+            except InvalidNodeSyntaxException as e:
+                print(f"Invalid GSN text file\n{e}", file=sys.stderr)
+
         case 'to-yaml':
-            text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
+            try:
+                text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
+            except InvalidNodeSyntaxException as e:
+                print(f"Invalid GSN text file\n{e}", file=sys.stderr)
+
         case 'set-background':
             set_svg_background(args.gsn_svg_file,
                                args.svg_outfile
