@@ -327,18 +327,19 @@ def _create_parser() -> ArgumentParser:
                                 help=f"Path to write png output file. Will update in place if no output provided"
                                 )
     set_background.add_argument('-c', '--hex-code', **hex_code_args, required=True)
-    # to-png command
-    to_png = commands.add_parser('to-png',
+
+    # svg2png command
+    svg2png = commands.add_parser('svg2png',
                                  help="Convert SVG file to PNG",
                                  description="Convert SVG file to PNG")
-    to_png.add_argument('gsn_svg_file', **svg_in_args)
-    to_png.add_argument('-o', '--png-outfile',
+    svg2png.add_argument('gsn_svg_file', **svg_in_args)
+    svg2png.add_argument('-o', '--png-outfile',
                         metavar="<png-outfile>",
                         type=str,
                         help=f"Path to write png output file (Default: {DEFAULT_GSN2X_PNG})",
                         default=DEFAULT_GSN2X_PNG
                         )
-    to_png.add_argument('-c', '--hex-code', **hex_code_args)
+    svg2png.add_argument('-c', '--hex-code', **hex_code_args)
 
     return parser
 
@@ -367,7 +368,7 @@ def main() -> None:
             set_svg_background(args.gsn_svg_file,
                                args.svg_outfile
                                if args.svg_outfile else args.gsn_svg_file, args.hex_code)
-        case 'to-png':
+        case 'svg2png':
             svg_to_png(args.gsn_svg_file, args.png_outfile, args.hex_code)
 
 
