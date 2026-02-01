@@ -309,12 +309,12 @@ def _create_parser() -> ArgumentParser:
                             )
     text2graph.add_argument('-c', '--hex-code', **hex_code_args)
 
-    # to-yaml command
-    to_yaml = commands.add_parser('to-yaml',
-                                  help="Convert a text based GSN document to a valid gsn2x yaml file",
-                                  description="Convert a text based GSN document to a valid gsn2x yaml file")
-    to_yaml.add_argument('gsn_text_file', **txt_in_args)
-    to_yaml.add_argument('-o', '--gsn2x-outfile', **gsn_out_args)
+    # txt2yaml command
+    txt2yaml = commands.add_parser('txt2yaml',
+                                   help="Convert a text based GSN document to a valid gsn2x yaml file",
+                                   description="Convert a text based GSN document to a valid gsn2x yaml file")
+    txt2yaml.add_argument('gsn_text_file', **txt_in_args)
+    txt2yaml.add_argument('-o', '--gsn2x-outfile', **gsn_out_args)
 
     # set-background command
     set_background = commands.add_parser('set-background',
@@ -357,7 +357,7 @@ def main() -> None:
             except InvalidNodeSyntaxException as e:
                 print(f"Invalid GSN text file\n{e}", file=sys.stderr)
 
-        case 'to-yaml':
+        case 'txt2yaml':
             try:
                 text_to_yaml(args.gsn_text_file, args.gsn2x_outfile)
             except InvalidNodeSyntaxException as e:
