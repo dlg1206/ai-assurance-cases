@@ -1,6 +1,6 @@
 import subprocess
 from argparse import ArgumentParser
-from typing import List, Dict, Any, Literal
+from typing import List, Dict, Any, Literal, Tuple
 from xml.dom import minidom
 
 import cairosvg
@@ -37,18 +37,21 @@ def _current_depth(line: str) -> int:
     return len(line) - len(line.lstrip('\t'))
 
 
-def _parse_gsn_block(lines: List[str], depth: int = 0) -> List[ComplexGSNNode]:
+def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 1) -> Tuple[List[ComplexGSNNode], int]:
     """
     Parse the current depth of a text-based GSN file
 
     :param lines: Lines of GSN text to parse
     :param depth: Current depth of block (Default: 0)
-    :return: List of goals and subgoals
+    :param line_num: Current line number (Default: 1)
+    :return: List of goals and subgoals, the new current line
     """
     goals = []
     current_complex_node: ComplexGSNNode | None = None
     while lines:
         line = lines.pop(0)
+        # update line number
+        line_num += 1
         # skip empty lines or comments
         if not line.strip() or line.strip().startswith('#'):
             continue
@@ -65,13 +68,13 @@ def _parse_gsn_block(lines: List[str], depth: int = 0) -> List[ComplexGSNNode]:
 
         # next depth, recursive parse next depth to add to current
         if current_depth > depth:
-            children = _parse_gsn_block(lines, depth + 1)
+            children, line_num = _parse_gsn_block(lines, depth + 1, line_num - 1)   # -1 since not finished with line
             for child in children:
                 current_complex_node.add_node(child)
             continue
 
         # parse the current line
-        current_node = create_node(line)
+        current_node = create_node(line_num, line)
         # add if goal
         if isinstance(current_node, Goal):
             goals.append(current_node)
@@ -87,7 +90,7 @@ def _parse_gsn_block(lines: List[str], depth: int = 0) -> List[ComplexGSNNode]:
             current_complex_node = current_node
 
     # return all goals for this block
-    return goals
+    return goals, line_num
 
 
 def _to_gsn2x_dict(nodes: List[GSNNode],
@@ -196,7 +199,7 @@ def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> Non
     with open(gsn_outline_file_path, 'r') as f:
         lines = f.readlines()
     # recursive parse the GSN file
-    gsn_data = _parse_gsn_block(lines)
+    gsn_data, _ = _parse_gsn_block(lines)
 
     # convert to gsn2x format and save to file
     gsn_dict = _to_gsn2x_dict(gsn_data)

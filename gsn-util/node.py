@@ -25,14 +25,16 @@ class InvalidNodeException(Exception):
 
 
 class InvalidNodeSyntaxException(Exception):
-    def __init__(self, invalid_line: str):
+    def __init__(self, invalid_line_num: int, invalid_line: str):
         """
         Malformed GSN line
 
+        :param invalid_line_num: Line number in file where error occurred
         :param invalid_line: Invalid GSN line
         """
-        super().__init__(
-            f"'{invalid_line.strip()}' must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
+        super().__init__(f"L{invalid_line_num}: '{invalid_line.strip()}'\n"
+                         f"Line must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
+        self._invalid_line_num = invalid_line_num
         self._invalid_line = invalid_line
 
 
@@ -253,10 +255,11 @@ def _create_node(key: str, text: str) -> GSNNode:
     raise InvalidNodeException(key)
 
 
-def create_node(line: str) -> GSNNode:
+def create_node(line_num: int, line: str) -> GSNNode:
     """
     Public wrapper that parses a GSN text line into node
 
+    :param line_num: Line number of GSN line
     :param line: GSN line to parse
     :raises InvalidNodeSyntaxException: If the line does not follow the correct syntax
     :return: GSN node
@@ -264,4 +267,4 @@ def create_node(line: str) -> GSNNode:
     try:
         return _create_node(*line.strip().split(': '))
     except TypeError:
-        raise InvalidNodeSyntaxException(line)
+        raise InvalidNodeSyntaxException(line_num, line)
