@@ -1,14 +1,13 @@
 import subprocess
-import sys
 from argparse import ArgumentParser
 from typing import List, Dict, Any, Literal, Tuple
 from xml.dom import minidom
 
 import cairosvg
+import sys
 import yaml
 
-# '.' is needed for pip install .
-from .node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException
+from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException
 
 """
 File: __main__.py
@@ -349,7 +348,6 @@ def _create_parser() -> ArgumentParser:
                       action='store_true',
                       help=f"Format the GSN document in place (Default: False)"
                       )
-
 
     # txt2graph command
     text2graph = commands.add_parser('txt2graph',

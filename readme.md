@@ -65,7 +65,7 @@ python3 -m venv venv
 3. Install dependencies
 
 ```bash
-pip install --prefer-binary -r requirements.txt
+pip install -r requirements.txt
 ```
 
 4. Run the program
