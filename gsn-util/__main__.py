@@ -7,7 +7,7 @@ import cairosvg
 import sys
 import yaml
 
-from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException
+from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException
 
 """
 File: __main__.py
@@ -44,6 +44,7 @@ def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tup
     :param lines: Lines of GSN text to parse
     :param depth: Current depth of block (Default: 0)
     :param line_num: Current line number (Default: 1)
+    :raises InvalidNodeSyntaxException: If GSN file is malformed
     :return: List of goals and subgoals, the new current line
     """
     goals = []
@@ -74,7 +75,11 @@ def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tup
             continue
 
         # parse the current line
-        current_node = create_node(line_num, line)
+        try:
+            current_node = create_node(line)
+        except (InvalidTagException, ValueError) as e:
+            raise InvalidNodeSyntaxException(line_num, line, str(e))
+
         # add if goal
         if isinstance(current_node, Goal):
             goals.append(current_node)
@@ -305,7 +310,7 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
         with open(gsn_outline_file_path, 'w') as f:
             f.writelines(linted_lines)
     except Exception as e:
-        print(e)
+        print(e, file=sys.stderr)
         exit(1)
 
     print("Lint in-place completed")

@@ -13,7 +13,7 @@ description: Classes for representing GSN nodes
 # EXCEPTIONS
 #
 
-class InvalidNodeException(Exception):
+class InvalidTagException(Exception):
     def __init__(self, invalid_tag: str):
         """
         Invalid GSN node tag
@@ -25,17 +25,22 @@ class InvalidNodeException(Exception):
 
 
 class InvalidNodeSyntaxException(Exception):
-    def __init__(self, invalid_line_num: int, invalid_line: str):
+    def __init__(self, invalid_line_num: int, invalid_line: str, reason: str):
         """
         Malformed GSN line
 
         :param invalid_line_num: Line number in file where error occurred
         :param invalid_line: Invalid GSN line
+        :param reason: Reason why line is malformed
         """
-        super().__init__(f"L{invalid_line_num}: '{invalid_line.strip()}'\n"
-                         f"Line must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
+        msg = (f"L{invalid_line_num} | {invalid_line.strip()}\n"
+               f"{reason}\n"
+               f"Line must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
+        super().__init__(msg)
+
         self._invalid_line_num = invalid_line_num
         self._invalid_line = invalid_line
+        self._reason = reason
 
 
 #
@@ -235,9 +240,14 @@ def _create_node(key: str, text: str) -> GSNNode:
 
     :param key: GSN key
     :param text: Text for node
+    :raises ValueError: If the text content is missing
     :raises InvalidNodeException: If key is not recognized a GSN key
     :return: GSN node
     """
+    # ensure text present
+    text = text.strip()
+    if not text:
+        raise ValueError("Missing text")
     match key.strip().lower():
         case 'goal' | 'g':
             return Goal(text)
@@ -252,19 +262,15 @@ def _create_node(key: str, text: str) -> GSNNode:
         case 'solution' | 'sn':
             return Solution(text)
     # unknown key
-    raise InvalidNodeException(key)
+    raise InvalidTagException(key)
 
 
-def create_node(line_num: int, line: str) -> GSNNode:
+def create_node(line: str) -> GSNNode:
     """
     Public wrapper that parses a GSN text line into node
 
-    :param line_num: Line number of GSN line
     :param line: GSN line to parse
     :raises InvalidNodeSyntaxException: If the line does not follow the correct syntax
     :return: GSN node
     """
-    try:
-        return _create_node(*line.strip().split(': '))
-    except TypeError:
-        raise InvalidNodeSyntaxException(line_num, line)
+    return _create_node(*line.strip().split(':', 1))
