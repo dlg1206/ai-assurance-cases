@@ -1,306 +1,219 @@
-C_1.1:
-  text: Data governance and risk management policies.
-C_1.2:
-  text: Risk management framework and threat models.
-C_2.1:
-  text: Safety documentation requirements.
-C_2.2:
-  text: Traceability and auditability requirements for safety systems.
-C_3.1:
-  text: Defined safety risk thresholds and adversarial threat models.
-C_3.4:
-  text: Continuous monitoring and incident response systems.
-C_3.5:
-  text: Continuous safety auditing framework and monitoring infrastructure.
-C_4.1:
-  text: Risk management framework, hazard analysis, and safety reviews.
-C_4.2:
-  text: Defined risk thresholds for acceptable safety levels.
-C_5.1:
-  text: Governance framework and responsibility matrices.
-C_5.2:
-  text: Defined human-in-the-loop policies and safety decision review protocols.
+A_0:
+  text: Sufficiently Safe is defined by the application domain
+A_1.1.1.1:
+  text: Correct labels have been defined for datapoints
+A_1.1.2:
+  text: The domain is defined
+A_1.2.2.4:
+  text: Minimum model metrics have been defined
+C_1:
+  text: Safe means to minimize harm
+C_1.2.2.1:
+  text: There are many methods of training a model, e.g. K-means, clustering, transformers,
+    etc
+C_1.2.2.3:
+  text: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy,
+    Specificity
+C_1.4:
+  text: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy,
+    Specificity
+C_2:
+  text: This goal applies only to models that undergo an explicit training
 G_0:
+  inContextOf:
+  - A_0
+  - C_1
   supportedBy:
   - S_0
   text: The model is sufficiently safe
 G_1:
   supportedBy:
   - S_1
-  text: Safety considerations are integrated during model training.
+  text: The model is sufficiently trained
 G_1.1:
   supportedBy:
   - S_1.1
-  text: Data used for training is safe and poses no harm.
+  text: Training data is safe
 G_1.1.1:
   supportedBy:
-  - Sn_1.1.1
-  text: Data does not contain harmful or biased information.
+  - G_1.1.1.1
+  - G_1.1.1.2
+  - G_1.1.1.3
+  text: The data is labeled correctly (sound)
+G_1.1.1.1:
+  inContextOf:
+  - A_1.1.1.1
+  text: Each datapoint is labeled accurately
+  undeveloped: true
+G_1.1.1.2:
+  inContextOf:
+  - J_1.1.1.2
+  text: Each datapoint is labeled consistently
+  undeveloped: true
+G_1.1.1.3:
+  inContextOf:
+  - J_1.1.1.3
+  text: Each datapoint has sufficient labels
+  undeveloped: true
 G_1.1.2:
+  inContextOf:
+  - A_1.1.2
   supportedBy:
-  - Sn_1.1.2
-  text: Data labeling is safe and does not introduce risk.
+  - G_1.1.2.1
+  - G_1.1.2.2
+  text: The data is representative of the domain (complete)
+G_1.1.2.1:
+  text: There is a sufficient quantity of datapoints
+  undeveloped: true
+G_1.1.2.2:
+  text: Each datapoint is representative of the domain
+  undeveloped: true
 G_1.2:
   supportedBy:
   - S_1.2
-  text: Safety risks during training are identified and mitigated.
+  text: Training method is safe
 G_1.2.1:
+  inContextOf:
+  - J_1.2.1
   supportedBy:
-  - Sn_1.2.1
-  text: Model does not overfit or behave unpredictably in edge cases.
+  - G_1.2.1.1
+  - G_1.2.1.2
+  - G_1.2.1.3
+  - G_1.2.1.4
+  text: Data is used correctly for training
+G_1.2.1.1:
+  supportedBy:
+  - Sn_1.2.1.1
+  text: Data is properly segmented
+G_1.2.1.2:
+  supportedBy:
+  - Sn_1.2.1.2
+  text: Only training data is used during model training
+G_1.2.1.3:
+  supportedBy:
+  - Sn_1.2.1.3
+  text: Only validation data is used during model evaluation
+G_1.2.1.4:
+  supportedBy:
+  - Sn_1.2.1.4
+  text: Testing data is only used during final model evaluation
 G_1.2.2:
   supportedBy:
-  - Sn_1.2.2
-  text: Safety-related failures are minimized.
+  - G_1.2.2.1
+  - G_1.2.2.2
+  text: Training technique is safe
+G_1.2.2.1:
+  inContextOf:
+  - C_1.2.2.1
+  text: Technique is reputable
+  undeveloped: true
+G_1.2.2.2:
+  inContextOf:
+  - J_1.2.2.2
+  - C_1.2.2.3
+  - A_1.2.2.4
+  supportedBy:
+  - Sn_1.2.2.2
+  text: The model is trained for a sufficient number of epochs
+G_1.3:
+  supportedBy:
+  - S_1.3
+  text: Model is resilient
+G_1.3.1:
+  supportedBy:
+  - Sn_1.3.1
+  text: Model is trained to account for adversarial examples
+G_1.3.2:
+  supportedBy:
+  - Sn_1.3.2
+  text: Adversarial examples are relevant to the data
+G_1.4:
+  inContextOf:
+  - C_1.4
+  supportedBy:
+  - Sn_1.4
+  text: The best performing model is chosen
 G_2:
   supportedBy:
   - S_2
-  text: The model's safety mechanisms are explainable.
-G_2.1:
-  supportedBy:
-  - S_2.1
-  text: Safety features and safeguards are understandable to users and auditors.
-G_2.1.1:
-  supportedBy:
-  - Sn_2.1.1
-  text: Safety mechanisms are effectively communicated.
-G_2.1.2:
-  supportedBy:
-  - Sn_2.1.2
-  text: Safety-related explanations are accessible for intended users.
-G_2.2:
-  supportedBy:
-  - S_2.2
-  text: "The model\u2019s behavior can be traced to its safety features."
-G_2.2.1:
-  supportedBy:
-  - Sn_2.2.1
-  text: Safety decisions are backed by verifiable evidence.
+  text: The model is operated safely
 G_3:
   supportedBy:
   - S_3
-  text: The AI system operates safely in real-world conditions.
-G_3.1:
-  supportedBy:
-  - S_3.1
-  text: The model is robust and resilient under a wide range of operational conditions.
-G_3.2:
-  supportedBy:
-  - Sn_3.2
-  text: Model is resistant to adversarial or malicious attacks.
-G_3.3:
-  supportedBy:
-  - Sn_3.3
-  text: Model can handle edge cases and perturbations without failure.
-G_3.4:
-  supportedBy:
-  - S_3.4
-  text: The model detects and mitigates unsafe behavior during operation.
-G_3.4.1:
-  supportedBy:
-  - Sn_3.4.1
-  text: Harmful behaviors are identified and constrained.
-G_3.4.2:
-  supportedBy:
-  - Sn_3.4.2
-  text: The model has a well-defined incident response and rollback procedure.
-G_3.5:
-  supportedBy:
-  - S_3.5
-  text: The model is regularly audited for safety post-deployment.
-G_3.5.1:
-  supportedBy:
-  - Sn_3.5.1
-  text: Post-deployment drift or unforeseen risks are detected.
-G_3.5.2:
-  supportedBy:
-  - Sn_3.5.2
-  text: The model operates with sufficient human oversight and accountability.
-G_4:
-  supportedBy:
-  - S_4
-  text: All potential safety risks are proactively identified and managed.
-G_4.1:
-  supportedBy:
-  - S_4.1
-  text: Risk assessments are conducted regularly.
-G_4.1.1:
-  supportedBy:
-  - Sn_4.1.1
-  text: Model safety risks are evaluated at each stage of the lifecycle.
-G_4.2:
-  supportedBy:
-  - S_4.2
-  text: Safety thresholds and boundaries are well-defined.
-G_4.2.1:
-  supportedBy:
-  - Sn_4.2.1
-  text: "The model\u2019s safety performance is quantifiable and measurable."
-G_5:
-  supportedBy:
-  - S_5
-  text: The AI system is governed with clear responsibility for safety.
-G_5.1:
-  supportedBy:
-  - S_5.1
-  text: Clear responsibilities are assigned for safety.
-G_5.1.1:
-  supportedBy:
-  - Sn_5.1.1
-  text: Safety decisions and failures are tracked and documented.
-G_5.2:
-  supportedBy:
-  - S_5.2
-  text: Human oversight of safety-related decisions is effective.
-G_5.2.1:
-  supportedBy:
-  - Sn_5.2.1
-  text: Human oversight ensures timely intervention in unsafe scenarios.
+  text: The model is explainable
+J_1:
+  text: A sufficiently trained model is more robust and operates more safely in deployment
+J_1.1:
+  text: High quality data increases model quality and reliability
+J_1.1.1.2:
+  text: Similar datapoints should have similar labels to ensure consistency
+J_1.1.1.3:
+  text: Excessive or minimal labeling can lead to over or under fitting, reducing
+    model reliability
+J_1.2.1:
+  text: Improper use of training data can produce unreliable metrics
+J_1.2.2.2:
+  text: Excessive or minimal epochs can lead to over or under fitting, reducing model
+    reliability
+J_3:
+  text: An explainable model supports safety by enabling verification, validation,
+    and accountability of model decisions in safety-critical contexts.
 S_0:
   supportedBy:
   - G_1
   - G_2
   - G_3
-  - G_4
-  - G_5
-  text: Argument by demonstrating all aspects of operation ensure safety and minimize
-    harm.
+  text: Argument by demonstrating all aspects of training, operation, and fault tolerance
+    are safe and minimize harm.
 S_1:
+  inContextOf:
+  - J_1
+  - C_2
   supportedBy:
   - G_1.1
   - G_1.2
+  - G_1.3
+  - G_1.4
   text: Argument by demonstrating safety is embedded in the design, training data,
-    and development process.
+    and training process
 S_1.1:
   inContextOf:
-  - C_1.1
+  - J_1.1
   supportedBy:
   - G_1.1.1
   - G_1.1.2
-  text: Argument by demonstrating data safety during collection and validation.
+  text: Argument by demonstrating data integrity and relevance
 S_1.2:
-  inContextOf:
-  - C_1.2
   supportedBy:
   - G_1.2.1
   - G_1.2.2
-  text: Argument by demonstrating risk assessment and mitigation during model training.
+  text: Argument by demonstrating reliability and rigor of training
+S_1.3:
+  supportedBy:
+  - G_1.3.1
+  - G_1.3.2
+  text: Argument by demonstrating use of adversarial training
 S_2:
-  supportedBy:
-  - G_2.1
-  - G_2.2
-  text: Argument by demonstrating explainability and transparency of safety mechanisms
-    to relevant stakeholders.
-S_2.1:
-  inContextOf:
-  - C_2.1
-  supportedBy:
-  - G_2.1.1
-  - G_2.1.2
-  text: Argument by providing clear documentation and transparency of safety mechanisms.
-S_2.2:
-  inContextOf:
-  - C_2.2
-  supportedBy:
-  - G_2.2.1
-  text: Argument by demonstrating model explainability and traceability for safety-critical
-    decisions.
-S_3:
-  supportedBy:
-  - G_3.1
-  - G_3.2
-  - G_3.3
-  - G_3.4
-  - G_3.5
-  text: Argument by demonstrating that the model is safe during deployment, operation,
-    and in response to real-world scenarios.
-S_3.1:
-  inContextOf:
-  - C_3.1
-  text: Argument by demonstrating robustness against perturbations and adversarial
-    attacks.
+  text: Argument by demonstrating safety in deployment
   undeveloped: true
-S_3.4:
+S_3:
   inContextOf:
-  - C_3.4
-  supportedBy:
-  - G_3.4.1
-  - G_3.4.2
-  text: Argument by demonstrating real-time safety monitoring and response mechanisms.
-S_3.5:
-  inContextOf:
-  - C_3.5
-  supportedBy:
-  - G_3.5.1
-  - G_3.5.2
-  text: Argument by demonstrating post-deployment safety audits and continuous monitoring.
-S_4:
-  supportedBy:
-  - G_4.1
-  - G_4.2
-  text: Argument by demonstrating a comprehensive safety risk management framework
-    throughout the lifecycle.
-S_4.1:
-  inContextOf:
-  - C_4.1
-  supportedBy:
-  - G_4.1.1
-  text: Argument by showing regular and ongoing safety risk evaluations.
-S_4.2:
-  inContextOf:
-  - C_4.2
-  supportedBy:
-  - G_4.2.1
-  text: Argument by showing safety-related acceptance criteria and thresholds.
-S_5:
-  supportedBy:
-  - G_5.1
-  - G_5.2
-  text: Argument by demonstrating clear governance and accountability structures to
-    ensure model safety.
-S_5.1:
-  inContextOf:
-  - C_5.1
-  supportedBy:
-  - G_5.1.1
-  text: Argument by demonstrating governance policies with defined safety roles.
-S_5.2:
-  inContextOf:
-  - C_5.2
-  supportedBy:
-  - G_5.2.1
-  text: Argument by showing sufficient human-in-the-loop and oversight mechanisms.
-Sn_1.1.1:
-  text: Data validation reports and checks for harmful content.
-Sn_1.1.2:
-  text: Safe labeling practices documented and monitored.
-Sn_1.2.1:
-  text: Test cases and stress tests showing robustness under perturbations.
-Sn_1.2.2:
-  text: Safety-specific loss functions or constraints applied during training.
-Sn_2.1.1:
-  text: Model cards and safety-specific documentation explaining safety decisions.
-Sn_2.1.2:
-  text: User-friendly safety explanations for non-experts.
-Sn_2.2.1:
-  text: Audit logs and traceability reports for safety decisions.
-Sn_3.2:
-  text: Adversarial testing reports and robustness metrics.
-Sn_3.3:
-  text: Test results showing robustness in outlier conditions.
-Sn_3.4.1:
-  text: Safety monitoring tools and automated responses to unsafe outputs.
-Sn_3.4.2:
-  text: Incident response documentation and rollback protocols.
-Sn_3.5.1:
-  text: Safety audit reports and real-time drift monitoring.
-Sn_3.5.2:
-  text: Human-in-the-loop or human-on-the-loop oversight reports.
-Sn_4.1.1:
-  text: Regular safety reviews, hazard analysis reports, and risk registers.
-Sn_4.2.1:
-  text: Safety metrics, performance benchmarks, and pass/fail criteria.
-Sn_5.1.1:
-  text: Governance documentation, incident reports, and safety logs.
-Sn_5.2.1:
-  text: Oversight reports and effectiveness evaluations.
+  - J_3
+  text: Argument by demonstrating safety in deployment
+  undeveloped: true
+Sn_1.2.1.1:
+  text: Use a 70/15/15 train/validation/test split
+Sn_1.2.1.2:
+  text: Training pipeline enforces separation of training and non-training data
+Sn_1.2.1.3:
+  text: Training pipeline enforces separation of training and non-training data
+Sn_1.2.1.4:
+  text: Test dataset is accessed only after model selection is complete
+Sn_1.2.2.2:
+  text: The model is trained until the minimum model metrics have been achieved
+Sn_1.3.1:
+  text: Training subset includes adversarial examples
+Sn_1.3.2:
+  text: Generate adversarial examples from training data
+Sn_1.4:
+  text: Model has the highest model metrics

@@ -1,118 +1,102 @@
-# docker run --rm -v "$(pwd)/safety:/gsn2x" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety:/gsn" gsn-util lint safety.gsn.txt -f
+# docker run --rm -v "$(pwd)/safety:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
 # AI Safety Assurance Argument
 
 Goal: The model is sufficiently safe
-Strategy: Argument by demonstrating all aspects of operation ensure safety and minimize harm.
+Assumption: Sufficiently Safe is defined by the application domain
+Context: Safe means to minimize harm
+Strategy: Argument by demonstrating all aspects of training, operation, and fault tolerance are safe and minimize harm.
 
 
 	### 1. Model Training for Safety
-	Goal: Safety considerations are integrated during model training.
-	Strategy: Argument by demonstrating safety is embedded in the design, training data, and development process.
-	
-		 Goal: Data used for training is safe and poses no harm.
-		 Strategy: Argument by demonstrating data safety during collection and validation.
-		 Context: Data governance and risk management policies.
-		 
-			Goal: Data does not contain harmful or biased information.
-			Solution: Data validation reports and checks for harmful content.
-			 
-			Goal: Data labeling is safe and does not introduce risk.
-			Solution: Safe labeling practices documented and monitored.
-	
-		Goal: Safety risks during training are identified and mitigated.
-		Strategy: Argument by demonstrating risk assessment and mitigation during model training.
-		Context: Risk management framework and threat models.
-			Goal: Model does not overfit or behave unpredictably in edge cases.
-			Solution: Test cases and stress tests showing robustness under perturbations.
+	Goal: The model is sufficiently trained
+	Strategy: Argument by demonstrating safety is embedded in the design, training data, and training process
+	Justification: A sufficiently trained model is more robust and operates more safely in deployment
+	Context: This goal applies only to models that undergo an explicit training
 
-			Goal: Safety-related failures are minimized.
-			Solution: Safety-specific loss functions or constraints applied during training.
-	
-	
-	### 2. Model Transparency for Safety
-	Goal: The model's safety mechanisms are explainable.
-	Strategy: Argument by demonstrating explainability and transparency of safety mechanisms to relevant stakeholders.
-	
-		Goal: Safety features and safeguards are understandable to users and auditors.
-		Strategy: Argument by providing clear documentation and transparency of safety mechanisms.
-		Context: Safety documentation requirements.
+		Goal: Training data is safe
+		Strategy: Argument by demonstrating data integrity and relevance
+		Justification: High quality data increases model quality and reliability
 
-			Goal: Safety mechanisms are effectively communicated.
-			Solution: Model cards and safety-specific documentation explaining safety decisions.
+			# todo - papers for ensuring data quality
+			# data is sound
+			Goal: The data is labeled correctly (sound)
+				# accuracy / soundness
+				Goal: Each datapoint is labeled accurately
+				Assumption: Correct labels have been defined for datapoints
 
-			Goal: Safety-related explanations are accessible for intended users.
-			Solution: User-friendly safety explanations for non-experts.
+				# precision
+				Goal: Each datapoint is labeled consistently
+				Justification: Similar datapoints should have similar labels to ensure consistency
 
-		Goal: The model’s behavior can be traced to its safety features.
-		Strategy: Argument by demonstrating model explainability and traceability for safety-critical decisions.
-		Context: Traceability and auditability requirements for safety systems.
+				# completeness
+				Goal: Each datapoint has sufficient labels
+				Justification: Excessive or minimal labeling can lead to over or under fitting, reducing model reliability
+				# todo - replace with sn
+				# Assumption: Sufficient labeling has been defined
 
-			Goal: Safety decisions are backed by verifiable evidence.
-			Solution: Audit logs and traceability reports for safety decisions.
-	
-	
-	### 3. Model Operation for Safety
-	Goal: The AI system operates safely in real-world conditions.
-	Strategy: Argument by demonstrating that the model is safe during deployment, operation, and in response to real-world scenarios.
-	
-		Goal: The model is robust and resilient under a wide range of operational conditions.
-		Strategy: Argument by demonstrating robustness against perturbations and adversarial attacks.
-		Context: Defined safety risk thresholds and adversarial threat models.
+			# data is complete
+			Goal: The data is representative of the domain (complete)
+			Assumption: The domain is defined
+				# quantity
+				Goal: There is a sufficient quantity of datapoints
+				# solution: statistically significant sample size?
 
-		Goal: Model is resistant to adversarial or malicious attacks.
-		Solution: Adversarial testing reports and robustness metrics.
+				Goal: Each datapoint is representative of the domain
+				# solution: sampled from deployment? argue that it's related
 
-		Goal: Model can handle edge cases and perturbations without failure.
-		Solution: Test results showing robustness in outlier conditions.
-	
-		Goal: The model detects and mitigates unsafe behavior during operation.
-		Strategy: Argument by demonstrating real-time safety monitoring and response mechanisms.
-		Context: Continuous monitoring and incident response systems.
-			Goal: Harmful behaviors are identified and constrained.
-			Solution: Safety monitoring tools and automated responses to unsafe outputs.
-			
-			Goal: The model has a well-defined incident response and rollback procedure.
-			Solution: Incident response documentation and rollback protocols.
-	
-		Goal: The model is regularly audited for safety post-deployment.
-		Strategy: Argument by demonstrating post-deployment safety audits and continuous monitoring.
-		Context: Continuous safety auditing framework and monitoring infrastructure.
-			Goal: Post-deployment drift or unforeseen risks are detected.
-			Solution: Safety audit reports and real-time drift monitoring.
-			
-			Goal: The model operates with sufficient human oversight and accountability.
-			Solution: Human-in-the-loop or human-on-the-loop oversight reports.
-	
-	
-	### 4. Safety Risk Management
-	Goal: All potential safety risks are proactively identified and managed.
-	Strategy: Argument by demonstrating a comprehensive safety risk management framework throughout the lifecycle.
-	
-		Goal: Risk assessments are conducted regularly.
-		Strategy: Argument by showing regular and ongoing safety risk evaluations.
-		Context: Risk management framework, hazard analysis, and safety reviews.
-			Goal: Model safety risks are evaluated at each stage of the lifecycle.
-			Solution: Regular safety reviews, hazard analysis reports, and risk registers.
-	
-		Goal: Safety thresholds and boundaries are well-defined.
-		Strategy: Argument by showing safety-related acceptance criteria and thresholds.
-		Context: Defined risk thresholds for acceptable safety levels.
-			Goal: The model’s safety performance is quantifiable and measurable.
-			Solution: Safety metrics, performance benchmarks, and pass/fail criteria.
-	
-	
-	### 5. Accountability and Governance for Safety
-	Goal: The AI system is governed with clear responsibility for safety.
-	Strategy: Argument by demonstrating clear governance and accountability structures to ensure model safety.
-	
-		Goal: Clear responsibilities are assigned for safety.
-		Strategy: Argument by demonstrating governance policies with defined safety roles.
-		Context: Governance framework and responsibility matrices.
-			Goal: Safety decisions and failures are tracked and documented.
-			Solution: Governance documentation, incident reports, and safety logs.
-	
-		Goal: Human oversight of safety-related decisions is effective.
-		Strategy: Argument by showing sufficient human-in-the-loop and oversight mechanisms.
-		Context: Defined human-in-the-loop policies and safety decision review protocols.
-			Goal: Human oversight ensures timely intervention in unsafe scenarios.
-			Solution: Oversight reports and effectiveness evaluations.
+
+		Goal: Training method is safe
+		Strategy: Argument by demonstrating reliability and rigor of training
+
+			Goal: Data is used correctly for training
+			Justification: Improper use of training data can produce unreliable metrics
+				Goal: Data is properly segmented
+				Solution: Use a 70/15/15 train/validation/test split
+
+				Goal: Only training data is used during model training
+				Solution: Training pipeline enforces separation of training and non-training data
+
+				Goal: Only validation data is used during model evaluation
+				Solution: Training pipeline enforces separation of training and non-training data
+
+				Goal: Testing data is only used during final model evaluation
+				Solution: Test dataset is accessed only after model selection is complete
+
+			Goal: Training technique is safe
+				# todo - papers on what makes a training method sound?
+				Goal: Technique is reputable
+				Context: There are many methods of training a model, e.g. K-means, clustering, transformers, etc
+				# sn: in practice? Can mix and match techniques
+
+				Goal: The model is trained for a sufficient number of epochs
+				Justification: Excessive or minimal epochs can lead to over or under fitting, reducing model reliability
+				Context: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy, Specificity
+				Assumption: Minimum model metrics have been defined
+				Solution: The model is trained until the minimum model metrics have been achieved
+
+
+		Goal: Model is resilient
+		Strategy: Argument by demonstrating use of adversarial training
+			Goal: Model is trained to account for adversarial examples
+			Solution: Training subset includes adversarial examples
+
+			Goal: Adversarial examples are relevant to the data
+			Solution: Generate adversarial examples from training data
+
+		Goal: The best performing model is chosen
+		Context: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy, Specificity
+		Solution: Model has the highest model metrics
+
+
+	### 2. Model operation for Safety
+	Goal: The model is operated safely
+	Strategy: Argument by demonstrating safety in deployment
+
+
+	### 3. Model transparency for Safety
+	Goal: The model is explainable
+	Strategy: Argument by demonstrating safety in deployment
+	Justification: An explainable model supports safety by enabling verification, validation, and accountability of model decisions in safety-critical contexts.
+
+	# todo - other deployment methods? ie prompting, few shot, rag etc
