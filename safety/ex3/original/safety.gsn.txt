@@ -1,0 +1,18 @@
+# docker run --rm -v "$(pwd)/safety/ex3/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+
+Goal: The model is deployed safely
+Strategy: Argument by demonstrating safety in deployment and operation
+    Goal: The model is deployed in the environment it was trained for
+    Solution: The model is not used outside its intended purpose
+
+    Goal: Model input has been sanitized
+    Justification: Raw and unsanitized input can lead to unexpected behavior
+    Assumption: Sanitized input has been defined
+    Solution: Each input has properly and consistently been sanitized
+
+    Goal: The model can handle edge cases within a margin of error
+    Strategy: Argument by demonstrating limits the model
+    Assumption: Acceptable margin of error has been defined
+        Goal: The model can detect edge cases
+
+        Goal: The model does not perform an action if edge case detection
