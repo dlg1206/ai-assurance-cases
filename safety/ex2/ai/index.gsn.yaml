@@ -1,0 +1,120 @@
+A_2.4:
+  text: Minimum acceptable thresholds for all relevant model metrics have been defined
+    prior to training
+C_1.1:
+  text: Dataset segmentation ensures unbiased evaluation and prevents information
+    leakage
+C_1.2:
+  text: Model parameter updates include gradient descent and backpropagation steps
+C_1.3:
+  text: Validation data is used to guide hyperparameter tuning and early stopping
+C_1.4:
+  text: Test data provides an unbiased estimate of real-world performance
+C_2.1:
+  text: Common training techniques include supervised learning with gradient-based
+    optimization
+C_2.3:
+  text: Model performance is evaluated using metrics such as False Positive Rate,
+    Recall, Precision, F1 Score, Accuracy, and Specificity
+G_0:
+  supportedBy:
+  - S_0
+  text: Training method is safe
+G_1:
+  inContextOf:
+  - J_1
+  supportedBy:
+  - S_1
+  text: Data is used correctly for training
+G_1.1:
+  inContextOf:
+  - C_1.1
+  supportedBy:
+  - Sn_1.1
+  text: Data is properly segmented into training, validation, and test sets
+G_1.2:
+  inContextOf:
+  - C_1.2
+  supportedBy:
+  - Sn_1.2
+  text: Only training data is used to update model parameters
+G_1.3:
+  inContextOf:
+  - C_1.3
+  supportedBy:
+  - Sn_1.3
+  text: Only validation data is used for intermediate model evaluation and tuning
+G_1.4:
+  inContextOf:
+  - C_1.4
+  supportedBy:
+  - Sn_1.4
+  text: Test data is used only for final model evaluation
+G_2:
+  supportedBy:
+  - S_2
+  text: Training technique is safe
+G_2.1:
+  inContextOf:
+  - C_2.1
+  supportedBy:
+  - Sn_2.1
+  text: Training technique is reputable and well-understood
+G_2.2:
+  inContextOf:
+  - J_2.2
+  - C_2.3
+  - A_2.4
+  supportedBy:
+  - Sn_2.2
+  text: The model is trained for an appropriate number of epochs
+J_1:
+  text: Incorrect data usage (e.g., leakage between datasets) can invalidate performance
+    metrics and lead to unsafe or misleading model behavior
+J_2.2:
+  text: Too few epochs can cause underfitting, while too many epochs can cause overfitting,
+    reducing reliability
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  text: Argument by demonstrating that training data handling and training techniques
+    are controlled, repeatable, and aligned with established machine learning best
+    practices
+S_1:
+  supportedBy:
+  - G_1.1
+  - G_1.2
+  - G_1.3
+  - G_1.4
+  text: Argument by enforcing strict dataset separation and controlled data access
+S_2:
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  text: Argument by demonstrating that the chosen training approach is established
+    and its execution is controlled
+Sn_1.1:
+  text: Partition the full dataset using a deterministic process into 70% training,
+    15% validation, and 15% test sets, as recommended in standard ML practice (e.g.,
+    Google Machine Learning Engineering Best Practices)
+Sn_1.2:
+  text: Configure the training pipeline so that optimizer steps are executed exclusively
+    on the training dataset, enforced by separate data loaders for each dataset split
+    as documented in PyTorch and TensorFlow training guides
+Sn_1.3:
+  text: Restrict validation dataset usage to metric calculation and hyperparameter
+    selection only, with no gradient updates, following validation workflows described
+    in TensorFlow Model Evaluation documentation
+Sn_1.4:
+  text: Enforce access controls so the test dataset is read-only and evaluated only
+    once after model selection is complete, consistent with ISO/IEC 23894 guidance
+    on AI system evaluation
+Sn_2.1:
+  text: Select training algorithms that are documented in peer-reviewed literature
+    or widely adopted frameworks (e.g., stochastic gradient descent as implemented
+    in PyTorch or TensorFlow), and reference the corresponding framework documentation
+Sn_2.2:
+  text: Apply early stopping based on validation metrics with a predefined patience
+    value, as described in Keras EarlyStopping documentation, and terminate training
+    once metrics meet or exceed the defined thresholds without degradation
