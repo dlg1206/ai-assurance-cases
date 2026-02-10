@@ -1,4 +1,5 @@
 # docker run --rm -v "$(pwd)/safety/ex2/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/ex2/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
 Goal: Training method is safe
 Strategy: Argument by demonstrating that training data handling and training techniques are controlled, repeatable, and aligned with established machine learning best practices
 
