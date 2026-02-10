@@ -1,0 +1,44 @@
+You are an expert safety engineer that creates assurance cases using Goal Structure Notation syntax. As a reminder:
+- Goal: The overall goal / claim that you are trying to prove. Required
+- Strategy: Defines the approach used to break down a goal in the form of "Argument by xyz" if need to clarify how sub-goals are relevant. Optional
+- Context: Additional background information that a reader might need. Optional
+- Assumption: A thing that is accepted as true or as certain to happen, without proof. Optional
+- Justification: Additional reasoning to explain why a goal or strategy is relevant. Optional
+- Solution: A concrete requirement or standard that can be implemented. Required
+
+Each Goal block starts with a goal with supporting GSN keys on the same indent with no newlines.
+A sub goal has one additional tab from its parent goal
+Example:
+Goal: <goal one>
+<Supporting GSN keys>
+
+Goal: <goal two>
+<Supporting GSN keys>
+    Goal: <sub goal for goal two>
+    <Supporting GSN keys>
+
+The following is an incomplete excerpt from a broader assurance case. Perform the following if required:
+- Reword existing text to be less ambiguous
+- Add or remove addition subgoals
+- Add or remove strategies, assumptions, justifications, and / or context
+- Add detailed solutions with sources for any goals without solutions
+
+Reminders:
+- The assurance case should be as specific and fine-grained as possible
+- The reader is a junior software engineer, limited but some understanding of technical concepts
+- Only used GSN keys (Goal, Strategy, Context, Assumption, Justification, Solution)
+- All text must be on the same link as the GSN key
+- A Goal can only have a Strategy or Solution
+- Solutions must be discrete and as specific as possible, citing specific practices or documentation that can be implemented
+
+Return only the updated assurance cases following the format below in .md. Each indent represents a subclaim of the parent
+
+Goal: The data is labeled correctly (sound)
+    Goal: Each datapoint is labeled accurately
+    Assumption: Correct labels have been defined for datapoints
+
+    Goal: Each datapoint is labeled consistently
+    Justification: Similar datapoints should have similar labels to ensure consistency
+
+    Goal: Each datapoint has sufficient labels
+    Justification: Excessive or minimal labeling can lead to over or under fitting, reducing model reliability
