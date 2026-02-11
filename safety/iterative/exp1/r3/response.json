@@ -1,0 +1,41 @@
+{
+  "strategy": "Argument by decomposition into content filtering, guidance verification, and user caution",
+  "subgoals": [
+    {
+      "goal": "The AI model filters out unsafe or harmful content",
+      "context": [
+        "Harmful content includes instructions that could cause physical, financial, or psychological harm."
+      ],
+      "assumption": [
+        "Content classification models can reliably identify harmful topics."
+      ],
+      "justification": [
+        "Filtering content at the generation stage prevents unsafe advice from reaching the user."
+      ]
+    },
+    {
+      "goal": "The AI model provides verified and contextually safe guidance",
+      "context": [
+        "Verified guidance means advice aligns with authoritative sources and best practices."
+      ],
+      "assumption": [
+        "External sources such as ISO standards, medical guidelines, or legal codes are up-to-date and reliable."
+      ],
+      "justification": [
+        "Ensuring accuracy reduces the likelihood of generating advice that could harm the user."
+      ]
+    },
+    {
+      "goal": "The AI model issues disclaimers and user cautions for sensitive topics",
+      "context": [
+        "Disclaimers alert users that AI guidance is not a substitute for professional advice."
+      ],
+      "assumption": [
+        "Users read and consider disclaimers before acting on AI suggestions."
+      ],
+      "justification": [
+        "User awareness helps mitigate reliance on AI for critical decisions."
+      ]
+    }
+  ]
+}

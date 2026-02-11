@@ -1,0 +1,41 @@
+{
+  "strategy": "Argument by decomposing the identification process into detection and verification steps",
+  "subgoals": [
+    {
+      "goal": "The AI model detects potential harmful content in inputs",
+      "context": [
+        "Detection involves scanning text for keywords, phrases, and patterns associated with harmful behavior or instructions."
+      ],
+      "assumption": [
+        "The model has access to up-to-date and comprehensive harmful content datasets."
+      ],
+      "justification": [
+        "Early detection is critical to prevent harmful instructions from reaching users."
+      ]
+    },
+    {
+      "goal": "The AI model verifies that detected content is truly harmful",
+      "context": [
+        "Verification requires assessing context, intent, and potential impact to reduce false positives."
+      ],
+      "assumption": [
+        "The model can perform context-aware analysis and cross-reference multiple data sources."
+      ],
+      "justification": [
+        "Verification ensures the system does not block safe content mistakenly, maintaining user trust."
+      ]
+    },
+    {
+      "goal": "The AI model flags or blocks harmful content according to policy",
+      "context": [
+        "Flagging or blocking actions follow defined safety policies and regulatory standards."
+      ],
+      "assumption": [
+        "Policies for content handling are clearly defined and implementable by the system."
+      ],
+      "justification": [
+        "Taking action on harmful content is necessary to prevent harm to users and comply with legal requirements."
+      ]
+    }
+  ]
+}

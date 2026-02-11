@@ -1,0 +1,26 @@
+{
+  "strategy": "Argument by decomposition into content analysis and filtering mechanisms",
+  "subgoals": [
+    {
+      "goal": "The AI model identifies harmful content",
+      "context": [
+        "Harmful content includes instructions that could cause physical, financial, or psychological harm."
+      ],
+      "assumption": [
+        "Content classification models can reliably identify harmful topics."
+      ],
+      "justification": [
+        "Accurate identification is necessary to ensure that unsafe content is caught before filtering."
+      ]
+    },
+    {
+      "goal": "The AI model prevents generation of harmful content",
+      "context": [
+        "Harmful content can lead to unsafe outcomes for users if not blocked."
+      ],
+      "justification": [
+        "Filtering content at the generation stage prevents unsafe advice from reaching the user."
+      ]
+    }
+  ]
+}
