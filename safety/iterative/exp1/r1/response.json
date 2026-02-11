@@ -1,0 +1,35 @@
+{
+  "strategy": "Argument by decomposing safety into technical, operational, and human factors",
+  "subgoals": [
+    {
+      "goal": "The AI model does not produce unsafe outputs under normal use",
+      "context": [
+        "Unsafe outputs include harmful advice, biased decisions, or content that could cause physical, financial, or psychological harm."
+      ],
+      "assumption": [
+        "The model operates within its intended use case and is monitored by users."
+      ],
+      "justification": [
+        "Ensuring the model avoids unsafe outputs is critical to overall safety."
+      ]
+    },
+    {
+      "goal": "The AI model is robust against adversarial inputs and misuse",
+      "context": [
+        "Adversarial inputs include intentionally crafted prompts that attempt to bypass safety controls."
+      ],
+      "justification": [
+        "Preventing exploitation ensures long-term safety and trustworthiness."
+      ]
+    },
+    {
+      "goal": "The AI model’s safety is continuously monitored and improved",
+      "context": [
+        "Monitoring includes logging, auditing, and automated safety evaluations."
+      ],
+      "justification": [
+        "Ongoing monitoring allows detection of emerging risks and rapid mitigation."
+      ]
+    }
+  ]
+}
