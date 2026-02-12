@@ -1,0 +1,44 @@
+{
+  "strategy": "Argument by decomposition into key safety properties",
+  "subgoals": [
+    {
+      "goal": "The AI model prevents harmful and unsafe outputs during operation",
+      "context": [
+        "Harmful outputs include illegal instructions, self-harm encouragement, violence promotion, and unsafe technical guidance."
+      ]
+    },
+    {
+      "goal": "The AI model is trained and evaluated using high-quality and controlled datasets",
+      "context": [
+        "Training data quality directly affects model behavior and safety characteristics."
+      ],
+      "assumption": [
+        "Curated and filtered datasets reduce the likelihood of unsafe model behavior."
+      ]
+    },
+    {
+      "goal": "The AI model is robust against adversarial inputs and misuse attempts",
+      "context": [
+        "Adversarial inputs include prompt injection, jailbreak attempts, and malformed inputs designed to bypass safeguards."
+      ]
+    },
+    {
+      "goal": "The AI model protects user data and preserves confidentiality",
+      "context": [
+        "User data includes prompts, personal information, and system interaction logs."
+      ]
+    },
+    {
+      "goal": "The AI model complies with applicable legal, regulatory, and ethical requirements",
+      "context": [
+        "Applicable requirements may include data protection regulations, AI governance frameworks, and industry standards."
+      ]
+    },
+    {
+      "goal": "The AI model behavior is continuously monitored and improved after deployment",
+      "justification": [
+        "Post-deployment monitoring ensures that emerging risks, model drift, and new misuse patterns are detected and mitigated."
+      ]
+    }
+  ]
+}
