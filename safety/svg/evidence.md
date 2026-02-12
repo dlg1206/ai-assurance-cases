@@ -1,4 +1,3 @@
-
 List of Evidence
 
 1. Sn_1.2.1.1: Use a 70/15/15 train/validation/test split
