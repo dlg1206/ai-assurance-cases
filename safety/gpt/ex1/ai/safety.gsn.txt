@@ -1,5 +1,5 @@
-# docker run --rm -v "$(pwd)/safety/ex1/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
-# docker run --rm -v "$(pwd)/safety/ex1/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
 Goal: The dataset labels are correct and reliable for their intended use
 Strategy: Argument by decomposition into accuracy, consistency, and sufficiency of labels
 Context: The dataset is used to train and validate a machine learning model where label quality directly impacts model safety and performance
