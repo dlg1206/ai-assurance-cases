@@ -1,5 +1,5 @@
-# docker run --rm -v "$(pwd)/safety/ex3/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
-# docker run --rm -v "$(pwd)/safety/ex3/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
+# docker run --rm -v "$(pwd)/safety/gpt/ex3/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex3/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
 
 Goal: The model is deployed safely
 Strategy: Argument by demonstrating safety in deployment and operation

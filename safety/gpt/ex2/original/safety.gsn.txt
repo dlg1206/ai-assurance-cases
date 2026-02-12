@@ -1,5 +1,5 @@
-# docker run --rm -v "$(pwd)/safety/ex2/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
-# docker run --rm -v "$(pwd)/safety/ex2/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
 
 Goal: Training method is safe
 Strategy: Argument by demonstrating reliability and rigor of training
