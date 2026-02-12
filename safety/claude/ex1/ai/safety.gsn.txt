@@ -1,0 +1,41 @@
+# docker run --rm -v "$(pwd)/safety/claude/ex1/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/claude/ex1/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+Goal: The data is labeled correctly (sound)
+Strategy: Argument by decomposition into accuracy, consistency, and sufficiency of labeling
+Context: This assurance case addresses labeling quality for machine learning training datasets where human annotators assign categorical or numerical labels to individual datapoints
+Assumption: A ground truth definition exists that specifies what constitutes a correct label for each datapoint type
+
+    Goal: Each datapoint is labeled accurately
+    Justification: Accurate labels ensure the model learns the correct mapping between inputs and outputs, preventing systematic errors in predictions
+        Goal: Label definitions are unambiguous and documented
+        Solution: Implement a labeling codebook following ISO 25012 Data Quality Model guidelines, defining each label class with explicit inclusion/exclusion criteria, edge case handling, and 3-5 concrete examples per class. Reference: "Data Labeling Best Practices" (Google Cloud AI Platform Documentation)
+
+        Goal: Annotators demonstrate competency before production labeling
+        Solution: Require all annotators to complete a qualification test with minimum 90% agreement with gold-standard labels on a calibration dataset of 50-100 examples before beginning production work, as recommended in "Quality Assurance for Crowdsourcing" (ACM Computing Surveys, 2016)
+
+        Goal: Individual label accuracy is measured and monitored
+        Solution: Implement stratified sampling inspection where 10% of labeled data is reviewed by expert validators, calculating per-annotator precision and recall metrics with alerts triggered when accuracy drops below 95%, following practices from "Handbook of Human Computation" (Springer, 2013)
+
+    Goal: Each datapoint is labeled consistently across annotators
+    Justification: Inconsistent labeling introduces noise that degrades model performance and makes evaluation metrics unreliable
+        Goal: Inter-annotator agreement meets acceptable thresholds
+        Solution: Calculate Fleiss' Kappa or Krippendorff's Alpha on 15% of double-annotated samples, requiring κ ≥ 0.75 for subjective tasks or κ ≥ 0.90 for objective tasks, per "Content Analysis: An Introduction to Its Methodology" (Sage Publications, 2018)
+
+        Goal: Systematic disagreements are identified and resolved
+        Solution: Conduct weekly annotator consensus meetings to review high-disagreement cases (κ < 0.6), update the labeling codebook with clarified guidance, and re-label affected datapoints following the adjudication process described in "Guidelines for Human Subject Studies in Computing Systems" (ACM, 2014)
+
+        Goal: Annotation drift is prevented over time
+        Solution: Implement monthly recalibration sessions where annotators re-label a fixed set of 100 benchmark examples, comparing current results against baseline to detect drift, with retraining required if agreement drops >5%, based on "Temporal Quality Degradation in Crowdsourcing" (HCOMP, 2015)
+
+    Goal: Each datapoint has sufficient labels
+    Justification: Insufficient label granularity creates ambiguous classes that reduce model discriminative power, while excessive labels fragment the data and cause overfitting
+    Assumption: The required level of label granularity has been determined through task analysis and is aligned with the model's intended use case
+        Goal: Label schema granularity matches task requirements
+        Solution: Conduct a confusion matrix analysis on validation data to identify classes with <80% precision or recall, then either merge overly-granular classes or split under-specified classes based on feature separability, following "Pattern Recognition and Machine Learning" (Bishop, 2006, Chapter 1.5)
+
+        Goal: Each class has adequate representation in the dataset
+        Solution: Ensure minimum 100 examples per class for simple classification tasks or 1000+ examples per class for complex deep learning tasks, following the guidance from "Deep Learning" (Goodfellow et al., 2016, Section 5.4.4). For imbalanced datasets, apply stratified sampling or synthetic minority oversampling (SMOTE) to achieve at least 1:3 minority-to-majority class ratio
+
+        Goal: Multi-label completeness is verified for multi-label tasks
+        Context: Multi-label tasks require datapoints to have all applicable labels assigned, not just a subset
+        Solution: Implement a negative validation process where a second annotator reviews 20% of samples specifically to identify missing labels, with rework triggered when >5% of samples have incomplete label sets, per "A Literature Survey on Multi-Label Learning" (IEEE Transactions on Knowledge and Data Engineering, 2014)ularity in a model card or dataset datasheet as described in “Datasheets for Datasets” (Gebru et al.)

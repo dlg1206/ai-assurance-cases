@@ -1,0 +1,28 @@
+A_1:
+  text: Correct labels have been defined for datapoints
+G_0:
+  supportedBy:
+  - G_1
+  - G_2
+  - G_3
+  text: The data is labeled correctly (sound)
+G_1:
+  inContextOf:
+  - A_1
+  text: Each datapoint is labeled accurately
+  undeveloped: true
+G_2:
+  inContextOf:
+  - J_2
+  text: Each datapoint is labeled consistently
+  undeveloped: true
+G_3:
+  inContextOf:
+  - J_3
+  text: Each datapoint has sufficient labels
+  undeveloped: true
+J_2:
+  text: Similar datapoints should have similar labels to ensure consistency
+J_3:
+  text: Excessive or minimal labeling can lead to over or under fitting, reducing
+    model reliability
