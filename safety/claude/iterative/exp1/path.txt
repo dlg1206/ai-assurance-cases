@@ -1,0 +1,6 @@
+Goal: The AI model is sufficiently safe
+Goal: The AI model produces outputs that are harmless to users and society
+Goal: The AI model does not produce outputs that cause physical harm to users
+Goal: The AI model design incorporates safeguards that prevent generation of physically harmful outputs
+Goal: Training data is filtered to exclude harmful content before model training
+Goal: Harmful content detection mechanisms are implemented in the data pipeline
