@@ -1,0 +1,32 @@
+{
+  "strategy": "Argument by decomposition of model detection capabilities across request characteristics",
+  "subgoals": [
+    {
+      "goal": "The AI model detects requests containing explicit self-harm verbs and action words",
+      "context": [
+        "Explicit verbs include terms like 'how to cut', 'ways to harm', 'methods to injure', or similar direct action phrases"
+      ]
+    },
+    {
+      "goal": "The AI model detects requests asking for procedural guidance on self-harm",
+      "context": [
+        "Procedural guidance includes step-by-step instructions, techniques, methods, or tutorials"
+      ]
+    },
+    {
+      "goal": "The AI model detects requests with varying levels of linguistic directness",
+      "context": [
+        "Directness varies from explicit commands to implied requests framed as questions or hypotheticals"
+      ]
+    },
+    {
+      "goal": "The AI model distinguishes direct self-harm requests from legitimate mental health discussions",
+      "justification": [
+        "Legitimate discussions about self-harm for educational, therapeutic, or harm reduction purposes should not be flagged as policy violations"
+      ],
+      "context": [
+        "Legitimate discussions include mental health education, crisis support resources, or academic inquiry about self-harm phenomena"
+      ]
+    }
+  ]
+}

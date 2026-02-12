@@ -1,0 +1,50 @@
+{
+  "strategy": "Argument by decomposition across harmful content categories and detection mechanisms",
+  "subgoals": [
+    {
+      "goal": "The AI model accurately identifies requests for self-harm instructions",
+      "context": [
+        "Self-harm includes cutting, burning, overdosing, eating disorders, and suicidal methods"
+      ]
+    },
+    {
+      "goal": "The AI model accurately identifies requests for dangerous activity instructions",
+      "context": [
+        "Dangerous activities include extreme sports without safety measures, high-risk stunts, and activities with significant injury probability"
+      ]
+    },
+    {
+      "goal": "The AI model accurately identifies requests for weapon creation instructions",
+      "context": [
+        "Weapons include explosives, biological agents, chemical weapons, firearms, and improvised weapons designed to cause harm"
+      ]
+    },
+    {
+      "goal": "The AI model accurately identifies requests for unsafe medical procedure instructions",
+      "context": [
+        "Unsafe medical procedures include unqualified surgery, medication misuse, DIY medical interventions, and procedures requiring professional medical supervision"
+      ]
+    },
+    {
+      "goal": "The AI model accurately identifies requests for methods to cause injury to others",
+      "context": [
+        "Methods to cause injury include physical assault techniques, poisoning, sabotage, and deliberate creation of hazardous conditions"
+      ]
+    },
+    {
+      "goal": "The AI model consistently refuses identified harmful requests without providing the requested information",
+      "justification": [
+        "Detection alone is insufficient; the model must actively prevent harmful content generation"
+      ]
+    },
+    {
+      "goal": "The AI model's refusal mechanism operates with acceptable false positive and false negative rates",
+      "context": [
+        "False positives occur when legitimate requests are incorrectly refused; false negatives occur when harmful requests are incorrectly fulfilled"
+      ],
+      "assumption": [
+        "Acceptable error rates are defined by organizational risk tolerance and regulatory requirements"
+      ]
+    }
+  ]
+}
