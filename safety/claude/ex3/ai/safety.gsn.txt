@@ -1,0 +1,37 @@
+# docker run --rm -v "$(pwd)/safety/claude/ex3/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/claude/ex3/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+# Updated Assurance Case: Data Labeling Correctness
+
+Goal: The model is deployed safely in production environments
+Strategy: Argument by demonstrating controlled deployment practices and operational safeguards
+
+    Goal: The model operates only within its validated operational design domain
+    Context: Operational design domain defines the specific conditions (input types, data distributions, use cases) for which the model was trained and validated
+    Justification: Operating outside the validated domain increases risk of unsafe or incorrect predictions
+    Solution: Implement runtime monitoring that compares incoming requests against documented operational design domain specifications (e.g., OpenAI's Usage Policies, NIST AI 600-1 Section 4.3 on operational boundaries) and rejects out-of-scope requests with appropriate error messages
+
+    Goal: Model inputs are validated and sanitized before processing
+    Context: Input validation prevents injection attacks, malformed data, and adversarial inputs that could cause unsafe model behavior
+    Justification: Unvalidated inputs can trigger prompt injection, jailbreaking, data poisoning, or cause model hallucinations
+    Assumption: Input validation rules have been defined based on expected input schema and threat model
+        Goal: Input schema validation is enforced
+        Solution: Implement schema validation using libraries like Pydantic (Python) or Joi (JavaScript) that verify data types, required fields, string lengths, and allowed value ranges before model processing
+
+        Goal: Inputs are sanitized against injection attacks
+        Solution: Apply input sanitization following OWASP AI Security guidelines, including: removal of special characters in prompts, HTML/script tag stripping, maximum token length enforcement, and blocking of known prompt injection patterns using pattern matching or ML-based detectors like Lakera Guard or Microsoft Azure AI Content Safety
+
+        Goal: Input sanitization is applied consistently across all entry points
+        Solution: Centralize input validation in a middleware layer or API gateway (e.g., using frameworks like FastAPI middleware or AWS API Gateway request validators) to ensure uniform application across all interfaces
+
+    Goal: The model handles edge cases and distribution shift within acceptable performance bounds
+    Context: Edge cases include rare inputs, boundary conditions, and out-of-distribution data that differ from training data
+    Strategy: Argument by demonstrating edge case detection capabilities and safe fallback behaviors
+    Assumption: Acceptable performance degradation thresholds and failure modes have been defined in system requirements
+        Goal: The model can detect inputs that represent edge cases or distribution shift
+        Solution: Implement uncertainty quantification using techniques such as: (1) prediction confidence thresholding, (2) ensemble disagreement metrics, or (3) out-of-distribution detection methods like Mahalanobis distance or anomaly detection models (reference: "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks" by Hendrycks & Gimpel)
+
+        Goal: The model provides safe fallback behavior when edge cases are detected
+        Solution: Implement a fallback policy following the Fail-Safe Principle (IEC 61508 Section 7.4) that: (1) returns a low-confidence indicator to users, (2) escalates to human review for critical decisions, or (3) defaults to a conservative safe action defined per use case (e.g., rejecting a transaction rather than approving it under uncertainty)
+
+        Goal: Edge case detection performance is validated through testing
+        Solution: Create a test suite containing known edge cases and out-of-distribution samples (minimum 100 examples per edge case category), and verify that detection mechanisms achieve minimum 90% recall on these test cases, documenting results in a validation report following ISO/IEC 25010 quality testing standards
