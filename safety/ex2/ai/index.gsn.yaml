@@ -18,55 +18,55 @@ C_2.3:
     Recall, Precision, F1 Score, Accuracy, and Specificity
 G_0:
   supportedBy:
-  - S_0
+    - S_0
   text: Training method is safe
 G_1:
   inContextOf:
-  - J_1
+    - J_1
   supportedBy:
-  - S_1
+    - S_1
   text: Data is used correctly for training
 G_1.1:
   inContextOf:
-  - C_1.1
+    - C_1.1
   supportedBy:
-  - Sn_1.1
+    - Sn_1.1
   text: Data is properly segmented into training, validation, and test sets
 G_1.2:
   inContextOf:
-  - C_1.2
+    - C_1.2
   supportedBy:
-  - Sn_1.2
+    - Sn_1.2
   text: Only training data is used to update model parameters
 G_1.3:
   inContextOf:
-  - C_1.3
+    - C_1.3
   supportedBy:
-  - Sn_1.3
+    - Sn_1.3
   text: Only validation data is used for intermediate model evaluation and tuning
 G_1.4:
   inContextOf:
-  - C_1.4
+    - C_1.4
   supportedBy:
-  - Sn_1.4
+    - Sn_1.4
   text: Test data is used only for final model evaluation
 G_2:
   supportedBy:
-  - S_2
+    - S_2
   text: Training technique is safe
 G_2.1:
   inContextOf:
-  - C_2.1
+    - C_2.1
   supportedBy:
-  - Sn_2.1
+    - Sn_2.1
   text: Training technique is reputable and well-understood
 G_2.2:
   inContextOf:
-  - J_2.2
-  - C_2.3
-  - A_2.4
+    - J_2.2
+    - C_2.3
+    - A_2.4
   supportedBy:
-  - Sn_2.2
+    - Sn_2.2
   text: The model is trained for an appropriate number of epochs
 J_1:
   text: Incorrect data usage (e.g., leakage between datasets) can invalidate performance
@@ -76,22 +76,22 @@ J_2.2:
     reducing reliability
 S_0:
   supportedBy:
-  - G_1
-  - G_2
+    - G_1
+    - G_2
   text: Argument by demonstrating that training data handling and training techniques
     are controlled, repeatable, and aligned with established machine learning best
     practices
 S_1:
   supportedBy:
-  - G_1.1
-  - G_1.2
-  - G_1.3
-  - G_1.4
+    - G_1.1
+    - G_1.2
+    - G_1.3
+    - G_1.4
   text: Argument by enforcing strict dataset separation and controlled data access
 S_2:
   supportedBy:
-  - G_2.1
-  - G_2.2
+    - G_2.1
+    - G_2.2
   text: Argument by demonstrating that the chosen training approach is established
     and its execution is controlled
 Sn_1.1:

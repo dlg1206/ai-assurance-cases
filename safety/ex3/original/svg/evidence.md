@@ -1,4 +1,3 @@
-
 List of Evidence
 
 1. Sn_1: The model is not used outside its intended purpose

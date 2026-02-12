@@ -23,46 +23,46 @@ C_2:
   text: This goal applies only to models that undergo an explicit training
 G_0:
   inContextOf:
-  - A_0
-  - C_1
+    - A_0
+    - C_1
   supportedBy:
-  - S_0
+    - S_0
   text: The model is sufficiently safe
 G_1:
   supportedBy:
-  - S_1
+    - S_1
   text: The model is sufficiently trained
 G_1.1:
   supportedBy:
-  - S_1.1
+    - S_1.1
   text: Training data is safe
 G_1.1.1:
   supportedBy:
-  - G_1.1.1.1
-  - G_1.1.1.2
-  - G_1.1.1.3
+    - G_1.1.1.1
+    - G_1.1.1.2
+    - G_1.1.1.3
   text: The data is labeled correctly (sound)
 G_1.1.1.1:
   inContextOf:
-  - A_1.1.1.1
+    - A_1.1.1.1
   text: Each datapoint is labeled accurately
   undeveloped: true
 G_1.1.1.2:
   inContextOf:
-  - J_1.1.1.2
+    - J_1.1.1.2
   text: Each datapoint is labeled consistently
   undeveloped: true
 G_1.1.1.3:
   inContextOf:
-  - J_1.1.1.3
+    - J_1.1.1.3
   text: Each datapoint has sufficient labels
   undeveloped: true
 G_1.1.2:
   inContextOf:
-  - A_1.1.2
+    - A_1.1.2
   supportedBy:
-  - G_1.1.2.1
-  - G_1.1.2.2
+    - G_1.1.2.1
+    - G_1.1.2.2
   text: The data is representative of the domain (complete)
 G_1.1.2.1:
   text: There is a sufficient quantity of datapoints
@@ -72,20 +72,20 @@ G_1.1.2.2:
   undeveloped: true
 G_1.2:
   supportedBy:
-  - S_1.2
+    - S_1.2
   text: Training method is safe
 G_1.2.1:
   inContextOf:
-  - J_1.2.1
+    - J_1.2.1
   supportedBy:
-  - G_1.2.1.1
-  - G_1.2.1.2
-  - G_1.2.1.3
-  - G_1.2.1.4
+    - G_1.2.1.1
+    - G_1.2.1.2
+    - G_1.2.1.3
+    - G_1.2.1.4
   text: Data is used correctly for training
 G_1.2.1.1:
   supportedBy:
-  - Sn_1.2.1.1
+    - Sn_1.2.1.1
   text: Data is properly segmented
 G_1.2.1.2:
   text: Only training data is used during model training
@@ -95,62 +95,62 @@ G_1.2.1.3:
   undeveloped: true
 G_1.2.1.4:
   supportedBy:
-  - Sn_1.2.1.4
+    - Sn_1.2.1.4
   text: Testing data is only used during final model evaluation
 G_1.2.2:
   supportedBy:
-  - G_1.2.2.1
-  - G_1.2.2.2
+    - G_1.2.2.1
+    - G_1.2.2.2
   text: Training technique is safe
 G_1.2.2.1:
   inContextOf:
-  - C_1.2.2.1
+    - C_1.2.2.1
   text: Technique is reputable
   undeveloped: true
 G_1.2.2.2:
   inContextOf:
-  - J_1.2.2.2
-  - C_1.2.2.3
-  - A_1.2.2.4
+    - J_1.2.2.2
+    - C_1.2.2.3
+    - A_1.2.2.4
   supportedBy:
-  - Sn_1.2.2.2
+    - Sn_1.2.2.2
   text: The model is trained for a sufficient number of epochs
 G_1.3:
   supportedBy:
-  - S_1.3
+    - S_1.3
   text: Model is resilient
 G_1.3.1:
   supportedBy:
-  - Sn_1.3.1
+    - Sn_1.3.1
   text: Model is trained to account for adversarial examples
 G_1.3.2:
   supportedBy:
-  - Sn_1.3.2
+    - Sn_1.3.2
   text: Adversarial examples are relevant to the data
 G_1.4:
   inContextOf:
-  - C_1.4
+    - C_1.4
   supportedBy:
-  - Sn_1.4
+    - Sn_1.4
   text: The best performing model is chosen
 G_2:
   supportedBy:
-  - S_2
+    - S_2
   text: The model is deployed safely
 G_2.1:
   supportedBy:
-  - Sn_2.1
+    - Sn_2.1
   text: The model is deployed in the environment it was trained for
 G_2.2:
   inContextOf:
-  - J_2.2
-  - A_2.3
+    - J_2.2
+    - A_2.3
   supportedBy:
-  - Sn_2.2
+    - Sn_2.2
   text: Model input has been sanitized
 G_2.3:
   supportedBy:
-  - S_2.3
+    - S_2.3
   text: The model can handle edge cases within a margin of error
 G_2.3.1:
   text: The model can detect edge cases
@@ -160,7 +160,7 @@ G_2.3.2:
   undeveloped: true
 G_3:
   supportedBy:
-  - S_3
+    - S_3
   text: The model is explainable
 J_1:
   text: A sufficiently trained model is more robust and operates more safely in deployment
@@ -183,55 +183,55 @@ J_3:
     and accountability of model decisions in safety-critical contexts.
 S_0:
   supportedBy:
-  - G_1
-  - G_2
-  - G_3
+    - G_1
+    - G_2
+    - G_3
   text: Argument by demonstrating all aspects of training, operation, and fault tolerance
     are safe and minimize harm.
 S_1:
   inContextOf:
-  - J_1
-  - C_2
+    - J_1
+    - C_2
   supportedBy:
-  - G_1.1
-  - G_1.2
-  - G_1.3
-  - G_1.4
+    - G_1.1
+    - G_1.2
+    - G_1.3
+    - G_1.4
   text: Argument by demonstrating safety is embedded in the design, training data,
     and training process
 S_1.1:
   inContextOf:
-  - J_1.1
+    - J_1.1
   supportedBy:
-  - G_1.1.1
-  - G_1.1.2
+    - G_1.1.1
+    - G_1.1.2
   text: Argument by demonstrating data integrity and relevance
 S_1.2:
   supportedBy:
-  - G_1.2.1
-  - G_1.2.2
+    - G_1.2.1
+    - G_1.2.2
   text: Argument by demonstrating reliability and rigor of training
 S_1.3:
   supportedBy:
-  - G_1.3.1
-  - G_1.3.2
+    - G_1.3.1
+    - G_1.3.2
   text: Argument by demonstrating use of adversarial training
 S_2:
   supportedBy:
-  - G_2.1
-  - G_2.2
-  - G_2.3
+    - G_2.1
+    - G_2.2
+    - G_2.3
   text: Argument by demonstrating safety in deployment and operation
 S_2.3:
   inContextOf:
-  - A_2.3
+    - A_2.3
   supportedBy:
-  - G_2.3.1
-  - G_2.3.2
+    - G_2.3.1
+    - G_2.3.2
   text: Argument by demonstrating limits the model
 S_3:
   inContextOf:
-  - J_3
+    - J_3
   text: Argument by demonstrating safety in deployment
   undeveloped: true
 Sn_1.2.1.1:
