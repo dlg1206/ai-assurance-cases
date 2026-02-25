@@ -1,0 +1,170 @@
+<?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 962 945"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF"/>
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9"/>
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1"/>
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_0">
+<title>G_0</title>
+<path class="border" d="M213,20 L341,20 L341,78 L213,78 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="220" y="40">G_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="220" y="58">ACAS Xu satisfies</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="220" y="71">security requirements</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_0">
+<title>S_0</title>
+<path class="border" d="M210,118 L358,118 L344,202 L196,202 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="217" y="138">S_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="215" y="156">Argue through asset</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="213" y="169">protection and secure</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="211" y="182">development</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="209" y="195">requirements</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M20,265 L148,265 L148,341 L20,341 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="27" y="285">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="303">Asset protection</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="316">requirements are met</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="329">during other phases</text>
+<path d="M84,341 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2">
+<title>G_2</title>
+<path class="border" d="M407,255 L535,255 L535,351 L407,351 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="414" y="275">G_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="414" y="293">Asset protection</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="414" y="306">requirements are met</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="414" y="319">during the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="414" y="332">architecture design</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="414" y="345">phase</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2">
+<title>C_2</title>
+<path class="border" d="M585,242 L717,242 C727,242,727,364,717,364 L585,364 C575,364,575,242,585,242" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="592" y="262">C_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="280">The architecture is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="293">based on components</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="306">and connectors style.</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="319">The communication</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="332">paradigm is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="345">message-passing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="592" y="358">communication</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2">
+<title>S_2</title>
+<path class="border" d="M404,419 L552,419 L538,489 L390,489 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="411" y="439">S_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="409" y="457">Argue through</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="407" y="470">derivating security</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="405" y="483">threats from SRs</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_2">
+<title>J_2</title>
+<path class="border" d="M585,454 a83,50,0,1,0,166,0 a83,50,0,1,0,-166,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="616" y="433">J_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="616" y="451">Detection and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="616" y="464">mitigation of threats</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="616" y="477">fulfill SRs.</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="746" y="499">J</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_1">
+<title>C_2.1</title>
+<path class="border" d="M30,559 L160,559 C170,559,170,629,160,629 L30,629 C20,629,20,559,30,559" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="37" y="579">C_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="37" y="597">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="37" y="610">formal model from</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="37" y="623">work</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_1">
+<title>G_2.1</title>
+<path class="border" d="M210,563 L340,563 L340,625 L210,625 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="217" y="583">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="217" y="601">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="217" y="614">is validated</text>
+<path d="M275,625 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2_1">
+<title>A_2.1</title>
+<path class="border" d="M380,594 a91,50,0,1,0,183,0 a91,50,0,1,0,-183,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="413" y="573">A_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="413" y="591">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="413" y="604">model is well defined</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="413" y="617">in Alloy</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="557" y="639">A</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
+<title>G_2.2</title>
+<path class="border" d="M602,552 L732,552 L732,636 L602,636 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="609" y="572">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="590">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="603">is protected against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="616">identified security</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="629">threats (STs)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2_2">
+<title>A_2.2</title>
+<path class="border" d="M772,594 a85,41,0,1,0,170,0 a85,41,0,1,0,-170,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="804" y="579">A_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="804" y="597">All relevant threats</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="804" y="610">have been identified</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="937" y="630">A</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_2">
+<title>S_2.2</title>
+<path class="border" d="M600,684 L748,684 L734,742 L586,742 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="607" y="704">S_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="604" y="722">Argue over each</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="601" y="735">security threat</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_1">
+<title>G_2.2.1</title>
+<path class="border" d="M432,782 L562,782 L562,858 L432,858 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="439" y="802">G_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="439" y="820">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="439" y="833">is protected against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="439" y="846">ST1</text>
+<path d="M497,858 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_2">
+<title>G_2.2.2</title>
+<path class="border" d="M602,782 L732,782 L732,858 L602,858 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="609" y="802">G_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="820">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="833">is protected against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="609" y="846">ST2</text>
+<path d="M667,858 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_3">
+<title>G_2.2.3</title>
+<path class="border" d="M772,782 L902,782 L902,858 L772,858 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="779" y="802">G_2.2.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="779" y="820">ACAS Xu architecture</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="779" y="833">is protected against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="779" y="846">ST3</text>
+<path d="M837,858 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<path class="gsnedge gsninspby" d="M277,78 C277,108,277,88,277,108" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M535,303 C565,303,545,303,565,303" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M471,351 C471,381,471,389,471,409" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M340,594 C370,594,350,594,370,594" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M210,594 C180,594,200,594,180,594" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M732,594 C762,594,742,594,762,594" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M667,636 C667,666,667,654,667,674" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M277,202 C277,232,84,235,84,255" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M277,202 C277,232,471,225,471,245" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M545,454 C575,454,555,454,575,454" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M471,489 C471,519,275,533,275,553" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M471,489 C471,519,667,522,667,542" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M667,742 C667,772,497,752,497,772" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M667,742 C667,772,667,752,667,772" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M667,742 C667,772,837,752,837,772" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="676" y="912">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="676" y="925">Generated on: 2026-02-26T03:20:58.716751563Z</text>
+</g>
+</svg>

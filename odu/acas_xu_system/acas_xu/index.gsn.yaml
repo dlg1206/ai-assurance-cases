@@ -1,0 +1,63 @@
+A_2.1:
+  text: ACAS Xu architecture model is well defined in Alloy
+A_2.2:
+  text: All relevant threats have been identified
+C_2:
+  text: The architecture is based on components and connectors style. The communication
+    paradigm is message-passing communication
+C_2.1:
+  text: ACAS Xu architecture formal model from work
+G_0:
+  supportedBy:
+  - S_0
+  text: ACAS Xu satisfies security requirements
+G_1:
+  text: Asset protection requirements are met during other phases
+  undeveloped: true
+G_2:
+  inContextOf:
+  - C_2
+  supportedBy:
+  - S_2
+  text: Asset protection requirements are met during the architecture design phase
+G_2.1:
+  inContextOf:
+  - C_2.1
+  - A_2.1
+  text: ACAS Xu architecture is validated
+  undeveloped: true
+G_2.2:
+  inContextOf:
+  - A_2.2
+  supportedBy:
+  - S_2.2
+  text: ACAS Xu architecture is protected against identified security threats (STs)
+G_2.2.1:
+  text: ACAS Xu architecture is protected against ST1
+  undeveloped: true
+G_2.2.2:
+  text: ACAS Xu architecture is protected against ST2
+  undeveloped: true
+G_2.2.3:
+  text: ACAS Xu architecture is protected against ST3
+  undeveloped: true
+J_2:
+  text: Detection and mitigation of threats fulfill SRs.
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  text: Argue through asset protection and secure development requirements
+S_2:
+  inContextOf:
+  - J_2
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  text: Argue through derivating security threats from SRs
+S_2.2:
+  supportedBy:
+  - G_2.2.1
+  - G_2.2.2
+  - G_2.2.3
+  text: Argue over each security threat
