@@ -1,0 +1,178 @@
+<?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 800 1037"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF"/>
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9"/>
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1"/>
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_0">
+<title>G_0</title>
+<path class="border" d="M191,20 L319,20 L319,104 L191,104 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="198" y="40">G_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="198" y="58">Hazards for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="198" y="71">{{System}} addressed</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="198" y="84">in accordance with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="198" y="97">ALARP principle.</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_0">
+<title>S_0</title>
+<path class="border" d="M188,144 L336,144 L322,214 L174,214 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="195" y="164">S_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="193" y="182">Argument by risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="191" y="195">reduction/elimination</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="208">of each hazard</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M20,258 L136,258 L136,334 L20,334 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="27" y="278">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="296">No intolerable risks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="309">present in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="322">system.</text>
+<path d="M78,334 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1">
+<title>C_1</title>
+<path class="border" d="M186,267 L290,267 C300,267,300,325,290,325 L186,325 C176,325,176,267,186,267" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="193" y="287">C_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="193" y="305">Definition of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="193" y="318">&quot;intolerable&quot;</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2">
+<title>G_2</title>
+<path class="border" d="M369,254 L495,254 L495,338 L369,338 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="376" y="274">G_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="376" y="292">Risk from {{Hazard}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="376" y="305">has been reduced as</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="376" y="318">low as reasonably</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="376" y="331">practicable</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2">
+<title>C_2</title>
+<path class="border" d="M545,261 L653,261 C663,261,663,331,653,331 L545,331 C535,331,535,261,545,261" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="552" y="281">C_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="552" y="299">Assigned severity</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="552" y="312">class is {{Hazard</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="552" y="325">Severity}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2">
+<title>S_2</title>
+<path class="border" d="M365,386 L513,386 L499,470 L351,470 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="372" y="406">S_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="370" y="424">Apply ReSonAte to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="368" y="437">estimate level of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="366" y="450">risk from hazard</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="364" y="463">condition {{Hazard}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2">
+<title>A_2</title>
+<path class="border" d="M546,428 a88,50,0,1,0,176,0 a88,50,0,1,0,-176,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="579" y="407">A_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="579" y="425">Function {{Function}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="579" y="438">required by {{BTD}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="579" y="451">is available</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="717" y="473">A</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1">
+<title>G_2.1</title>
+<path class="border" d="M175,518 L299,518 L299,602 L175,602 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="182" y="538">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="182" y="556">Model {{BTD}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="182" y="569">accurately describes</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="182" y="582">possible propagation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="182" y="595">of hazard {{Hazard}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
+<title>G_2.2</title>
+<path class="border" d="M566,518 L690,518 L690,602 L566,602 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="573" y="538">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="573" y="556">Quantitative risk</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="573" y="569">estimates are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="573" y="582">accurate and below</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="573" y="595">acceptable threshold</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_1_1">
+<title>G_2.1.1</title>
+<path class="border" d="M20,662 L142,662 L142,750 L20,750 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="27" y="682">G_2.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="700">Possible hazard</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="713">propagation paths</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="726">correctly captured in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="739">BTD</text>
+<path d="M81,750 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_1_2">
+<title>G_2.1.2</title>
+<path class="border" d="M182,642 L298,642 L298,770 L182,770 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="189" y="662">G_2.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="680">Barriers in the BTD</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="693">correctly describe</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="706">their respective</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="719">control action</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="732">including any</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="745">required system</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="189" y="758">functions</text>
+<path d="M240,770 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_1_3">
+<title>G_2.1.3</title>
+<path class="border" d="M338,668 L448,668 L448,744 L338,744 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="345" y="688">G_2.1.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="345" y="706">All non-negligible</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="345" y="719">threats have been</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="345" y="732">identified</text>
+<path d="M393,744 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_1">
+<title>G_2.2.1</title>
+<path class="border" d="M488,642 L606,642 L606,770 L488,770 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="495" y="662">G_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="680">State probability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="693">distribution used for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="706">risk estimation is an</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="719">accurate</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="732">representation of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="745">expected system</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="495" y="758">states</text>
+<path d="M547,770 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2_2">
+<title>G_2.2.2</title>
+<path class="border" d="M646,658 L774,658 L774,754 L646,754 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="653" y="678">G_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="653" y="696">Estimated probability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="653" y="709">of {{Consequence}} is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="653" y="722">below allowable</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="653" y="735">threshold for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="653" y="748">severity class</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_2_2">
+<title>Sn_2.2.2</title>
+<path class="border" d="M640,880 a70,70,0,1,0,140,0 a70,70,0,1,0,-140,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="659" y="865">Sn_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="659" y="883">Estimated risk level</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="659" y="896">{{RiskEstimate}}</text>
+</g>
+<path class="gsnedge gsninspby" d="M255,104 C255,134,255,114,255,134" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M136,296 C166,296,146,296,166,296" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M495,296 C525,296,505,296,525,296" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M432,338 C432,368,432,356,432,376" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M237,602 C237,632,81,632,81,652" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M237,602 C237,632,240,612,240,632" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M237,602 C237,632,393,638,393,658" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M628,602 C628,632,547,612,547,632" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M628,602 C628,632,710,628,710,648" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M710,754 C710,784,710,780,710,800" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M255,214 C255,244,78,228,78,248" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M255,214 C255,244,432,224,432,244" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M506,428 C536,428,516,428,536,428" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M432,470 C432,500,237,488,237,508" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M432,470 C432,500,628,488,628,508" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="514" y="1004">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="514" y="1017">Generated on: 2026-02-26T03:28:19.657868185Z</text>
+</g>
+</svg>
