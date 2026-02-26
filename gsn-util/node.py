@@ -1,5 +1,6 @@
-import abc
-from typing import List, Union
+from abc import ABC, abstractmethod
+from enum import Enum
+from typing import List
 
 """
 file: node.py
@@ -47,7 +48,15 @@ class InvalidNodeSyntaxException(Exception):
 # NODE GENERICS
 #
 
-class GSNNode(abc.ABC):
+class gsn2xAttribute(Enum):
+    """
+    https://jonasthewolf.github.io/gsn2x/yaml_syntax.html#attributes
+    """
+    IN_CONTEXT_OF = 'inContextOf'
+    SUPPORTED_BY = 'supportedBy'
+
+
+class GSNNode(ABC):
     """
     Generic GSN node
     """
@@ -70,6 +79,11 @@ class GSNNode(abc.ABC):
     def text(self) -> str:
         return self._text
 
+    @classmethod
+    @abstractmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        pass
+
     def __hash__(self):
         """
         :return: Hash of node type and content
@@ -83,7 +97,7 @@ class GSNNode(abc.ABC):
         return f"{self.__class__.__name__}: {self._text}"
 
 
-class ComplexGSNNode(GSNNode):
+class ComplexGSNNode(GSNNode, ABC):
     """
     Complex node with supporting / context
     """
@@ -96,11 +110,15 @@ class ComplexGSNNode(GSNNode):
         :param text: Text for node
         """
         super().__init__(gsn2x_tag, text)
-        # https://jonasthewolf.github.io/gsn2x/yaml_syntax.html#attributes
-        self._supported_by: List[Union["Strategy", "Solution"]] = []
-        self._in_context_of: List[Union["Justification", "Context", "Assumption"]] = []
+        self._justifications: List["Justification"] = []
+        self._contexts: List["Context"] = []
+        self._assumptions: List["Assumption"] = []
         # children
+        self._strategies: List["Strategy"] = []
+        self._solutions: List["Solution"] = []
         self._subgoals: List["Goal"] = []
+        # properties
+        self._is_underdeveloped = True  # true by default
 
     def add_node(self, node: GSNNode) -> None:
         """
@@ -109,29 +127,54 @@ class ComplexGSNNode(GSNNode):
         :param node: Node to add
         :raises TypeError: Attempt to add and invalid node type
         """
-        # supportedBy types
-        if isinstance(node, (Strategy, Solution)):
-            self._supported_by.append(node)
-        # inContextOf types
-        elif isinstance(node, (Justification, Context, Assumption)):
-            self._in_context_of.append(node)
-        # sub goals / claim
-        elif isinstance(node, Goal):
-            self.subgoals.append(node)
-        else:
-            raise TypeError(f"Unsupported node type: {type(node).__name__}")
+        match node:
+            # inContextOf types
+            case Justification():
+                self._justifications.append(node)
+            case Context():
+                self._contexts.append(node)
+            case Assumption():
+                self._assumptions.append(node)
+            # supportedBy types
+            case Strategy():
+                self._is_underdeveloped = False
+                self._strategies.append(node)
+            case Solution():
+                self._is_underdeveloped = False
+                self._solutions.append(node)
+            case Goal():
+                self._is_underdeveloped = False
+                self._subgoals.append(node)
+            case _:
+                raise TypeError(f"Unsupported node type: {type(node).__name__}")
 
     @property
-    def supported_by(self) -> List[Union["Strategy", "Solution"]]:
-        return self._supported_by
+    def justifications(self) -> List["Justification"]:
+        return self._justifications
 
     @property
-    def in_context_of(self) -> List[Union["Justification", "Context", "Assumption"]]:
-        return self._in_context_of
+    def contexts(self) -> List["Context"]:
+        return self._contexts
+
+    @property
+    def assumptions(self) -> List["Assumption"]:
+        return self._assumptions
+
+    @property
+    def strategies(self) -> List["Strategy"]:
+        return self._strategies
+
+    @property
+    def solutions(self) -> List["Solution"]:
+        return self._solutions
 
     @property
     def subgoals(self) -> List["Goal"]:
         return self._subgoals
+
+    @property
+    def underdeveloped(self) -> bool:
+        return self._is_underdeveloped
 
 
 #
@@ -153,6 +196,10 @@ class Goal(ComplexGSNNode):
         """
         super().__init__('G', text)
 
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.SUPPORTED_BY
+
 
 class Strategy(ComplexGSNNode):
     """
@@ -168,6 +215,10 @@ class Strategy(ComplexGSNNode):
         :param text: Text for node
         """
         super().__init__('S', text)
+
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.SUPPORTED_BY
 
 
 class Context(GSNNode):
@@ -185,6 +236,10 @@ class Context(GSNNode):
         """
         super().__init__('C', text)
 
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.IN_CONTEXT_OF
+
 
 class Justification(GSNNode):
     """
@@ -200,6 +255,10 @@ class Justification(GSNNode):
         :param text: Text for node
         """
         super().__init__('J', text)
+
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.IN_CONTEXT_OF
 
 
 class Assumption(GSNNode):
@@ -217,6 +276,10 @@ class Assumption(GSNNode):
         """
         super().__init__('A', text)
 
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.IN_CONTEXT_OF
+
 
 class Solution(GSNNode):
     """
@@ -232,6 +295,10 @@ class Solution(GSNNode):
         :param text: Text for node
         """
         super().__init__('Sn', text)
+
+    @classmethod
+    def gsn2x_attribute(cls) -> gsn2xAttribute:
+        return gsn2xAttribute.SUPPORTED_BY
 
 
 def _create_node(key: str, text: str) -> GSNNode:

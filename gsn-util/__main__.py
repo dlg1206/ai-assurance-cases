@@ -1,13 +1,14 @@
 import subprocess
+import sys
 from argparse import ArgumentParser
-from typing import List, Dict, Any, Literal, Tuple
+from typing import List, Dict, Any, Tuple
 from xml.dom import minidom
 
 import cairosvg
-import sys
 import yaml
 
-from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException
+from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException, Context, \
+    Assumption, Justification, gsn2xAttribute, Strategy, Solution
 
 """
 File: __main__.py
@@ -126,7 +127,7 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
         # update subfields if complex
         if isinstance(node, ComplexGSNNode):
             def __add_subfield(subnodes: List[GSNNode],
-                               subnodes_key: Literal['inContextOf', 'supportedBy'],
+                               subnodes_key: gsn2xAttribute,
                                prefix: str,
                                gid: int = 1) -> None:
                 """
@@ -143,22 +144,26 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
                 gsn2x_yaml.update(subfields_dict)
                 # update parent body field
                 subnode_ids = [gsn2x_id_map[n] for n in subnodes]
-                parent_body[subnodes_key] = parent_body.get(subnodes_key, []) + subnode_ids
+                parent_body[subnodes_key.value] = parent_body.get(subnodes_key.value, []) + subnode_ids
 
             # add in context of nodes
-            if node.in_context_of:
-                __add_subfield(node.in_context_of, 'inContextOf', gsn2x_prefix, gsn2x_id)
-
+            if node.contexts:
+                __add_subfield(node.contexts, Context.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+            if node.assumptions:
+                __add_subfield(node.assumptions, Assumption.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+            if node.justifications:
+                __add_subfield(node.justifications, Justification.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
             # add supported by nodes
-            if node.supported_by:
-                __add_subfield(node.supported_by, 'supportedBy', gsn2x_prefix, gsn2x_id)
-
+            if node.strategies:
+                __add_subfield(node.strategies, Strategy.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+            if node.solutions:
+                __add_subfield(node.solutions, Solution.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
             if node.subgoals:
                 gsn2x_sub_prefix = "" if not gsn2x_id else f"{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id}"
-                __add_subfield(node.subgoals, 'supportedBy', gsn2x_sub_prefix)
+                __add_subfield(node.subgoals, Goal.gsn2x_attribute(), gsn2x_sub_prefix)
 
             # missing supporting nodes
-            if not (node.supported_by or node.subgoals):
+            if node.underdeveloped:
                 parent_body['undeveloped'] = True
 
         # update main dict
