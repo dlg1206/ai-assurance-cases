@@ -101,7 +101,7 @@ def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tup
 
 def _to_gsn2x_dict(nodes: List[GSNNode],
                    gsn2x_prefix: str = "",
-                   gsn2x_id: int = 0,
+                   gsn2x_id: int = 1,
                    gsn2x_id_map: Dict[GSNNode, str] = None) -> Dict[str, Any]:
     """
     Convert the GSN Data structure into gsn2x notation
@@ -109,7 +109,7 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
 
     :param nodes: List of GSN nodes
     :param gsn2x_prefix: Optional numbering prefix (Default: "")
-    :param gsn2x_id: Optional id of current node (Default: 0)
+    :param gsn2x_id: Optional id of current node (Default: 1)
     :param gsn2x_id_map: Optional ID map to use existing node if it exists (Default: None)
     :return: Dict of gsn2x objects and mapped claims
     """
@@ -159,7 +159,7 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
             if node.solutions:
                 __add_subfield(node.solutions, Solution.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
             if node.subgoals:
-                gsn2x_sub_prefix = "" if not gsn2x_id else f"{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id}"
+                gsn2x_sub_prefix = "" if not gsn2x_id else f"{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id + 1}"
                 __add_subfield(node.subgoals, Goal.gsn2x_attribute(), gsn2x_sub_prefix)
 
             # missing supporting nodes
