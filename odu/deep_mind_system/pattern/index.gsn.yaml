@@ -1,0 +1,64 @@
+C_1:
+  text: '{{Essential Aspects of Interoperability}}'
+C_2:
+  text: '{{Interpretable}}'
+C_2.2:
+  text: '{{Format of Interpretations}}'
+C_2.3:
+  text: '{{Format of Interpretations}}'
+C_3:
+  text: '{{Context}}'
+G_1:
+  inContextOf:
+  - C_1
+  - C_2
+  - C_3
+  supportedBy:
+  - S_1
+  text: The {{ML Model}} is sufficiently {{Interpretable}} in the intended {{Context}}
+G_2.1:
+  supportedBy:
+  - S_2.1
+  text: The right {{Interpretability Methods}} are implemented
+G_2.2:
+  inContextOf:
+  - C_2.2
+  supportedBy:
+  - G_2.3.1
+  - G_2.3.2
+  - G_2.3.3
+  text: '{{Interpretations}} produced in the {{Intended Context}}'
+G_2.2.1:
+  text: '{{Interpretability Method}} is right type'
+  undeveloped: true
+G_2.2.2:
+  text: '{{Interpretability Method}} is suitability faithful to {{ML Model}} process'
+  undeveloped: true
+G_2.3:
+  inContextOf:
+  - C_2.3
+  text: '{{Interpretability Methods}} are present in the right {{Format}} for the
+    {{Audience}}'
+  undeveloped: true
+G_2.3.1:
+  text: '{{Interpretations}} produced at the {{Appropriate Time}}'
+  undeveloped: true
+G_2.3.2:
+  text: '{{Interpretations}} are available in the {{Right Setting}}'
+  undeveloped: true
+G_2.3.3:
+  text: '{{Interpretations}} produced for the {{Right Audience}}'
+  undeveloped: true
+S_1:
+  inContextOf:
+  - C_1
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  - G_2.3
+  text: Argument based on the {{Essential Aspects of Interoperability}}
+S_2.1:
+  supportedBy:
+  - G_2.2.1
+  - G_2.2.2
+  text: Argument over {{Interpretability Methods}}
