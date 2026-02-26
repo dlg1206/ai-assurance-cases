@@ -1,0 +1,23 @@
+# docker run --rm -v "$(pwd)/odu/im_system/pattern:/gsn" gsn-util txt2graph pattern.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/odu/im_system/pattern:/gsn" gsn-util lint pattern.gsn.txt -f
+# http://ieeexplore.ieee.org/document/8109303/
+# IM = instant messaging
+
+Goal: {{Software}} is {{Acceptably Secure}} in {{System}}
+Context: Definition and description of {{Software}}
+Context: Definition and description of {{System}}
+Context: Definition of {{Acceptably Secure}}
+Strategy: Argument of that software assets are under protection
+Justification: Protection of software assets supports that software is acceptably secure
+	Goal: All identified software critical assets are protected
+	Strategy: Respective arguments of software critical assets
+	Context: List of {{Software}} critical assets
+	Justification: Relationship between assets is clear and can be argued separately
+
+		# 1..*
+		Goal: {{Software Critical Asset}} is protected
+		Strategy: Argument of the type which the software critical asset belongs to
+		# PEDD - Process, Environment entity, Data storage, Data exchange
+		Context: List of software critical assets types in PEDD
+		Justification: Types of software assets are according to PEDD
+			Goal: {{Software Critical Asset}} which belongs to {{Type}} is protected
