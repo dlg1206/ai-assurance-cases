@@ -1,0 +1,24 @@
+{
+  "1": {
+    "base": "The ML system is sufficiently interpretable in the intended context",
+    "sub": [
+      "The system structure and segmentation map provide transparency of the system logic and allow clinicians to understand decisions",
+      "Segmentation map produced in the retinal diagnosis pathway",
+      "The format of the interpretation is the transparent system logic, including the segmentation map"
+    ]
+  },
+  "2": {
+    "base": "Segmentation map produced in the retinal diagnosis pathway",
+    "sub": [
+      "Segmentation map is produced alongside diagnosis prediction",
+      "Explanations are available in the clinical setting",
+      "Explanations produced for the retinal clinicians"
+    ]
+  },
+  "3": {
+    "base": "Segmentation map is produced alongside diagnosis prediction",
+    "sub": [
+      "Clinicians need an explanation alongside every diagnoses prediction"
+    ]
+  }
+}

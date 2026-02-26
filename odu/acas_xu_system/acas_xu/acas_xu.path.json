@@ -1,0 +1,24 @@
+{
+  "1": {
+    "base": "ACAS Xu satisfies security requirements",
+    "sub": [
+      "Asset protection requirements are met during other phases",
+      "Asset protection requirements are met during the architecture design phase"
+    ]
+  },
+  "2": {
+    "base": "Asset protection requirements are met during the architecture design phase",
+    "sub":[
+      "ACAS Xu architecture is validated",
+      "ACAS Xu architecture is protected against identified security threats (STs)"
+    ]
+  },
+  "3": {
+    "base": "ACAS Xu architecture is protected against identified security threats (STs)",
+    "sub":[
+      "ACAS Xu architecture is protected against ST1",
+      "ACAS Xu architecture is protected against ST2",
+      "ACAS Xu architecture is protected against ST3"
+    ]
+  }
+}

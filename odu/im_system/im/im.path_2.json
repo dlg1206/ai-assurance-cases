@@ -1,0 +1,25 @@
+{
+  "1": {
+    "base": "IM server software is acceptably secure in system",
+    "sub": [
+      "All identified software critical assets are protected"
+    ]
+  },
+  "2": {
+    "base": "All identified software critical assets are protected",
+    "sub": [
+      "Sign up information is protected",
+      "Sign up process is protected",
+      "User account information is protected",
+      "Authentication information is protected",
+      "Login process is protected",
+      "Chat log is protected"
+    ]
+  },
+  "3": {
+    "base": "Login process is protected",
+    "sub": [
+      "Software related threat argument. Login process which belongs to process asset is protected"
+    ]
+  }
+}
