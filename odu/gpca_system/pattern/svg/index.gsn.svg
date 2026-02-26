@@ -1,0 +1,191 @@
+<?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 504 1574"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF"/>
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9"/>
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1"/>
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_0">
+<title>G_0</title>
+<path class="border" d="M89,20 L211,20 L211,90 L89,90 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="96" y="40">G_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="96" y="58">Operational safety is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="96" y="71">verified in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="96" y="84">{{System}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M86,130 L214,130 L214,188 L86,188 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="93" y="150">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="93" y="168">All operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="93" y="181">hazards are mitigated</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1">
+<title>S_1</title>
+<path class="border" d="M83,234 L231,234 L217,292 L69,292 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="90" y="254">S_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="87" y="272">Argument over</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="84" y="285">operational hazards</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1">
+<title>C_1</title>
+<path class="border" d="M274,228 L474,228 C484,228,484,298,474,298 L274,298 C264,298,264,228,274,228" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="281" y="248">C_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="266">Operational hazards</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="279">are given by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="292">{{operationalhazard.allInstances()}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1">
+<title>G_1.1</title>
+<path class="border" d="M88,338 L212,338 L212,396 L88,396 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="95" y="358">G_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="95" y="376">{{Operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="95" y="389">Hazard}} is mitigated</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_1">
+<title>S_1.1</title>
+<path class="border" d="M83,436 L231,436 L217,520 L69,520 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="90" y="456">S_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="88" y="474">Argument over the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="86" y="487">applied scenarios of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="84" y="500">{{Operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="82" y="513">Hazard}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_1">
+<title>C_1.1</title>
+<path class="border" d="M274,436 L458,436 C468,436,468,520,458,520 L274,520 C264,520,264,436,274,436" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="281" y="456">C_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="474">All related scenarios</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="487">are given by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="500">{{Operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="513">Hazard.scenario.allInstances()}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1">
+<title>G_1.1.1</title>
+<path class="border" d="M88,560 L212,560 L212,630 L88,630 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="95" y="580">G_1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="95" y="598">{{Operational</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="95" y="611">Hazard}} is mitigated</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="95" y="624">under {{Scenario}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_1_1">
+<title>S_1.1.1</title>
+<path class="border" d="M83,670 L231,670 L217,740 L69,740 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="90" y="690">S_1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="88" y="708">Argument over all</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="86" y="721">specs related to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="84" y="734">{{Scenario}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_1_1">
+<title>C_1.1.1</title>
+<path class="border" d="M274,670 L452,670 C462,670,462,740,452,740 L274,740 C264,740,264,670,274,670" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="281" y="690">C_1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="708">All related specs are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="721">given by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="734">{{scenario.spec.allInstances()}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1_1">
+<title>G_1.1.1.1</title>
+<path class="border" d="M98,780 L202,780 L202,850 L98,850 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="105" y="800">G_1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="818">{{Property}} is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="831">appropriate for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="844">{{Spec}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_1_1_1">
+<title>S_1.1.1.1</title>
+<path class="border" d="M83,890 L231,890 L217,974 L69,974 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="90" y="910">S_1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="88" y="928">Argument the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="86" y="941">appropriateness of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="84" y="954">{{Spec}} over</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="82" y="967">properties</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_1_1_1">
+<title>C_1.1.1.1</title>
+<path class="border" d="M274,897 L450,897 C460,897,460,967,450,967 L274,967 C264,967,264,897,274,897" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="281" y="917">C_1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="935">All related specs are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="948">given by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="961">{{spec.property.allInstances()}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1_1_1">
+<title>G_1.1.1.1.1</title>
+<path class="border" d="M98,1014 L202,1014 L202,1084 L98,1084 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="105" y="1034">G_1.1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="1052">{{Property}} is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="1065">appropriate for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="1078">{{Spec}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1_1_1_1_1">
+<title>S_1.1.1.1.1</title>
+<path class="border" d="M83,1124 L231,1124 L217,1220 L69,1220 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="90" y="1144">S_1.1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="88" y="1162">Argument over the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="86" y="1175">source of the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="84" y="1188">{{Property</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="82" y="1201">Definition}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="80" y="1214">definition</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1_1_1_1_1">
+<title>C_1.1.1.1.1</title>
+<path class="border" d="M274,1143 L386,1143 C396,1143,396,1201,386,1201 L274,1201 C264,1201,264,1143,274,1143" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="281" y="1163">C_1.1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="1181">Source is given by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="281" y="1194">{{property.source}}</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1_1_1_1">
+<title>G_1.1.1.1.1.1</title>
+<path class="border" d="M23,1260 L127,1260 L127,1330 L23,1330 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="30" y="1280">G_1.1.1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="30" y="1298">{{Source}} is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="30" y="1311">appropriate and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="30" y="1324">trustworthy</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1_1_1_1_2">
+<title>G_1.1.1.1.1.2</title>
+<path class="border" d="M173,1260 L277,1260 L277,1330 L173,1330 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="180" y="1280">G_1.1.1.1.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="180" y="1298">{{Property}}</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="180" y="1311">definition is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="180" y="1324">sufficient</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_1_1_1_1_1">
+<title>Sn_1.1.1.1.1.1</title>
+<path class="border" d="M20,1425 a55,55,0,1,0,110,0 a55,55,0,1,0,-110,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="36" y="1417">Sn_1.1.1.1.1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="36" y="1435">source</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_1_1_1_1_2">
+<title>Sn_1.1.1.1.1.2</title>
+<path class="border" d="M170,1425 a55,55,0,1,0,110,0 a55,55,0,1,0,-110,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="186" y="1417">Sn_1.1.1.1.1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="186" y="1435">property</text>
+</g>
+<path class="gsnedge gsninspby" d="M150,90 C150,120,150,100,150,120" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,188 C150,218,150,204,150,224" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,396 C150,426,150,406,150,426" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,630 C150,660,150,640,150,660" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,850 C150,880,150,860,150,880" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,1084 C150,1114,150,1094,150,1114" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M75,1330 C75,1360,75,1340,75,1360" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M225,1330 C225,1360,225,1340,225,1360" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M224,263 C254,263,234,263,254,263" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,292 C150,322,150,308,150,328" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M224,478 C254,478,234,478,254,478" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,520 C150,550,150,530,150,550" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M224,705 C254,705,234,705,254,705" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,740 C150,770,150,750,150,770" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M224,932 C254,932,234,932,254,932" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,974 C150,1004,150,984,150,1004" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M224,1172 C254,1172,234,1172,254,1172" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,1220 C150,1250,75,1230,75,1250" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M150,1220 C150,1250,225,1230,225,1250" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="218" y="1541">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="218" y="1554">Generated on: 2026-02-26T04:08:21.645198268Z</text>
+</g>
+</svg>

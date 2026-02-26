@@ -1,0 +1,77 @@
+C_1:
+  text: Operational hazards are given by {{operationalhazard.allInstances()}}
+C_1.1:
+  text: All related scenarios are given by {{Operational Hazard.scenario.allInstances()}}
+C_1.1.1:
+  text: All related specs are given by {{scenario.spec.allInstances()}}
+C_1.1.1.1:
+  text: All related specs are given by {{spec.property.allInstances()}}
+C_1.1.1.1.1:
+  text: Source is given by {{property.source}}
+G_0:
+  supportedBy:
+  - G_1
+  text: Operational safety is verified in {{System}}
+G_1:
+  supportedBy:
+  - S_1
+  text: All operational hazards are mitigated
+G_1.1:
+  supportedBy:
+  - S_1.1
+  text: '{{Operational Hazard}} is mitigated'
+G_1.1.1:
+  supportedBy:
+  - S_1.1.1
+  text: '{{Operational Hazard}} is mitigated under {{Scenario}}'
+G_1.1.1.1:
+  supportedBy:
+  - S_1.1.1.1
+  text: '{{Property}} is appropriate for {{Spec}}'
+G_1.1.1.1.1:
+  supportedBy:
+  - S_1.1.1.1.1
+  text: '{{Property}} is appropriate for {{Spec}}'
+G_1.1.1.1.1.1:
+  supportedBy:
+  - Sn_1.1.1.1.1.1
+  text: '{{Source}} is appropriate and trustworthy'
+G_1.1.1.1.1.2:
+  supportedBy:
+  - Sn_1.1.1.1.1.2
+  text: '{{Property}} definition is sufficient'
+S_1:
+  inContextOf:
+  - C_1
+  supportedBy:
+  - G_1.1
+  text: Argument over operational hazards
+S_1.1:
+  inContextOf:
+  - C_1.1
+  supportedBy:
+  - G_1.1.1
+  text: Argument over the applied scenarios of {{Operational Hazard}}
+S_1.1.1:
+  inContextOf:
+  - C_1.1.1
+  supportedBy:
+  - G_1.1.1.1
+  text: Argument over all specs related to {{Scenario}}
+S_1.1.1.1:
+  inContextOf:
+  - C_1.1.1.1
+  supportedBy:
+  - G_1.1.1.1.1
+  text: Argument the appropriateness of {{Spec}} over properties
+S_1.1.1.1.1:
+  inContextOf:
+  - C_1.1.1.1.1
+  supportedBy:
+  - G_1.1.1.1.1.1
+  - G_1.1.1.1.1.2
+  text: Argument over the source of the {{Property Definition}} definition
+Sn_1.1.1.1.1.1:
+  text: source
+Sn_1.1.1.1.1.2:
+  text: property
