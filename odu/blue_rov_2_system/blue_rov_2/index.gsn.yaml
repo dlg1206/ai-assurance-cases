@@ -1,0 +1,90 @@
+A_4:
+  text: Function Obstacle Detection required by Obstacle Encounter BTD is available
+A_5:
+  text: Function Command Authority required by Obstacle Encounter BTD is available
+A_6:
+  text: Function Avoidance Logic required by Obstacle Encounter BTD is available
+C_1:
+  text: Definition of "intolerable"
+C_2:
+  text: Assigned severity class is Minor
+C_3:
+  text: Assigned severity class is Minor
+C_4:
+  text: Assigned severity class is Major
+G_0:
+  supportedBy:
+  - S_0
+  text: Hazards for BlueROV2 addressed in accordance with ALARP principle.
+G_1:
+  inContextOf:
+  - C_1
+  text: No intolerable risks present in the system.
+  undeveloped: true
+G_2:
+  inContextOf:
+  - C_2
+  text: Risk from Loss of Pipeline hazard has been reduced as low as reasonably practicable
+  undeveloped: true
+G_3:
+  inContextOf:
+  - C_3
+  text: Risk from Deviation from Area hazard has been reduced as low as reasonably
+    practicable
+  undeveloped: true
+G_4:
+  inContextOf:
+  - C_4
+  supportedBy:
+  - S_4
+  text: Risk from Obstacle Encounter hazard has been reduced as low as reasonably
+    practicable
+G_4.1:
+  supportedBy:
+  - G_4.1.1
+  - G_4.1.2
+  - G_4.1.3
+  text: Model Obstacle Encounter BTD accurately describes possible propagation of
+    hazard Obstacle Encounter
+G_4.1.1:
+  text: Possible hazard propagation paths correctly captured in BTD
+  undeveloped: true
+G_4.1.2:
+  text: Barriers in the BTD correctly describe their respective control action including
+    any required system functions
+  undeveloped: true
+G_4.1.3:
+  text: All non-negligible threats have been identified
+  undeveloped: true
+G_4.2:
+  supportedBy:
+  - G_4.2.1
+  - G_4.2.2
+  text: Quantitative risk estimates are accurate and below acceptable threshold
+G_4.2.1:
+  text: State probability distribution used for risk estimation is an accurate representation
+    of expected system states
+  undeveloped: true
+G_4.2.2:
+  supportedBy:
+  - Sn_4.2.2
+  text: Estimated probability of Collision is below allowable threshold for severity
+    class
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  - G_3
+  - G_4
+  text: Argument by risk reduction/elimination of each hazard
+S_4:
+  inContextOf:
+  - A_4
+  - A_5
+  - A_6
+  supportedBy:
+  - G_4.1
+  - G_4.2
+  text: Apply ReSonAte to estimate level of risk from hazard condition Obstacle Encounter
+Sn_4.2.2:
+  text: Estimated risk level 10^-3 per hour

@@ -1,0 +1,42 @@
+# docker run --rm -v "$(pwd)/odu/blue_rov_2_system/blue_rov_2:/gsn" gsn-util txt2graph blue_rov_2.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/odu/blue_rov_2_system/blue_rov_2:/gsn" gsn-util lint blue_rov_2.gsn.txt -f
+# https://ieeexplore.ieee.org/document/9660735/
+# As Low As Reasonably Practicable (ALARP) + Runtime Safety Evaluation in Autonomous Systems (ReSonAte) Patterns
+
+# BEGIN ALARP
+Goal: Hazards for BlueROV2 addressed in accordance with ALARP principle.
+Strategy: Argument by risk reduction/elimination of each hazard
+
+	Goal: No intolerable risks present in the system.
+	Context: Definition of "intolerable"
+	# Choose ONE strategy below
+	# Strategy: Argue that risk posed by any remaining hazards is negligible
+	# Strategy: Argue that no other risks have been identified
+
+	Goal: Risk from Loss of Pipeline hazard has been reduced as low as reasonably practicable
+	Context: Assigned severity class is Minor
+
+	Goal: Risk from Deviation from Area hazard has been reduced as low as reasonably practicable
+	Context: Assigned severity class is Minor
+
+	Goal: Risk from Obstacle Encounter hazard has been reduced as low as reasonably practicable
+	Context: Assigned severity class is Major
+# END ALARP
+# BEGIN ReSonAte
+	Strategy: Apply ReSonAte to estimate level of risk from hazard condition Obstacle Encounter
+	# Bow-Tie Diagram (BTD)
+	# should apply to strategy
+	Assumption: Function Obstacle Detection required by Obstacle Encounter BTD is available
+	Assumption: Function Command Authority required by Obstacle Encounter BTD is available
+	Assumption: Function Avoidance Logic required by Obstacle Encounter BTD is available
+
+		Goal: Model Obstacle Encounter BTD accurately describes possible propagation of hazard Obstacle Encounter
+			Goal: Possible hazard propagation paths correctly captured in BTD
+			Goal: Barriers in the BTD correctly describe their respective control action including any required system functions
+			Goal: All non-negligible threats have been identified
+
+		Goal: Quantitative risk estimates are accurate and below acceptable threshold
+			Goal: State probability distribution used for risk estimation is an accurate representation of expected system states
+			Goal: Estimated probability of Collision is below allowable threshold for severity class
+			Solution: Estimated risk level 10^-3 per hour
+# END ReSonAte

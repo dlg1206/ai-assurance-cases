@@ -1,0 +1,25 @@
+# docker run --rm -v "$(pwd)/odu/acas_xu_system/acas_xu:/gsn" gsn-util txt2graph acas_xu.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/odu/acas_xu_system/acas_xu:/gsn" gsn-util lint acas_xu.gsn.txt -f
+# https://dl.acm.org/doi/epdf/10.1145/3628034.3628044
+
+Goal: ACAS Xu satisfies security requirements
+Strategy: Argue through asset protection and secure development requirements
+	Goal: Asset protection requirements are met during other phases
+
+	Goal: Asset protection requirements are met during the architecture design phase
+	Context: The architecture is based on components and connectors style. The communication paradigm is message-passing communication
+	Strategy: Argue through derivating security threats from SRs
+	# should be attached to above strategy
+	Justification: Detection and mitigation of threats fulfill SRs.
+		Goal: ACAS Xu architecture is validated
+		Context: ACAS Xu architecture formal model from work
+		Assumption: ACAS Xu architecture model is well defined in Alloy
+
+		Goal: ACAS Xu architecture is protected against identified security threats (STs)
+		Assumption: All relevant threats have been identified
+		Strategy: Argue over each security threat
+			Goal: ACAS Xu architecture is protected against ST1
+			Goal: ACAS Xu architecture is protected against ST2
+			Goal: ACAS Xu architecture is protected against ST3
+
+

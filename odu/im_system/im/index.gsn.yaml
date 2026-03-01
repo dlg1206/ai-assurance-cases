@@ -1,0 +1,99 @@
+C_1:
+  text: IM server software is used for instant messaging in corporation X and developed
+    in VC
+C_2:
+  text: IM server software is running on normal server with Windows XP OS and has
+    less than 500 users
+C_2.1:
+  text: 'List of IM server software critical assets: sign up information, sign up
+    process, User account information, authentication information, login process,
+    chat log'
+C_2.2.1:
+  text: 'List of software critical assets types in PEDD: process asset, data exchange
+    asset, data storage asset'
+C_2.2.5:
+  text: 'List of software critical assets types in PEDD: process asset, data exchange
+    asset, data storage asset'
+C_3:
+  text: Probability of user information leak caused by IM server software is less
+    than 0.05%
+G_1:
+  inContextOf:
+  - C_1
+  - C_2
+  - C_3
+  supportedBy:
+  - S_1
+  text: IM server software is acceptably secure in system
+G_2.1:
+  supportedBy:
+  - S_2.1
+  text: All identified software critical assets are protected
+G_2.2.1:
+  supportedBy:
+  - S_2.2.1
+  text: Sign up information is protected
+G_2.2.2:
+  text: Sign up process is protected
+  undeveloped: true
+G_2.2.2.1:
+  text: Software related threat argument. Sign up information which belongs to data
+    exchange asset and data storage asset is protected
+  undeveloped: true
+G_2.2.3:
+  text: User account information is protected
+  undeveloped: true
+G_2.2.4:
+  text: Authentication information is protected
+  undeveloped: true
+G_2.2.5:
+  supportedBy:
+  - S_2.2.5
+  text: Login process is protected
+G_2.2.6:
+  text: Chat log is protected
+  undeveloped: true
+G_2.2.6.1:
+  text: Software related threat argument. Login process which belongs to process asset
+    is protected
+  undeveloped: true
+J_1:
+  text: Protection of software assets supports that software is acceptably secure
+J_2.1:
+  text: Relationship between assets is clear and can be argued separately
+J_2.2.1:
+  text: Types of software assets are according to PEDD
+J_2.2.5:
+  text: Types of software assets are according to PEDD
+S_1:
+  inContextOf:
+  - J_1
+  supportedBy:
+  - G_2.1
+  text: Argument of that software assets are under protection
+S_2.1:
+  inContextOf:
+  - C_2.1
+  - J_2.1
+  supportedBy:
+  - G_2.2.1
+  - G_2.2.2
+  - G_2.2.3
+  - G_2.2.4
+  - G_2.2.5
+  - G_2.2.6
+  text: Respective arguments of software critical assets
+S_2.2.1:
+  inContextOf:
+  - C_2.2.1
+  - J_2.2.1
+  supportedBy:
+  - G_2.2.2.1
+  text: Argument of the type which the software critical asset belongs to
+S_2.2.5:
+  inContextOf:
+  - C_2.2.5
+  - J_2.2.5
+  supportedBy:
+  - G_2.2.6.1
+  text: Argument of the type which the software critical asset belongs to

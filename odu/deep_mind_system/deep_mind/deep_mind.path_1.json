@@ -1,0 +1,23 @@
+{
+  "1": {
+    "base": "The ML system is sufficiently interpretable in the intended context",
+    "sub": [
+      "The system structure and segmentation map provide transparency of the system logic and allow clinicians to understand decisions",
+      "Segmentation map produced in the retinal diagnosis pathway",
+      "The format of the interpretation is the transparent system logic, including the segmentation map"
+    ]
+  },
+  "2": {
+    "base": "The system structure and segmentation map provide transparency of the system logic and allow clinicians to understand decisions",
+    "sub": [
+      "Interpretability method is right type",
+      "Interpretability method is suitably faithful to the system process"
+    ]
+  },
+  "3": {
+    "base": "Interpretability method is suitably faithful to the system process",
+    "sub": [
+      "The interpretability method is the comprehensible structure of the system and the production of the segmentation map"
+    ]
+  }
+}

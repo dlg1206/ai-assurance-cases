@@ -1,0 +1,257 @@
+<?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 1160 1170"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF"/>
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9"/>
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1"/>
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2">
+<title>C_2</title>
+<path class="border" d="M329,108 L433,108 C443,108,443,178,433,178 L329,178 C319,178,319,108,329,108" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="336" y="128">C_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="336" y="146">Interpretable =</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="336" y="159">transparency of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="336" y="172">system logic</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M483,101 L595,101 L595,185 L483,185 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="490" y="121">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="490" y="139">The ML system is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="490" y="152">sufficiently</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="490" y="165">interpretable in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="490" y="178">intended context</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_1">
+<title>C_1</title>
+<path class="border" d="M648,20 L768,20 C778,20,778,104,768,104 L648,104 C638,104,638,20,648,20" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="655" y="40">C_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="655" y="58">Essential aspects of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="655" y="71">interoperability:</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="655" y="84">method, context &amp;</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="655" y="97">format</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3">
+<title>C_3</title>
+<path class="border" d="M645,144 L771,144 C781,144,781,266,771,266 L645,266 C635,266,635,144,645,144" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="652" y="164">C_3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="182">Context: setting -</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="195">retinal diagnosis</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="208">pathway;</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="221">time-alongside</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="234">diagnosis</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="247">predictions; audience</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="652" y="260">- retinal/clinicians</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1">
+<title>S_1</title>
+<path class="border" d="M470,306 L622,306 L608,376 L456,376 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="477" y="326">S_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="475" y="344">Argument based on the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="473" y="357">essential aspects of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="471" y="370">interpretability</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1">
+<title>G_2.1</title>
+<path class="border" d="M103,416 L239,416 L239,538 L103,538 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="110" y="436">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="454">The system structure</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="467">and segmentation map</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="480">provide transparency</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="493">of the system logic</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="506">and allow clinicians</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="519">to understand</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="110" y="532">decisions</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_1">
+<title>C_2.1</title>
+<path class="border" d="M289,448 L415,448 C425,448,425,506,415,506 L289,506 C279,506,279,448,289,448" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="296" y="468">C_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="296" y="486">System structure and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="296" y="499">segmentation map</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
+<title>G_2.2</title>
+<path class="border" d="M518,435 L632,435 L632,519 L518,519 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="525" y="455">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="525" y="473">Segmentation map</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="525" y="486">produced in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="525" y="499">retinal diagnosis</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="525" y="512">pathway</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_2">
+<title>C_2.2</title>
+<path class="border" d="M682,455 L796,455 C806,455,806,499,796,499 L682,499 C672,499,672,455,682,455" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="689" y="475">C_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="689" y="493">Segmentation map</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_3">
+<title>G_2.3</title>
+<path class="border" d="M850,429 L966,429 L966,525 L850,525 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="857" y="449">G_2.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="857" y="467">The format of the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="857" y="480">interpretation is the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="857" y="493">transparent system</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="857" y="506">logic, including the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="857" y="519">segmentation map</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_3">
+<title>C_2.3</title>
+<path class="border" d="M1016,455 L1130,455 C1140,455,1140,499,1130,499 L1016,499 C1006,499,1006,455,1016,455" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1023" y="475">C_2.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1023" y="493">Segmentation map</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_1">
+<title>S_2.1</title>
+<path class="border" d="M104,633 L252,633 L238,703 L90,703 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="111" y="653">S_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="109" y="671">Argument over</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="107" y="684">interpretability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="105" y="697">methods</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_3_1">
+<title>G_2.3.1</title>
+<path class="border" d="M351,633 L477,633 L477,703 L351,703 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="358" y="653">G_2.3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="358" y="671">Segmentation map is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="358" y="684">produced alongside</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="358" y="697">diagnosis prediction</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_3_2">
+<title>G_2.3.2</title>
+<path class="border" d="M524,633 L628,633 L628,703 L524,703 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="531" y="653">G_2.3.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="531" y="671">Explanations are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="531" y="684">available in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="531" y="697">clinical setting</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_3_3">
+<title>G_2.3.3</title>
+<path class="border" d="M668,633 L804,633 L804,703 L668,703 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="675" y="653">G_2.3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="675" y="671">Explanations produced</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="675" y="684">for the retinal</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="675" y="697">clinicians</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_4_1">
+<title>G_2.4.1</title>
+<path class="border" d="M844,578 L972,578 L972,758 L844,758 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="851" y="598">G_2.4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="616">The system structure,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="629">including production</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="642">of the segmentation</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="655">map, closely</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="668">resembles the normal</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="681">clinical</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="694">decision-making</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="707">process &amp; offers</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="720">comprehensible</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="733">insight into system</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="851" y="746">logic</text>
+<path d="M908,758 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2_1">
+<title>G_2.2.1</title>
+<path class="border" d="M30,820 L148,820 L148,878 L30,878 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="37" y="840">G_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="37" y="858">Interpretability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="37" y="871">method is right type</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2_2">
+<title>G_2.2.2</title>
+<path class="border" d="M199,807 L309,807 L309,891 L199,891 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="206" y="827">G_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="206" y="845">Interpretability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="206" y="858">method is suitably</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="206" y="871">faithful to the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="206" y="884">system process</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_3_2_1">
+<title>G_2.3.2.1</title>
+<path class="border" d="M349,805 L479,805 L479,893 L349,893 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="356" y="825">G_2.3.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="356" y="843">Clinicians need an</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="356" y="856">explanation alongside</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="356" y="869">every diagnoses</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="356" y="882">prediction</text>
+<path d="M414,893 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_3_3_1">
+<title>G_2.3.3.1</title>
+<path class="border" d="M519,798 L633,798 L633,900 L519,900 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="526" y="818">G_2.3.3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="526" y="836">Clearly clinicians</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="526" y="849">need to be able to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="526" y="862">access these</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="526" y="875">explanations within</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="526" y="888">the clinical setting</text>
+<path d="M576,900 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_3_4_1">
+<title>G_2.3.4.1</title>
+<path class="border" d="M674,805 L798,805 L798,893 L674,893 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="681" y="825">G_2.3.4.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="681" y="843">The clinicians need</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="681" y="856">an explanation to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="681" y="869">understand and trust</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="681" y="882">system predictions</text>
+<path d="M736,893 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_2_1">
+<title>G_2.2.2.1</title>
+<path class="border" d="M20,940 L158,940 L158,1080 L20,1080 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="27" y="960">G_2.2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="978">The system structure</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="991">closely resembles the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1004">normal</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1017">decision-process</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1030">taken by clinicians</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1043">(first producing the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1056">segmentation map then</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="27" y="1069">the diagnosis)</text>
+<path d="M89,1080 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_3_1">
+<title>G_2.2.3.1</title>
+<path class="border" d="M198,946 L310,946 L310,1074 L198,1074 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="205" y="966">G_2.2.3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="984">The interpretability</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="997">method is the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="1010">comprehensible</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="1023">structure of the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="1036">system and the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="1049">production of the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="205" y="1062">segmentation map</text>
+<path d="M254,1074 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
+</g>
+<path class="gsnedge gsninctxt" d="M595,143 C625,143,608,62,628,62" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M483,143 C453,143,473,143,453,143" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M595,143 C625,143,605,205,625,205" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M539,185 C539,215,539,276,539,296" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M239,477 C269,477,249,477,269,477" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M171,538 C171,568,171,603,171,623" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M632,477 C662,477,642,477,662,477" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M575,519 C575,549,414,603,414,623" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M575,519 C575,549,576,603,576,623" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M575,519 C575,549,736,603,736,623" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M89,878 C89,908,89,910,89,930" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M254,891 C254,921,254,916,254,936" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M966,477 C996,477,976,477,996,477" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M908,525 C908,555,908,548,908,568" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M414,703 C414,733,414,775,414,795" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M576,703 C576,733,576,768,576,788" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M736,703 C736,733,736,775,736,795" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninctxt" d="M539,306 C539,276,708,134,708,114" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M539,376 C539,406,171,386,171,406" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M539,376 C539,406,575,405,575,425" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M539,376 C539,406,908,399,908,419" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M171,703 C171,733,89,790,89,810" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<path class="gsnedge gsninspby" d="M171,703 C171,733,254,777,254,797" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1"/>
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="874" y="1137">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="874" y="1150">Generated on: 2026-02-26T05:59:11.525978125Z</text>
+</g>
+</svg>

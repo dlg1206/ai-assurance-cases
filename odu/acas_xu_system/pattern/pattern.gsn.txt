@@ -1,0 +1,31 @@
+# docker run --rm -v "$(pwd)/odu/acas_xu_system/pattern:/gsn" gsn-util txt2graph pattern.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/odu/acas_xu_system/pattern:/gsn" gsn-util lint pattern.gsn.txt -f
+# https://dl.acm.org/doi/epdf/10.1145/3628034.3628044
+
+Goal: {{System}} satisfies security requirements
+Context: Description of {{System}}
+Context: SR are requirements about protecting the system from malicious entities
+Justification: The argumentation is based on satisfaction of SRs
+Strategy: Argue through asset protection and secure development requirements
+	Goal: {{System}} satisfies secure development requirements
+
+	Goal: {{System}} satisfies the asset protection requirements
+	Assumption: Asset inventory is established
+	Strategy: Argue through the different stages of the system development life cycle
+		Goal: Asset protection requirements are met during other phases
+
+		Goal: Asset protection requirements are met during the architecture design phase
+		Context: Description of the {{architecture}}
+		Strategy: Argue through derivative security threats from SRs
+		# should be attached to above strat
+		Justification: Detection and mitigation of threats fulfill SRs
+			Goal: {{System}} architecture is validated
+			Context: Description of {{System}} architecture model
+			Assumption: {{System}} architecture model is well-defined in {{Formal Method}}
+
+			Goal: {{System}} architecture is protected against identified security threats (STs)
+			Assumption: All relevant threats have been identified
+			Strategy: Argue over each security threat
+				Goal: {{System}} architecture is protected against STX
+
+

@@ -1,0 +1,45 @@
+{
+  "1": {
+    "base": "Operational safety is verified in \"GPCA System\"",
+    "sub": [
+      "All operational hazards are mitigated"
+    ]
+  },
+  "2": {
+    "base": "All operational hazards are mitigated",
+    "sub": [
+      "\"Overinfusion\" is mitigated",
+      "\"Underinfusion\" is mitigated"
+    ]
+  },
+  "3": {
+    "base": "\"Underinfusion\" is mitigated",
+    "sub": [
+      "\"Underinfusion\" is mitigated under \"Programmed flow rate too low\"",
+      "\"Underinfusion\" is mitigated under \"Flow rate does not match programmed rate\""
+    ]
+  },
+  "4": {
+    "base": "\"Underinfusion\" is mitigated under \"Flow rate does not match programmed rate\"",
+    "sub": [
+      "\"SR6.1.3\" is appropriate for \"Flow rate does not match programmed rate\"",
+      "\"SR6.1.4\" is appropriate for \"Flow rate does not match programmed rate\"",
+      "\"SR1.2\" is appropriate for \"Flow rate does not match programmed rate\""
+    ]
+  },
+  "5": {
+    "base": "\"SR1.2\" is appropriate for \"Flow rate does not match programmed rate\"",
+    "sub": [
+      "\"flow rate sensor is equipped\" is appropriate for \"SR1.2\"",
+      "flow rate less than 90% of the programmed rate setting\" is appropriate for \"SR1.2\"",
+      "\"period is 15 mins\" is appropriate for \"SR1.2\""
+    ]
+  },
+  "6": {
+    "base": "\"period is 15 mins\" is appropriate for \"SR1.2\"",
+    "sub": [
+      "\"FDA Standard\" is appropriate and trustworthy",
+      "\"period is 15 mins\" definition is sufficient"
+    ]
+  }
+}

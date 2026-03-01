@@ -1,0 +1,26 @@
+{
+  "1": {
+    "base": "Hazards for BlueROV2 addressed in accordance with ALARP principle.",
+    "sub": [
+      "No intolerable risks present in the system.",
+      "Risk from Loss of Pipeline hazard has been reduced as low as reasonably practicable",
+      "Risk from Deviation from Area hazard has been reduced as low as reasonably practicable",
+      "Risk from Obstacle Encounter hazard has been reduced as low as reasonably practicable"
+    ]
+  },
+  "2": {
+    "base": "Risk from Obstacle Encounter hazard has been reduced as low as reasonably practicable",
+    "sub": [
+      "Model Obstacle Encounter BTD accurately describes possible propagation of hazard Obstacle Encounter",
+      "Quantitative risk estimates are accurate and below acceptable threshold"
+    ]
+  },
+  "3": {
+    "base": "Model Obstacle Encounter BTD accurately describes possible propagation of hazard Obstacle Encounter",
+    "sub": [
+      "Possible hazard propagation paths correctly captured in BTD",
+      "Barriers in the BTD correctly describe their respective control action including any required system functions",
+      "All non-negligible threats have been identified"
+    ]
+  }
+}
