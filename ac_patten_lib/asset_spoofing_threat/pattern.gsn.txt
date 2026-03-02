@@ -1,0 +1,21 @@
+Goal: Spoofing {{Threat}} of {{Software_Critical_Asset}} is controlled
+Context: Description of {{Software_Critical_Asset}}
+Context: Description of {{Threat}}
+	Goal: Legal certificates are protected
+		Goal: Storage of certificates is protected
+			# 1 of 3
+			Goal: Storage of certificates is protected in servers
+			# OR
+			Goal: Storage of certificates is protected in clients
+			# OR
+			Goal: Store of certificates protected in other positions
+		Goal: Transmission of certificates is protected
+		Goal: Alternation management mechanism of certificate is security
+
+	Goal: Risk of certificate imitation is mitigated acceptably
+		Goal: Complexity of certificate strategy is acceptably
+			Goal: The range of predictability of certificates is acceptable
+			Goal: Certificate degradation strategy is acceptable
+				Goal: The range of rights of roles without certificate is acceptable
+
+		Goal: Equivalents of certificates are managed

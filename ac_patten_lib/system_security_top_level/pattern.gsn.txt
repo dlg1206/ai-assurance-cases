@@ -1,0 +1,16 @@
+Goal: {{System}} is {{Acceptably_Secure}} in {{Specified_Environment}}
+Context: Definition and description of {{System}}
+Context: Definition and description of {{Specified_Environment}}
+Context: Definition and description of {{Acceptably_Secure}}
+	Strategy: Respective arguments of software, hardware, and other parts of {{System}}
+	Justification: Relationships between system elements are clear and resolvable
+		Goal: {{Hardware}} is {{Acceptably_Secure}} in {{System}}
+		Context: Definition and description of {{Hardware}}
+		Context: Definition and description of {{Acceptably_Secure}}
+
+		# Continued in Software Security Top Layer Pattern
+		Goal: {{Software}} is {{Acceptably_Secure}} in {{System}}
+
+		Goal: {{Other_Parts}} are {{acceptably_secure}} in {{System}}
+		Context: Definition and description of {{Other_Parts}}
+		Context: Definition and description of {{Acceptably_Secure}} of {{Other_Parts}}

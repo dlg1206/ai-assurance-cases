@@ -1,0 +1,15 @@
+Goal: {{Software_Critical_Asset}} which belongs to {{Type}} is protected
+Context: Description of {{Software_Critical_Asset}}
+	Strategy: Respective argument of threats that software critical assets faced with
+	Context: List of software threats
+	Justification: Control and management of threats that software critical assets face with can insure the security of software critical assets
+		# 1..*
+		# START BLOCK
+		Goal: {{Threat}} of {{Software_Critical}}
+			Strategy: Argument of Type that threat belongs to
+			# https://en.wikipedia.org/wiki/STRIDE_model
+			# Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege
+			Context: List of software threats in STRIDE
+			Justification: Types of software threats are classified according to STRIDE
+				Goal: {{Type}}{{Threat}} of {{Software_Critical_Assets}} of {{Type}} is controlled and managed acceptably
+			# END BLOCK
