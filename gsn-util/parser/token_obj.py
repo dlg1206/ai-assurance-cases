@@ -18,6 +18,7 @@ class TokenType(Enum):
     SOLUTION = 'Solution'
     INDENT = 'Indent'
     DETENT = 'Detent'
+    EOF = 'EOF'  # special placeholder to avoid using None
 
 
 @dataclass(frozen=True)

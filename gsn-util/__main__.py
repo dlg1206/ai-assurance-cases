@@ -1,14 +1,16 @@
 import subprocess
 import sys
 from argparse import ArgumentParser
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any
 from xml.dom import minidom
 
 import cairosvg
 import yaml
 
-from parser.node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException, Context, \
+from parser.node import ComplexGSNNode, GSNNode, Goal, Context, \
     Assumption, Justification, gsn2xAttribute, Strategy, Solution
+from parser.parser import GSNObjectParser, InvalidNodeSyntaxException
+from parser.tokenizer import tokenize_gsn, InvalidTagException
 
 """
 File: __main__.py
@@ -36,67 +38,6 @@ def _current_depth(line: str) -> int:
     :return: depth level
     """
     return len(line) - len(line.lstrip('\t'))
-
-
-def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tuple[List[ComplexGSNNode], int]:
-    """
-    Parse the current depth of a text-based GSN file
-
-    :param lines: Lines of GSN text to parse
-    :param depth: Current depth of block (Default: 0)
-    :param line_num: Current line number (Default: 1)
-    :raises InvalidNodeSyntaxException: If GSN file is malformed
-    :return: List of goals and subgoals, the new current line
-    """
-    goals = []
-    current_complex_node: ComplexGSNNode | None = None
-    while lines:
-        line = lines.pop(0)
-        # update line number
-        line_num += 1
-        # skip empty lines or comments
-        if not line.strip() or line.strip().startswith('#'):
-            continue
-        line = line.replace(4 * ' ', '\t')  # ensure tabs
-
-        current_depth = _current_depth(line)
-        # reset if going up or down
-        if current_depth != depth:
-            lines.insert(0, line)
-
-        # reach end of current depth, return all parsed goals
-        if current_depth < depth:
-            break
-
-        # next depth, recursive parse next depth to add to current
-        if current_depth > depth:
-            children, line_num = _parse_gsn_block(lines, depth + 1, line_num - 1)  # -1 since not finished with line
-            for child in children:
-                current_complex_node.add_node(child)
-            continue
-
-        # parse the current line
-        try:
-            current_node = create_node(line)
-        except (InvalidTagException, ValueError) as e:
-            raise InvalidNodeSyntaxException(line_num, line, str(e))
-
-        # add if goal
-        if isinstance(current_node, Goal):
-            goals.append(current_node)
-            # reset current so goal can't support strategy
-            current_complex_node = None
-
-        # update node if present
-        if current_complex_node:
-            current_complex_node.add_node(current_node)
-
-        # set new current node
-        if isinstance(current_node, ComplexGSNNode):
-            current_complex_node = current_node
-
-    # return all goals for this block
-    return goals, line_num
 
 
 def _to_gsn2x_dict(nodes: List[GSNNode],
@@ -210,11 +151,13 @@ def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> Non
     # load file
     with open(gsn_outline_file_path, 'r') as f:
         lines = f.readlines()
-    # recursive parse the GSN file
-    gsn_data, _ = _parse_gsn_block(lines)
+    # parse the GSN file
+    tokens = tokenize_gsn(lines)
+    parser = GSNObjectParser(tokens)
+    gsn_data = parser.parse()
 
     # convert to gsn2x format and save to file
-    gsn_dict = _to_gsn2x_dict(gsn_data)
+    gsn_dict = _to_gsn2x_dict([gsn_data])
     with open(gsn2x_yaml_output_path, "w") as f:
         yaml.dump(gsn_dict, f, sort_keys=True)
 
@@ -281,12 +224,13 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
 
     # validate first
     try:
-        _parse_gsn_block(lines.copy())  # copy to so lines are not empty later
+        tokens = tokenize_gsn(lines.copy())  # copy to so lines are not empty later
+        GSNObjectParser(tokens).parse()
         print(f"GSN text file is valid")
         # skip inplace linting if not requested
         if not format_inplace:
             return
-    except InvalidNodeSyntaxException as e:
+    except (InvalidTagException, InvalidNodeSyntaxException) as e:
         print(f"Invalid GSN text file\n{e}", file=sys.stderr)
         return
 
@@ -305,20 +249,18 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
 
     # verify ok
     try:
-        _parse_gsn_block(linted_lines.copy())
-    except InvalidNodeSyntaxException as e:
-        print(f"Failed to verify linted file\n{e}\nSkipping file write", file=sys.stderr)
-        return
-
-    # linted lines valid, write to file
-    try:
+        tokens = tokenize_gsn(linted_lines.copy())  # copy to so lines are not empty later
+        GSNObjectParser(tokens).parse()
+        # linted lines valid, write to file
         with open(gsn_outline_file_path, 'w') as f:
             f.writelines(linted_lines)
+
+        print("Lint in-place completed")
+    except (InvalidTagException, InvalidNodeSyntaxException) as e:
+        print(f"Failed to verify linted file\n{e}\nSkipping file write", file=sys.stderr)
     except Exception as e:
         print(e, file=sys.stderr)
         exit(1)
-
-    print("Lint in-place completed")
 
 
 def _create_parser() -> ArgumentParser:

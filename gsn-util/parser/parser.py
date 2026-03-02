@@ -14,6 +14,20 @@ ATTRIBUTE_TOKENS = {TokenType.CONTEXT, TokenType.JUSTIFICATION, TokenType.ASSUMP
 BLOCK_TOKEN = {TokenType.GOAL, TokenType.STRATEGY, TokenType.SOLUTION}
 
 
+class InvalidNodeSyntaxException(Exception):
+    def __init__(self, invalid_line_num: int, reason: str):
+        """
+        Malformed GSN line
+
+        :param invalid_line_num: Line number in file where error occurred
+        :param reason: Reason why line is malformed
+        """
+        super().__init__(f"Unexpected token at line {invalid_line_num}: {reason}")
+
+        self._invalid_line_num = invalid_line_num
+        self._reason = reason
+
+
 class GSNObjectParser:
     def __init__(self, tokens: List[Token]):
         """
@@ -24,13 +38,13 @@ class GSNObjectParser:
         self._tokens = tokens
         self._pos = 0
 
-    def _peek(self) -> Token | None:
+    def _peek(self) -> Token:
         """
         Peek the list of tokens
 
-        :return: Token at top of list or none if list is empty
+        :return: Token at top of list or EOF token if list is empty
         """
-        return self._tokens[self._pos] if self._pos < len(self._tokens) else None
+        return self._tokens[self._pos] if self._pos < len(self._tokens) else Token(TokenType.EOF, self._pos)
 
     def _advance(self):
         """
@@ -43,22 +57,27 @@ class GSNObjectParser:
             self._pos += 1
         return tok
 
-    def _parse_goal_node(self) -> Goal:
+    def _parse_goal_node(self, is_root: bool = False) -> Goal:
         """
         Parse a Goal node
 
+        :param is_root: Is root node for additional checks (Default: False)
         :return: Goal node
         """
         # ensure starts with correct tag
         tok = self._advance()
         _validate_token(tok, TokenType.GOAL)
-        goal = Goal(tok.value)
 
+        # if root, ensure only one root node
+        if is_root:
+            _validate_token(self._peek(), *ATTRIBUTE_TOKENS, TokenType.INDENT, TokenType.EOF)
+
+        goal = Goal(tok.value)
         # get optional attributes
         nodes = []
         if self._peek().type in ATTRIBUTE_TOKENS:
             nodes.extend(self._parse_attribute_list())
-        # get children
+        # parse <goal_tail>
         if self._peek().type == TokenType.INDENT:
             nodes.extend(self._parse_goal_tail())
 
@@ -76,11 +95,10 @@ class GSNObjectParser:
 
         :return: Strategy node
         """
-        # ensure starts with an strategy
+        # ensure starts with a strategy
         tok = self._advance()
         _validate_token(tok, TokenType.STRATEGY)
         strategy = Strategy(tok.value)
-
         # get optional attributes
         nodes = []
         if self._peek().type in ATTRIBUTE_TOKENS:
@@ -166,7 +184,12 @@ class GSNObjectParser:
         return nodes
 
     def parse(self) -> Goal:
-        return self._parse_goal_node()
+        """
+        Start parsing the tree
+
+        :return: Root base goal
+        """
+        return self._parse_goal_node(True)
 
 
 def _validate_token(actual: Token, *expected) -> None:
@@ -178,7 +201,6 @@ def _validate_token(actual: Token, *expected) -> None:
     :raises SyntaxError: if actual does not match expected
     """
     if actual.type not in expected:
-        expected_str = expected if len(
+        expected_str = expected[0].value if len(
             expected) == 1 else f"{', '.join([e.value for e in expected[:-1]])} or {expected[-1].value}"
-        raise SyntaxError(
-            f"Unexpected token at line {actual.line}: Expected {expected_str} but got {actual.type.value}")
+        raise InvalidNodeSyntaxException(actual.line, f"Expected {expected_str} but got {actual.type.value}")

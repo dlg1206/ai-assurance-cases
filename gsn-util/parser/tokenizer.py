@@ -21,12 +21,26 @@ TAG_PATTERNS = {
 }
 
 
+class InvalidTagException(SyntaxError):
+    def __init__(self, invalid_line_num: int, invalid_line: str):
+        """
+        Invalid GSN node tag
+
+        :param invalid_line_num: Line number in file where error occurred
+        :param invalid_line: Invalid line
+        """
+        super().__init__(f"Invalid tag at line {invalid_line_num}: {invalid_line}"
+                         f"Line must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
+        self._invalid_line_num = invalid_line_num
+        self._invalid_line = invalid_line
+
+
 def tokenize_gsn(lines: List[str]) -> List[Token]:
     """
     Convert a GSN file into tokens
 
     :param lines: Lines of GSN file
-    :raises SyntaxError: if there is an unrecognized line
+    :raises InvalidNodeSyntaxException: if there is an unrecognized line
     :return: List of tokens
     """
     tokens = []
@@ -64,7 +78,7 @@ def tokenize_gsn(lines: List[str]) -> List[Token]:
                 break
 
         if not matched:
-            raise SyntaxError(f"Unknown line at {lineno}: {line}")
+            raise InvalidTagException(lineno, line)
 
     # Close any remaining indentation levels at the end
     while len(indent_stack) > 1:

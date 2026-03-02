@@ -11,40 +11,6 @@ from typing import List
 
 
 #
-# EXCEPTIONS
-#
-
-class InvalidTagException(Exception):
-    def __init__(self, invalid_tag: str):
-        """
-        Invalid GSN node tag
-
-        :param invalid_tag: Invalid tag used
-        """
-        super().__init__(f"'{invalid_tag}' is not a supported GSN tag")
-        self._invalid_tag = invalid_tag
-
-
-class InvalidNodeSyntaxException(Exception):
-    def __init__(self, invalid_line_num: int, invalid_line: str, reason: str):
-        """
-        Malformed GSN line
-
-        :param invalid_line_num: Line number in file where error occurred
-        :param invalid_line: Invalid GSN line
-        :param reason: Reason why line is malformed
-        """
-        msg = (f"L{invalid_line_num} | {invalid_line.strip()}\n"
-               f"{reason}\n"
-               f"Line must follow the format: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>")
-        super().__init__(msg)
-
-        self._invalid_line_num = invalid_line_num
-        self._invalid_line = invalid_line
-        self._reason = reason
-
-
-#
 # NODE GENERICS
 #
 
@@ -299,45 +265,3 @@ class Solution(GSNNode):
     @classmethod
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.SUPPORTED_BY
-
-
-def _create_node(key: str, text: str) -> GSNNode:
-    """
-    Map a GSN key (Full or abbreviated) to corresponding node class with the provided text
-
-    :param key: GSN key
-    :param text: Text for node
-    :raises ValueError: If the text content is missing
-    :raises InvalidNodeException: If key is not recognized a GSN key
-    :return: GSN node
-    """
-    # ensure text present
-    text = text.strip()
-    if not text:
-        raise ValueError("Missing text")
-    match key.strip().lower():
-        case 'goal' | 'g':
-            return Goal(text)
-        case 'strategy' | 's':
-            return Strategy(text)
-        case 'context' | 'c':
-            return Context(text)
-        case 'justification' | 'j':
-            return Justification(text)
-        case 'assumption' | 'a':
-            return Assumption(text)
-        case 'solution' | 'sn':
-            return Solution(text)
-    # unknown key
-    raise InvalidTagException(key)
-
-
-def create_node(line: str) -> GSNNode:
-    """
-    Public wrapper that parses a GSN text line into node
-
-    :param line: GSN line to parse
-    :raises InvalidNodeSyntaxException: If the line does not follow the correct syntax
-    :return: GSN node
-    """
-    return _create_node(*line.strip().split(':', 1))
