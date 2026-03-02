@@ -6,19 +6,18 @@ Description: Tokenize a GSN file
 @author Derek Garcia
 """
 import re
-from collections import namedtuple
 from typing import List
 
-Token = namedtuple("Token", ["type", "value", "line"])
+from parser.token_obj import Token, TokenType
 
 # Define tag patterns
 TAG_PATTERNS = {
-    "GOAL": r"^(g:|G:|goal:|Goal:)\s*(.*)$",
-    "STRATEGY": r"^(s:|S:|strategy:|Strategy:)\s*(.*)$",
-    "CONTEXT": r"^(c:|C:|context:|Context:)\s*(.*)$",
-    "JUSTIFICATION": r"^(j:|J:|justification:|Justification:)\s*(.*)$",
-    "ASSUMPTION": r"^(a:|A:|assumption:|Assumption:)\s*(.*)$",
-    "SOLUTION": r"^(sn:|Sn:|solution:|Solution:)\s*(.*)$"
+    "Goal": r"^(g:|G:|goal:|Goal:)\s*(.*)$",
+    "Strategy": r"^(s:|S:|strategy:|Strategy:)\s*(.*)$",
+    "Context": r"^(c:|C:|context:|Context:)\s*(.*)$",
+    "Justification": r"^(j:|J:|justification:|Justification:)\s*(.*)$",
+    "Assumption": r"^(a:|A:|assumption:|Assumption:)\s*(.*)$",
+    "Solution": r"^(sn:|Sn:|solution:|Solution:)\s*(.*)$"
 }
 
 
@@ -45,10 +44,10 @@ def tokenize_gsn(lines: List[str]) -> List[Token]:
         # Handle indentation / dedentation
         prev_indent = indent_stack[-1]
         if tab_count > prev_indent:
-            tokens.append(Token("INDENT", None, lineno))
+            tokens.append(Token(TokenType.INDENT, lineno))
             indent_stack.append(tab_count)
         while tab_count < prev_indent:
-            tokens.append(Token("DETENT", None, lineno))
+            tokens.append(Token(TokenType.DETENT, lineno))
             indent_stack.pop()
             prev_indent = indent_stack[-1]
 
@@ -60,7 +59,7 @@ def tokenize_gsn(lines: List[str]) -> List[Token]:
         for ttype, pattern in TAG_PATTERNS.items():
             m = re.match(pattern, content_line)
             if m:
-                tokens.append(Token(ttype, m.group(2).strip(), lineno))
+                tokens.append(Token(TokenType(ttype), lineno, m.group(2).strip()))
                 matched = True
                 break
 
@@ -69,7 +68,7 @@ def tokenize_gsn(lines: List[str]) -> List[Token]:
 
     # Close any remaining indentation levels at the end
     while len(indent_stack) > 1:
-        tokens.append(Token("DETENT", None, lineno))
+        tokens.append(Token(TokenType.DETENT, lineno))
         indent_stack.pop()
 
     return tokens

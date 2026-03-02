@@ -1,13 +1,13 @@
-from abc import ABC, abstractmethod
-from enum import Enum
-from typing import List
-
 """
 file: node.py
 description: Classes for representing GSN nodes
 
 @author Derek Garcia
 """
+
+from abc import ABC, abstractmethod
+from enum import Enum
+from typing import List
 
 
 #

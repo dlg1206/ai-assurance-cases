@@ -7,7 +7,7 @@ from xml.dom import minidom
 import cairosvg
 import yaml
 
-from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException, Context, \
+from parser.node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException, Context, \
     Assumption, Justification, gsn2xAttribute, Strategy, Solution
 
 """
