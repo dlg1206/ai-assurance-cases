@@ -65,123 +65,123 @@
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="304" y="439">the asset protection</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="304" y="452">requirements</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2">
-<title>A_2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_0">
+<title>A_0</title>
 <path class="border" d="M455,423 a76,41,0,1,0,152,0 a76,41,0,1,0,-152,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="484" y="408">A_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="484" y="408">A_0</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="484" y="426">Asset inventory is</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="484" y="439">established</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="602" y="459">A</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2">
-<title>S_2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_1">
+<title>S_1</title>
 <path class="border" d="M289,504 L437,504 L423,600 L275,600 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="296" y="524">S_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="296" y="524">S_1</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="294" y="542">Argue through the</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="292" y="555">different stages of</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="290" y="568">the system</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="288" y="581">development life</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="286" y="594">cycle</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_1">
-<title>G_2.1</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_3">
+<title>G_3</title>
 <path class="border" d="M208,650 L336,650 L336,726 L208,726 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="215" y="670">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="215" y="670">G_3</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="215" y="688">Asset protection</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="215" y="701">requirements are met</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="215" y="714">during other phases</text>
 <path d="M272,726 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
-<title>G_2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_4">
+<title>G_4</title>
 <path class="border" d="M376,640 L504,640 L504,736 L376,736 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="383" y="660">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="383" y="660">G_4</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="383" y="678">Asset protection</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="383" y="691">requirements are met</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="383" y="704">during the</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="383" y="717">architecture design</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="383" y="730">phase</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_2">
-<title>C_2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2">
+<title>C_2</title>
 <path class="border" d="M554,659 L660,659 C670,659,670,717,660,717 L554,717 C544,717,544,659,554,659" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="561" y="679">C_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="561" y="679">C_2</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="561" y="697">Description of the</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="561" y="710">{{architecture}}</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_2">
-<title>S_2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2">
+<title>S_2</title>
 <path class="border" d="M373,791 L521,791 L507,861 L359,861 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="380" y="811">S_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="380" y="811">S_2</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="378" y="829">Argue through</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="376" y="842">derivative security</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="374" y="855">threats from SRs</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_2_2">
-<title>J_2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_1">
+<title>J_1</title>
 <path class="border" d="M554,826 a83,50,0,1,0,166,0 a83,50,0,1,0,-166,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="585" y="805">J_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="585" y="805">J_1</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="585" y="823">Detection and</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="585" y="836">mitigation of threats</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="585" y="849">fulfill SRs</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="715" y="871">J</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_2_2_1">
-<title>C_2.2.1</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3">
+<title>C_3</title>
 <path class="border" d="M47,940 L159,940 C169,940,169,1010,159,1010 L47,1010 C37,1010,37,940,47,940" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="54" y="960">C_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="54" y="960">C_3</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="54" y="978">Description of</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="54" y="991">{{System}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="54" y="1004">architecture model</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_1">
-<title>G_2.2.1</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_5">
+<title>G_5</title>
 <path class="border" d="M209,937 L313,937 L313,1013 L209,1013 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="216" y="957">G_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="216" y="957">G_5</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="216" y="975">{{System}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="216" y="988">architecture is</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="216" y="1001">validated</text>
 <path d="M261,1013 l5,5 l-5,5 l-5,-5 z" fill-opacity="0" stroke="black" stroke-width="1"/>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2_2_1">
-<title>A_2.2.1</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_1">
+<title>A_1</title>
 <path class="border" d="M353,975 a87,59,0,1,0,175,0 a87,59,0,1,0,-175,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="385" y="947">A_2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="385" y="947">A_1</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="385" y="965">{{System}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="385" y="978">architecture model is</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="385" y="991">well-defined in</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="385" y="1004">{{Formal Method}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="522" y="1029">A</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2_2">
-<title>G_2.2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_6">
+<title>G_6</title>
 <path class="border" d="M567,927 L673,927 L673,1023 L567,1023 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="574" y="947">G_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="574" y="947">G_6</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="574" y="965">{{System}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="574" y="978">architecture is</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="574" y="991">protected against</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="574" y="1004">identified security</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="574" y="1017">threats (STs)</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2_2_2">
-<title>A_2.2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_2">
+<title>A_2</title>
 <path class="border" d="M713,975 a85,41,0,1,0,170,0 a85,41,0,1,0,-170,0 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="745" y="960">A_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="745" y="960">A_2</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="745" y="978">All relevant threats</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="745" y="991">have been identified</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="878" y="1011">A</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_2_2_2">
-<title>S_2.2.2</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_3">
+<title>S_3</title>
 <path class="border" d="M553,1074 L701,1074 L687,1132 L539,1132 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="560" y="1094">S_2.2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="560" y="1094">S_3</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="557" y="1112">Argue over each</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="554" y="1125">security threat</text>
 </g>
-<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_2_2_2_1">
-<title>G_2.2.2.1</title>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal gsn_undeveloped" id="node_g_7">
+<title>G_7</title>
 <path class="border" d="M554,1172 L686,1172 L686,1248 L554,1248 z" fill-opacity="0" stroke="black" stroke-width="1"/>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="561" y="1192">G_2.2.2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="561" y="1192">G_7</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="561" y="1210">{{System}}</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="561" y="1223">architecture is</text>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="561" y="1236">protected against STX</text>
@@ -210,6 +210,6 @@
 <g class="gsnmodule" id="node_gsn_module">
 <title>Module Information</title>
 <text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="617" y="1304">Module: index_gsn_yaml</text>
-<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="617" y="1317">Generated on: 2026-02-26T03:20:51.499897155Z</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="617" y="1317">Generated on: 2026-03-02T09:14:36.422612451Z</text>
 </g>
 </svg>

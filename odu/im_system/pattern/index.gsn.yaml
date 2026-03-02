@@ -1,55 +1,55 @@
-C_1:
+C_0:
   text: Definition and description of {{Software}}
-C_2:
+C_1:
   text: Definition and description of {{System}}
-C_2.1:
-  text: List of {{Software}} critical assets
-C_2.2.1:
-  text: List of software critical assets types in PEDD
-C_3:
+C_2:
   text: Definition of {{Acceptably Secure}}
-G_1:
+C_3:
+  text: List of {{Software}} critical assets
+C_4:
+  text: List of software critical assets types in PEDD
+G_0:
   inContextOf:
+  - C_0
   - C_1
   - C_2
-  - C_3
+  supportedBy:
+  - S_0
+  text: '{{Software}} is {{Acceptably Secure}} in {{System}}'
+G_1:
   supportedBy:
   - S_1
-  text: '{{Software}} is {{Acceptably Secure}} in {{System}}'
-G_2.1:
-  supportedBy:
-  - S_2.1
   text: All identified software critical assets are protected
-G_2.2.1:
+G_2:
   supportedBy:
-  - S_2.2.1
+  - S_2
   text: '{{Software Critical Asset}} is protected'
-G_2.2.2.1:
+G_3:
   text: '{{Software Critical Asset}} which belongs to {{Type}} is protected'
   undeveloped: true
-J_1:
+J_0:
   text: Protection of software assets supports that software is acceptably secure
-J_2.1:
+J_1:
   text: Relationship between assets is clear and can be argued separately
-J_2.2.1:
+J_2:
   text: Types of software assets are according to PEDD
+S_0:
+  inContextOf:
+  - J_0
+  supportedBy:
+  - G_1
+  text: Argument of that software assets are under protection
 S_1:
   inContextOf:
+  - C_3
   - J_1
   supportedBy:
-  - G_2.1
-  text: Argument of that software assets are under protection
-S_2.1:
-  inContextOf:
-  - C_2.1
-  - J_2.1
-  supportedBy:
-  - G_2.2.1
+  - G_2
   text: Respective arguments of software critical assets
-S_2.2.1:
+S_2:
   inContextOf:
-  - C_2.2.1
-  - J_2.2.1
+  - C_4
+  - J_2
   supportedBy:
-  - G_2.2.2.1
+  - G_3
   text: Argument of the type which the software critical asset belongs to

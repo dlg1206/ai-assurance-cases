@@ -1,99 +1,99 @@
+C_0:
+  text: Dual NN system
 C_1:
-  text: 'Essential aspects of interoperability: method, context & format'
-C_2:
   text: Interpretable = transparency of system logic
-C_2.1:
-  text: System structure and segmentation map
-C_2.2:
-  text: Segmentation map
-C_2.3:
-  text: Segmentation map
-C_3:
+C_2:
   text: 'Context: setting - retinal diagnosis pathway; time-alongside diagnosis predictions;
     audience - retinal/clinicians'
-G_1:
+C_3:
+  text: 'Essential aspects of interoperability: method, context & format'
+C_4:
+  text: System structure and segmentation map
+C_5:
+  text: Segmentation map
+G_0:
   inContextOf:
+  - C_0
   - C_1
   - C_2
-  - C_3
+  supportedBy:
+  - S_0
+  text: The ML system is sufficiently interpretable in the intended context
+G_1:
+  inContextOf:
+  - C_4
   supportedBy:
   - S_1
-  text: The ML system is sufficiently interpretable in the intended context
-G_2.1:
-  inContextOf:
-  - C_2.1
-  supportedBy:
-  - S_2.1
   text: The system structure and segmentation map provide transparency of the system
     logic and allow clinicians to understand decisions
-G_2.2:
-  inContextOf:
-  - C_2.2
-  supportedBy:
-  - G_2.3.1
-  - G_2.3.2
-  - G_2.3.3
-  text: Segmentation map produced in the retinal diagnosis pathway
-G_2.2.1:
-  supportedBy:
-  - G_2.2.2.1
-  text: Interpretability method is right type
-G_2.2.2:
-  supportedBy:
-  - G_2.2.3.1
-  text: Interpretability method is suitably faithful to the system process
-G_2.2.2.1:
-  text: The system structure closely resembles the normal decision-process taken by
-    clinicians (first producing the segmentation map then the diagnosis)
-  undeveloped: true
-G_2.2.3.1:
-  text: The interpretability method is the comprehensible structure of the system
-    and the production of the segmentation map
-  undeveloped: true
-G_2.3:
-  inContextOf:
-  - C_2.3
-  supportedBy:
-  - G_2.4.1
-  text: The format of the interpretation is the transparent system logic, including
-    the segmentation map
-G_2.3.1:
-  supportedBy:
-  - G_2.3.2.1
-  text: Segmentation map is produced alongside diagnosis prediction
-G_2.3.2:
-  supportedBy:
-  - G_2.3.3.1
-  text: Explanations are available in the clinical setting
-G_2.3.2.1:
-  text: Clinicians need an explanation alongside every diagnoses prediction
-  undeveloped: true
-G_2.3.3:
-  supportedBy:
-  - G_2.3.4.1
-  text: Explanations produced for the retinal clinicians
-G_2.3.3.1:
+G_10:
   text: Clearly clinicians need to be able to access these explanations within the
     clinical setting
   undeveloped: true
-G_2.3.4.1:
+G_11:
+  supportedBy:
+  - G_12
+  text: Explanations produced for the retinal clinicians
+G_12:
   text: The clinicians need an explanation to understand and trust system predictions
   undeveloped: true
-G_2.4.1:
+G_13:
+  inContextOf:
+  - C_5
+  supportedBy:
+  - G_14
+  text: The format of the interpretation is the transparent system logic, including
+    the segmentation map
+G_14:
   text: The system structure, including production of the segmentation map, closely
     resembles the normal clinical decision-making process & offers comprehensible
     insight into system logic
   undeveloped: true
-S_1:
+G_2:
+  supportedBy:
+  - G_3
+  text: Interpretability method is right type
+G_3:
+  text: The system structure closely resembles the normal decision-process taken by
+    clinicians (first producing the segmentation map then the diagnosis)
+  undeveloped: true
+G_4:
+  supportedBy:
+  - G_5
+  text: Interpretability method is suitably faithful to the system process
+G_5:
+  text: The interpretability method is the comprehensible structure of the system
+    and the production of the segmentation map
+  undeveloped: true
+G_6:
   inContextOf:
-  - C_1
+  - C_5
   supportedBy:
-  - G_2.1
-  - G_2.2
-  - G_2.3
+  - G_7
+  - G_9
+  - G_11
+  text: Segmentation map produced in the retinal diagnosis pathway
+G_7:
+  supportedBy:
+  - G_8
+  text: Segmentation map is produced alongside diagnosis prediction
+G_8:
+  text: Clinicians need an explanation alongside every diagnoses prediction
+  undeveloped: true
+G_9:
+  supportedBy:
+  - G_10
+  text: Explanations are available in the clinical setting
+S_0:
+  inContextOf:
+  - C_3
+  supportedBy:
+  - G_1
+  - G_6
+  - G_13
   text: Argument based on the essential aspects of interpretability
-S_2.1:
+S_1:
   supportedBy:
-  - G_2.2.1
-  - G_2.2.2
+  - G_2
+  - G_4
   text: Argument over interpretability methods

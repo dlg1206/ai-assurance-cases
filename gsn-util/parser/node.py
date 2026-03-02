@@ -56,6 +56,9 @@ class GSNNode(ABC):
         """
         return hash(f"{self.__class__.__name__}_{self._text.lower()}")
 
+    # def __eq__(self, other):
+    #     return isinstance(other, self.__class__) and self._text.lower() == other._text.lower()
+
     def __str__(self):
         """
         :return: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>

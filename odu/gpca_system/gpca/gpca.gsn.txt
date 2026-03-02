@@ -9,34 +9,34 @@ Goal: Operational safety is verified in "GPCA System"
 	Strategy: Argument over the reliability in all suitable levels of "GPCA System"
 
 	Goal: All operational hazards are mitigated
-	Strategy: Argument over operational hazards
-	Context: Operational hazards are given by "Overinfusion, Underinfusion"
-		Goal: "Overinfusion" is mitigated
+		Strategy: Argument over operational hazards
+		Context: Operational hazards are given by "Overinfusion, Underinfusion"
+			Goal: "Overinfusion" is mitigated
 
-		Goal: "Underinfusion" is mitigated
-		Strategy: Argument over the applied scenarios of "Underinfusion"
-		Context: All related scenarios are given by "Programmed flow rate too low, Flow rate does not match programmed rate, ..."
-			Goal: "Underinfusion" is mitigated under "Programmed flow rate too low"
+			Goal: "Underinfusion" is mitigated
+				Strategy: Argument over the applied scenarios of "Underinfusion"
+				Context: All related scenarios are given by "Programmed flow rate too low, Flow rate does not match programmed rate, ..."
+					Goal: "Underinfusion" is mitigated under "Programmed flow rate too low"
 
-			Goal: "Underinfusion" is mitigated under "Flow rate does not match programmed rate"
-			Strategy: Argument over all specs related to "Flow rate does not match programmed rate"
-			Context: All related specs are given by "SR1.2,SR6.1.3,SR6.1.4"
-				Goal: "SR6.1.3" is appropriate for "Flow rate does not match programmed rate"
-				# doc says "Programmed flow rate too low" for "SR6.1.4", think is typo
-				Goal: "SR6.1.4" is appropriate for "Flow rate does not match programmed rate"
+					Goal: "Underinfusion" is mitigated under "Flow rate does not match programmed rate"
+						Strategy: Argument over all specs related to "Flow rate does not match programmed rate"
+						Context: All related specs are given by "SR1.2,SR6.1.3,SR6.1.4"
+							Goal: "SR6.1.3" is appropriate for "Flow rate does not match programmed rate"
+							# doc says "Programmed flow rate too low" for "SR6.1.4", think is typo
+							Goal: "SR6.1.4" is appropriate for "Flow rate does not match programmed rate"
 
-				Goal: "SR1.2" is appropriate for "Flow rate does not match programmed rate"
-				Strategy: Argument the appropriateness of "SR1.2" over properties
-				Context: All related specs are given by "flow rate sensor is equipped, period is 15 mins, flow rate less than 90% of the programmed rate setting"
-					Goal: "flow rate sensor is equipped" is appropriate for "SR1.2"
+							Goal: "SR1.2" is appropriate for "Flow rate does not match programmed rate"
+								Strategy: Argument the appropriateness of "SR1.2" over properties
+								Context: All related specs are given by "flow rate sensor is equipped, period is 15 mins, flow rate less than 90% of the programmed rate setting"
+									Goal: "flow rate sensor is equipped" is appropriate for "SR1.2"
 
-					Goal: "flow rate less than 90% of the programmed rate setting" is appropriate for "SR1.2"
+									Goal: "flow rate less than 90% of the programmed rate setting" is appropriate for "SR1.2"
 
-					Goal: "period is 15 mins" is appropriate for "SR1.2"
-					Strategy: Argument over the source of the "period is 15 mins" definition
-					Context: Source is given by "FDA Standard"
-						Goal: "FDA Standard" is appropriate and trustworthy
-						Solution: "FDA Standard"
+									Goal: "period is 15 mins" is appropriate for "SR1.2"
+										Strategy: Argument over the source of the "period is 15 mins" definition
+										Context: Source is given by "FDA Standard"
+											Goal: "FDA Standard" is appropriate and trustworthy
+												Solution: "FDA Standard"
 
-						Goal: "period is 15 mins" definition is sufficient
-						Solution: "period is 15 mins"
+											Goal: "period is 15 mins" definition is sufficient
+												Solution: "period is 15 mins"

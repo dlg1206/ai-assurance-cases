@@ -1,16 +1,16 @@
-A_2:
+A_0:
   text: Asset inventory is established
-A_2.2.1:
+A_1:
   text: '{{System}} architecture model is well-defined in {{Formal Method}}'
-A_2.2.2:
+A_2:
   text: All relevant threats have been identified
 C_0:
   text: Description of {{System}}
 C_1:
   text: SR are requirements about protecting the system from malicious entities
-C_2.2:
+C_2:
   text: Description of the {{architecture}}
-C_2.2.1:
+C_3:
   text: Description of {{System}} architecture model
 G_0:
   inContextOf:
@@ -25,57 +25,57 @@ G_1:
   undeveloped: true
 G_2:
   inContextOf:
-  - A_2
+  - A_0
   supportedBy:
-  - S_2
+  - S_1
   text: '{{System}} satisfies the asset protection requirements'
-G_2.1:
+G_3:
   text: Asset protection requirements are met during other phases
   undeveloped: true
-G_2.2:
+G_4:
   inContextOf:
-  - C_2.2
+  - C_2
   supportedBy:
-  - S_2.2
+  - S_2
   text: Asset protection requirements are met during the architecture design phase
-G_2.2.1:
+G_5:
   inContextOf:
-  - C_2.2.1
-  - A_2.2.1
+  - C_3
+  - A_1
   text: '{{System}} architecture is validated'
   undeveloped: true
-G_2.2.2:
+G_6:
   inContextOf:
-  - A_2.2.2
+  - A_2
   supportedBy:
-  - S_2.2.2
+  - S_3
   text: '{{System}} architecture is protected against identified security threats
     (STs)'
-G_2.2.2.1:
+G_7:
   text: '{{System}} architecture is protected against STX'
   undeveloped: true
 J_0:
   text: The argumentation is based on satisfaction of SRs
-J_2.2:
+J_1:
   text: Detection and mitigation of threats fulfill SRs
 S_0:
   supportedBy:
   - G_1
   - G_2
   text: Argue through asset protection and secure development requirements
-S_2:
+S_1:
   supportedBy:
-  - G_2.1
-  - G_2.2
+  - G_3
+  - G_4
   text: Argue through the different stages of the system development life cycle
-S_2.2:
+S_2:
   inContextOf:
-  - J_2.2
+  - J_1
   supportedBy:
-  - G_2.2.1
-  - G_2.2.2
+  - G_5
+  - G_6
   text: Argue through derivative security threats from SRs
-S_2.2.2:
+S_3:
   supportedBy:
-  - G_2.2.2.1
+  - G_7
   text: Argue over each security threat

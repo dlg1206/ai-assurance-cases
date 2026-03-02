@@ -1,77 +1,89 @@
+C_0:
+  text: All specs are given by {{spec.allInstances()}}
 C_1:
   text: Operational hazards are given by {{operationalhazard.allInstances()}}
-C_1.1:
+C_2:
   text: All related scenarios are given by {{Operational Hazard.scenario.allInstances()}}
-C_1.1.1:
+C_3:
   text: All related specs are given by {{scenario.spec.allInstances()}}
-C_1.1.1.1:
+C_4:
   text: All related specs are given by {{spec.property.allInstances()}}
-C_1.1.1.1.1:
+C_5:
   text: Source is given by {{property.source}}
 G_0:
   supportedBy:
+  - S_0
+  - S_1
   - G_1
   text: Operational safety is verified in {{System}}
 G_1:
   supportedBy:
-  - S_1
+  - S_2
   text: All operational hazards are mitigated
-G_1.1:
+G_2:
   supportedBy:
-  - S_1.1
+  - S_3
   text: '{{Operational Hazard}} is mitigated'
-G_1.1.1:
+G_3:
   supportedBy:
-  - S_1.1.1
+  - S_4
   text: '{{Operational Hazard}} is mitigated under {{Scenario}}'
-G_1.1.1.1:
+G_4:
   supportedBy:
-  - S_1.1.1.1
+  - S_5
   text: '{{Property}} is appropriate for {{Spec}}'
-G_1.1.1.1.1:
+G_5:
   supportedBy:
-  - S_1.1.1.1.1
+  - S_6
   text: '{{Property}} is appropriate for {{Spec}}'
-G_1.1.1.1.1.1:
+G_6:
   supportedBy:
-  - Sn_1.1.1.1.1.1
+  - Sn_0
   text: '{{Source}} is appropriate and trustworthy'
-G_1.1.1.1.1.2:
+G_7:
   supportedBy:
-  - Sn_1.1.1.1.1.2
+  - Sn_1
   text: '{{Property}} definition is sufficient'
+S_0:
+  inContextOf:
+  - C_0
+  text: Argument over the satisfaction specs over {{System}}
+  undeveloped: true
 S_1:
+  text: Argument over the reliability in all suitable levels of {{System}}
+  undeveloped: true
+S_2:
   inContextOf:
   - C_1
   supportedBy:
-  - G_1.1
+  - G_2
   text: Argument over operational hazards
-S_1.1:
+S_3:
   inContextOf:
-  - C_1.1
+  - C_2
   supportedBy:
-  - G_1.1.1
+  - G_3
   text: Argument over the applied scenarios of {{Operational Hazard}}
-S_1.1.1:
+S_4:
   inContextOf:
-  - C_1.1.1
+  - C_3
   supportedBy:
-  - G_1.1.1.1
+  - G_4
   text: Argument over all specs related to {{Scenario}}
-S_1.1.1.1:
+S_5:
   inContextOf:
-  - C_1.1.1.1
+  - C_4
   supportedBy:
-  - G_1.1.1.1.1
+  - G_5
   text: Argument the appropriateness of {{Spec}} over properties
-S_1.1.1.1.1:
+S_6:
   inContextOf:
-  - C_1.1.1.1.1
+  - C_5
   supportedBy:
-  - G_1.1.1.1.1.1
-  - G_1.1.1.1.1.2
+  - G_6
+  - G_7
   text: Argument over the source of the {{Property Definition}} definition
-Sn_1.1.1.1.1.1:
+Sn_0:
   text: source
-Sn_1.1.1.1.1.2:
+Sn_1:
   text: property
