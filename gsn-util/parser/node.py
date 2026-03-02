@@ -50,15 +50,6 @@ class GSNNode(ABC):
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         pass
 
-    def __hash__(self):
-        """
-        :return: Hash of node type and content
-        """
-        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
-
-    # def __eq__(self, other):
-    #     return isinstance(other, self.__class__) and self._text.lower() == other._text.lower()
-
     def __str__(self):
         """
         :return: <Goal|Strategy|Context|Justification|Assumption|Solution>: <text>
@@ -209,6 +200,15 @@ class Context(GSNNode):
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.IN_CONTEXT_OF
 
+    def __hash__(self):
+        """
+        :return: Hash of node type and content
+        """
+        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
+
+    def __eq__(self, other):
+        return isinstance(other, self.__class__) and hash(other) == hash(self)
+
 
 class Justification(GSNNode):
     """
@@ -228,6 +228,15 @@ class Justification(GSNNode):
     @classmethod
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.IN_CONTEXT_OF
+
+    def __hash__(self):
+        """
+        :return: Hash of node type and content
+        """
+        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
+
+    def __eq__(self, other):
+        return isinstance(other, self.__class__) and hash(other) == hash(self)
 
 
 class Assumption(GSNNode):
@@ -249,6 +258,15 @@ class Assumption(GSNNode):
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.IN_CONTEXT_OF
 
+    def __hash__(self):
+        """
+        :return: Hash of node type and content
+        """
+        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
+
+    def __eq__(self, other):
+        return isinstance(other, self.__class__) and hash(other) == hash(self)
+
 
 class Solution(GSNNode):
     """
@@ -268,3 +286,12 @@ class Solution(GSNNode):
     @classmethod
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.SUPPORTED_BY
+
+    def __hash__(self):
+        """
+        :return: Hash of node type and content
+        """
+        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
+
+    def __eq__(self, other):
+        return isinstance(other, self.__class__) and hash(other) == hash(self)
