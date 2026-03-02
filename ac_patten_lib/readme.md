@@ -12,7 +12,7 @@
 
 - [System Security Pattern](system_security_top_level/pattern.gsn.txt)
 - [Software Security Pattern](software_security_top_level/pattern.gsn.txt)
-    - [Instance](software_security_top_level/instance.gsn.txt)
+    - [Instance](software_security_top_level/instance.gsn.txt) (Domain: IM software)
 - [Software Related Threat Pattern](software_related_threat/pattern.gsn.txt)
 - [Asset Spoofing Threat Pattern](asset_spoofing_threat/pattern.gsn.txt)
 
@@ -28,10 +28,22 @@ patterns can be chained together
 
 **Cases**
 
-- [From-to](from_to/pattern.gsn.txt)
-    - [Instance](from_to/instance.gsn.txt)
+- [From-to Pattern](from_to/pattern.gsn.txt)
+    - [Instance](from_to/instance.gsn.txt) (Domain: GCPA Infusion Pump)
 
 **Notes**
 Introduces 'From-to Pattern'
 for [General Patient Controlled Analgesic (PCA)](http://crisys.cs.umn.edu/downloads/gpca/SystemRequirements.pdf)
 infusion pump
+
+### [An Assurance Case Pattern for the Interpretability of Machine Learning in Safety-Critical Systems](https://link.springer.com/10.1007/978-3-030-55583-2_30)
+
+**Cases**
+
+- [Machine Learning Model Explainability Pattern](ml_model_explainabilty/pattern.gsn.txt)
+    - [Instance](ml_model_explainabilty/instance.gsn.txt)
+
+**Notes**
+Argues over interoperability of model and the correct context it operates in. Instance
+uses [DeepMind](https://www.nature.com/articles/s41591-018-0107-6): a model to predict
+retinal disease from scans of the eye
