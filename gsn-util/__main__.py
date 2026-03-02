@@ -1,14 +1,16 @@
 import subprocess
 import sys
 from argparse import ArgumentParser
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any
 from xml.dom import minidom
 
 import cairosvg
 import yaml
 
-from node import ComplexGSNNode, create_node, GSNNode, Goal, InvalidNodeSyntaxException, InvalidTagException, Context, \
+from parser.node import ComplexGSNNode, GSNNode, Goal, Context, \
     Assumption, Justification, gsn2xAttribute, Strategy, Solution
+from parser.parser import GSNObjectParser, InvalidNodeSyntaxException
+from parser.tokenizer import tokenize_gsn, InvalidTagException
 
 """
 File: __main__.py
@@ -27,6 +29,46 @@ DEFAULT_CHAR_WRAP = 20
 GSN2X_SVG_BACKGROUND_TAG = "background-rect"
 
 
+class GSNIndexCounter:
+    def __init__(self):
+        self._next_goal_id = 0
+        self._next_strategy_id = 0
+        self._next_context_id = 0
+        self._next_assumption_id = 0
+        self._next_justification_id = 0
+        self._next_solution_id = 0
+
+    def increment_id(self, gsn2x_tag: str) -> int:
+        """
+        Increment and return the next ID based on the gsn2x tag.
+
+        :param gsn2x_tag: gsn2x tag
+        :raises ValueError: if the tag is unknown
+        :return: The next available ID for the given type
+        """
+        match gsn2x_tag.lower():
+            case 'g':
+                self._next_goal_id += 1
+                return self._next_goal_id - 1
+            case 's':
+                self._next_strategy_id += 1
+                return self._next_strategy_id - 1
+            case 'c':
+                self._next_context_id += 1
+                return self._next_context_id - 1
+            case 'a':
+                self._next_assumption_id += 1
+                return self._next_assumption_id - 1
+            case 'j':
+                self._next_justification_id += 1
+                return self._next_justification_id - 1
+            case 'sn':
+                self._next_solution_id += 1
+                return self._next_solution_id - 1
+            case _:
+                raise ValueError(f"Unknown GSN2X tag: {gsn2x_tag}")
+
+
 def _current_depth(line: str) -> int:
     """
     Returns the depth of a line based on leading tabs.
@@ -38,78 +80,13 @@ def _current_depth(line: str) -> int:
     return len(line) - len(line.lstrip('\t'))
 
 
-def _parse_gsn_block(lines: List[str], depth: int = 0, line_num: int = 0) -> Tuple[List[ComplexGSNNode], int]:
-    """
-    Parse the current depth of a text-based GSN file
-
-    :param lines: Lines of GSN text to parse
-    :param depth: Current depth of block (Default: 0)
-    :param line_num: Current line number (Default: 1)
-    :raises InvalidNodeSyntaxException: If GSN file is malformed
-    :return: List of goals and subgoals, the new current line
-    """
-    goals = []
-    current_complex_node: ComplexGSNNode | None = None
-    while lines:
-        line = lines.pop(0)
-        # update line number
-        line_num += 1
-        # skip empty lines or comments
-        if not line.strip() or line.strip().startswith('#'):
-            continue
-        line = line.replace(4 * ' ', '\t')  # ensure tabs
-
-        current_depth = _current_depth(line)
-        # reset if going up or down
-        if current_depth != depth:
-            lines.insert(0, line)
-
-        # reach end of current depth, return all parsed goals
-        if current_depth < depth:
-            break
-
-        # next depth, recursive parse next depth to add to current
-        if current_depth > depth:
-            children, line_num = _parse_gsn_block(lines, depth + 1, line_num - 1)  # -1 since not finished with line
-            for child in children:
-                current_complex_node.add_node(child)
-            continue
-
-        # parse the current line
-        try:
-            current_node = create_node(line)
-        except (InvalidTagException, ValueError) as e:
-            raise InvalidNodeSyntaxException(line_num, line, str(e))
-
-        # add if goal
-        if isinstance(current_node, Goal):
-            goals.append(current_node)
-            # reset current so goal can't support strategy
-            current_complex_node = None
-
-        # update node if present
-        if current_complex_node:
-            current_complex_node.add_node(current_node)
-
-        # set new current node
-        if isinstance(current_node, ComplexGSNNode):
-            current_complex_node = current_node
-
-    # return all goals for this block
-    return goals, line_num
-
-
-def _to_gsn2x_dict(nodes: List[GSNNode],
-                   gsn2x_prefix: str = "",
-                   gsn2x_id: int = 1,
-                   gsn2x_id_map: Dict[GSNNode, str] = None) -> Dict[str, Any]:
+def _to_gsn2x_dict(nodes: List[GSNNode], counter: GSNIndexCounter, gsn2x_id_map: Dict[GSNNode, str] = None) -> Dict[
+    str, Any]:
     """
     Convert the GSN Data structure into gsn2x notation
-    gsn2x_id = 0 is special main goal
 
     :param nodes: List of GSN nodes
-    :param gsn2x_prefix: Optional numbering prefix (Default: "")
-    :param gsn2x_id: Optional id of current node (Default: 1)
+    :param counter: ID counter for the map
     :param gsn2x_id_map: Optional ID map to use existing node if it exists (Default: None)
     :return: Dict of gsn2x objects and mapped claims
     """
@@ -121,25 +98,23 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
     for node in nodes:
         # update map if new node
         if node not in gsn2x_id_map:
-            gsn2x_id_map[node] = f"{node.gsn2x_tag}_{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id}"
+            gsn2x_id_map[node] = f"{node.gsn2x_tag}_{counter.increment_id(node.gsn2x_tag)}"
 
         parent_body: Dict[str, Any] = {'text': node.text}  # all nodes have text
         # update subfields if complex
         if isinstance(node, ComplexGSNNode):
             def __add_subfield(subnodes: List[GSNNode],
                                subnodes_key: gsn2xAttribute,
-                               prefix: str,
-                               gid: int = 1) -> None:
+                               counter: GSNIndexCounter) -> None:
                 """
                 Util subfunction that recursive parses a list of subnodes
 
                 :param subnodes: List of subnodes to process
                 :param subnodes_key: gsn2x key to save subnodes
-                :param prefix: gsn2x numeric prefix to use for subnodes
-                :param gid: Optional id of the parent node (Default: 1)
+                :param counter: ID counter for the map
                 """
                 # recursive parse subnodes
-                subfields_dict = _to_gsn2x_dict(subnodes, prefix, gid, gsn2x_id_map)
+                subfields_dict = _to_gsn2x_dict(subnodes, counter, gsn2x_id_map)
                 # add new nodes if any
                 gsn2x_yaml.update(subfields_dict)
                 # update parent body field
@@ -148,19 +123,18 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
 
             # add in context of nodes
             if node.contexts:
-                __add_subfield(node.contexts, Context.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+                __add_subfield(node.contexts, Context.gsn2x_attribute(), counter)
             if node.assumptions:
-                __add_subfield(node.assumptions, Assumption.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+                __add_subfield(node.assumptions, Assumption.gsn2x_attribute(), counter)
             if node.justifications:
-                __add_subfield(node.justifications, Justification.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+                __add_subfield(node.justifications, Justification.gsn2x_attribute(), counter)
             # add supported by nodes
             if node.strategies:
-                __add_subfield(node.strategies, Strategy.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+                __add_subfield(node.strategies, Strategy.gsn2x_attribute(), counter)
             if node.solutions:
-                __add_subfield(node.solutions, Solution.gsn2x_attribute(), gsn2x_prefix, gsn2x_id)
+                __add_subfield(node.solutions, Solution.gsn2x_attribute(), counter)
             if node.subgoals:
-                gsn2x_sub_prefix = "" if not gsn2x_id else f"{gsn2x_prefix}{'.' if gsn2x_prefix else ''}{gsn2x_id + 1}"
-                __add_subfield(node.subgoals, Goal.gsn2x_attribute(), gsn2x_sub_prefix)
+                __add_subfield(node.subgoals, Goal.gsn2x_attribute(), counter)
 
             # missing supporting nodes
             if node.underdeveloped:
@@ -168,7 +142,6 @@ def _to_gsn2x_dict(nodes: List[GSNNode],
 
         # update main dict
         gsn2x_yaml[gsn2x_id_map[node]] = parent_body
-        gsn2x_id += 1
 
     return gsn2x_yaml
 
@@ -210,11 +183,13 @@ def text_to_yaml(gsn_outline_file_path: str, gsn2x_yaml_output_path: str) -> Non
     # load file
     with open(gsn_outline_file_path, 'r') as f:
         lines = f.readlines()
-    # recursive parse the GSN file
-    gsn_data, _ = _parse_gsn_block(lines)
+    # parse the GSN file
+    tokens = tokenize_gsn(lines)
+    parser = GSNObjectParser(tokens)
+    base_goal = parser.parse()
 
     # convert to gsn2x format and save to file
-    gsn_dict = _to_gsn2x_dict(gsn_data)
+    gsn_dict = _to_gsn2x_dict([base_goal], GSNIndexCounter())
     with open(gsn2x_yaml_output_path, "w") as f:
         yaml.dump(gsn_dict, f, sort_keys=True)
 
@@ -281,12 +256,13 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
 
     # validate first
     try:
-        _parse_gsn_block(lines.copy())  # copy to so lines are not empty later
+        tokens = tokenize_gsn(lines.copy())  # copy to so lines are not empty later
+        GSNObjectParser(tokens).parse()
         print(f"GSN text file is valid")
         # skip inplace linting if not requested
         if not format_inplace:
             return
-    except InvalidNodeSyntaxException as e:
+    except (InvalidTagException, InvalidNodeSyntaxException) as e:
         print(f"Invalid GSN text file\n{e}", file=sys.stderr)
         return
 
@@ -305,20 +281,18 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
 
     # verify ok
     try:
-        _parse_gsn_block(linted_lines.copy())
-    except InvalidNodeSyntaxException as e:
-        print(f"Failed to verify linted file\n{e}\nSkipping file write", file=sys.stderr)
-        return
-
-    # linted lines valid, write to file
-    try:
+        tokens = tokenize_gsn(linted_lines.copy())  # copy to so lines are not empty later
+        GSNObjectParser(tokens).parse()
+        # linted lines valid, write to file
         with open(gsn_outline_file_path, 'w') as f:
             f.writelines(linted_lines)
+
+        print("Lint in-place completed")
+    except (InvalidTagException, InvalidNodeSyntaxException) as e:
+        print(f"Failed to verify linted file\n{e}\nSkipping file write", file=sys.stderr)
     except Exception as e:
         print(e, file=sys.stderr)
         exit(1)
-
-    print("Lint in-place completed")
 
 
 def _create_parser() -> ArgumentParser:

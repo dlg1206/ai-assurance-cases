@@ -9,26 +9,25 @@ Context: {{Interpretable}}
 # setting time and audience
 Context: {{Context}}
 
-Strategy: Argument based on the {{Essential Aspects of Interoperability}}
-# todo - below context overwrites Context: {{Context}}
-Context: {{Essential Aspects of Interoperability}}
-	# Right Method - the correct information is faithfully being explained
-	Goal: The right {{Interpretability Methods}} are implemented
-	Strategy: Argument over {{Interpretability Methods}}
-		# e.g local/global (i.e the correct thing is being explained)
-		Goal: {{Interpretability Method}} is right type
-		Goal: {{Interpretability Method}} is suitability faithful to {{ML Model}} process
+	Strategy: Argument based on the {{Essential Aspects of Interoperability}}
+	Context: {{Essential Aspects of Interoperability}}
+		# Right Method - the correct information is faithfully being explained
+		Goal: The right {{Interpretability Methods}} are implemented
+			Strategy: Argument over {{Interpretability Methods}}
+				# e.g local/global (i.e the correct thing is being explained)
+				Goal: {{Interpretability Method}} is right type
+				Goal: {{Interpretability Method}} is suitability faithful to {{ML Model}} process
 
-	# Right Context
-	Goal: {{Interpretations}} produced in the {{Intended Context}}
-	Context: {{Format of Interpretations}}
-		# Right Time
-		Goal: {{Interpretations}} produced at the {{Appropriate Time}}
-		# Right Setting
-		Goal: {{Interpretations}} are available in the {{Right Setting}}
-		# Right Audience
-		Goal: {{Interpretations}} produced for the {{Right Audience}}
+		# Right Context
+		Goal: {{Interpretations}} produced in the {{Intended Context}}
+		Context: {{Format of Interpretations}}
+			# Right Time
+			Goal: {{Interpretations}} produced at the {{Appropriate Time}}
+			# Right Setting
+			Goal: {{Interpretations}} are available in the {{Right Setting}}
+			# Right Audience
+			Goal: {{Interpretations}} produced for the {{Right Audience}}
 
-	# Right Format
-	Goal: {{Interpretability Methods}} are present in the right {{Format}} for the {{Audience}}
-	Context: {{Format of Interpretations}}
+		# Right Format
+		Goal: {{Interpretability Methods}} are present in the right {{Format}} for the {{Audience}}
+		Context: {{Format of Interpretations}}

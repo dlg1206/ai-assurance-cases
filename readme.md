@@ -5,6 +5,7 @@
 
 - [Local Deployment](#local-deployment)
 - [gsn2x Image](#gsn2x-image)
+- [GSN Grammar](#gsn-grammar)
 
 ## Quickstart
 
@@ -94,3 +95,59 @@ docker run --rm -v "$(pwd):/gsn2x" gsn2x <your-gsn-file.yaml>
 ```
 
 See https://jonasthewolf.github.io/gsn2x for advanced usage
+
+## GSN Grammar
+
+Below is the GSN text notation grammar used by the tokenizer
+
+```
+<gsn_root>         ::= <goal_node>
+
+<goal_node>        ::= <goal_tag> <content> <attribute_list> <goal_tail>
+
+<goal_tail>        ::= <INDENT> <goal_block> <DETENT>
+                    | ε
+                    
+<goal_block>       ::= <goal_list>
+                    | <strategy_list>
+                    | <solution_list>
+
+<strategy_node>    ::= <strategy_tag> <content> <attribute_list> <strategy_tail>
+
+<strategy_tail>    ::= <INDENT> <goal_list> <DETENT>
+                    | ε
+
+<attribute_node>   ::= <context_tag> <content>
+                    | <justification_tag> <content>
+                    | <assumption_tag> <content>
+
+<solution_node>    ::= <solution_tag> <content> <solution_list>
+
+<goal_list>        ::= <goal_node> <goal_list> 
+                    | ε
+
+<strategy_list>    ::= <strategy_node> <goal_list> 
+                    | ε
+
+<solution_list>    ::= <solution_node> <solution_list> 
+                    | ε
+
+<attribute_list>   ::= <attribute_node> <attribute_list> 
+                    | ε
+
+
+<goal_tag>         ::= "g:" | "G:" | "goal:" | "Goal:"
+
+<strategy_tag>     ::= "s:" | "S:" | "strategy:" | "Strategy:"
+
+<context_tag>      ::= "c:" | "C:" | "context:" | "Context:"
+
+<justification_tag>::= "j:" | "J:" | "justification:" | "Justification:"
+
+<assumption_tag>   ::= "a:" | "A:" | "assumption:" | "Assumption:"
+
+<solution_tag>     ::= "sn:" | "Sn:" | "solution:" | "Solution:"
+
+
+<content>          ::= STRING
+```

@@ -1,104 +1,116 @@
+C_0:
+  text: All specs are given by "SR1.1,SR1.2,SR1.4,SR1.5,SR1.9,SR1.10,SR3.4.6,SR6.1.3,SR6.1.4"
 C_1:
   text: Operational hazards are given by "Overinfusion, Underinfusion"
-C_1.2:
+C_2:
   text: All related scenarios are given by "Programmed flow rate too low, Flow rate
     does not match programmed rate, ..."
-C_1.2.2:
+C_3:
   text: All related specs are given by "SR1.2,SR6.1.3,SR6.1.4"
-C_1.2.2.3:
+C_4:
   text: All related specs are given by "flow rate sensor is equipped, period is 15
     mins, flow rate less than 90% of the programmed rate setting"
-C_1.2.2.3.3:
+C_5:
   text: Source is given by "FDA Standard"
 G_0:
   supportedBy:
+  - S_0
+  - S_1
   - G_1
   text: Operational safety is verified in "GPCA System"
 G_1:
   supportedBy:
-  - S_1
+  - S_2
   text: All operational hazards are mitigated
-G_1.1:
-  text: '"Overinfusion" is mitigated'
-  undeveloped: true
-G_1.2:
-  supportedBy:
-  - S_1.2
-  text: '"Underinfusion" is mitigated'
-G_1.2.1:
-  text: '"Underinfusion" is mitigated under "Programmed flow rate too low"'
-  undeveloped: true
-G_1.2.2:
-  supportedBy:
-  - S_1.2.2
-  text: '"Underinfusion" is mitigated under "Flow rate does not match programmed rate"'
-G_1.2.2.1:
-  text: '"SR6.1.3" is appropriate for "Flow rate does not match programmed rate"'
-  undeveloped: true
-G_1.2.2.2:
-  text: '"SR6.1.4" is appropriate for "Flow rate does not match programmed rate"'
-  undeveloped: true
-G_1.2.2.3:
-  supportedBy:
-  - S_1.2.2.3
-  text: '"SR1.2" is appropriate for "Flow rate does not match programmed rate"'
-G_1.2.2.3.1:
-  text: '"flow rate sensor is equipped" is appropriate for "SR1.2"'
-  undeveloped: true
-G_1.2.2.3.2:
+G_10:
   text: '"flow rate less than 90% of the programmed rate setting" is appropriate for
     "SR1.2"'
   undeveloped: true
-G_1.2.2.3.3:
+G_11:
   supportedBy:
-  - S_1.2.2.3.3
+  - S_6
   text: '"period is 15 mins" is appropriate for "SR1.2"'
-G_1.2.2.3.3.1:
+G_12:
   supportedBy:
-  - Sn_1.2.2.3.3.1
+  - Sn_0
   text: '"FDA Standard" is appropriate and trustworthy'
-G_1.2.2.3.3.2:
+G_13:
   supportedBy:
-  - Sn_1.2.2.3.3.2
+  - Sn_1
   text: '"period is 15 mins" definition is sufficient'
+G_2:
+  text: '"Overinfusion" is mitigated'
+  undeveloped: true
+G_3:
+  supportedBy:
+  - S_3
+  text: '"Underinfusion" is mitigated'
+G_4:
+  text: '"Underinfusion" is mitigated under "Programmed flow rate too low"'
+  undeveloped: true
+G_5:
+  supportedBy:
+  - S_4
+  text: '"Underinfusion" is mitigated under "Flow rate does not match programmed rate"'
+G_6:
+  text: '"SR6.1.3" is appropriate for "Flow rate does not match programmed rate"'
+  undeveloped: true
+G_7:
+  text: '"SR6.1.4" is appropriate for "Flow rate does not match programmed rate"'
+  undeveloped: true
+G_8:
+  supportedBy:
+  - S_5
+  text: '"SR1.2" is appropriate for "Flow rate does not match programmed rate"'
+G_9:
+  text: '"flow rate sensor is equipped" is appropriate for "SR1.2"'
+  undeveloped: true
+S_0:
+  inContextOf:
+  - C_0
+  text: Argument over the satisfaction specs over "GPCA System"
+  undeveloped: true
 S_1:
+  text: Argument over the reliability in all suitable levels of "GPCA System"
+  undeveloped: true
+S_2:
   inContextOf:
   - C_1
   supportedBy:
-  - G_1.1
-  - G_1.2
+  - G_2
+  - G_3
   text: Argument over operational hazards
-S_1.2:
+S_3:
   inContextOf:
-  - C_1.2
+  - C_2
   supportedBy:
-  - G_1.2.1
-  - G_1.2.2
+  - G_4
+  - G_5
   text: Argument over the applied scenarios of "Underinfusion"
-S_1.2.2:
+S_4:
   inContextOf:
-  - C_1.2.2
+  - C_3
   supportedBy:
-  - G_1.2.2.1
-  - G_1.2.2.2
-  - G_1.2.2.3
+  - G_6
+  - G_7
+  - G_8
   text: Argument over all specs related to "Flow rate does not match programmed rate"
-S_1.2.2.3:
+S_5:
   inContextOf:
-  - C_1.2.2.3
+  - C_4
   supportedBy:
-  - G_1.2.2.3.1
-  - G_1.2.2.3.2
-  - G_1.2.2.3.3
+  - G_9
+  - G_10
+  - G_11
   text: Argument the appropriateness of "SR1.2" over properties
-S_1.2.2.3.3:
+S_6:
   inContextOf:
-  - C_1.2.2.3.3
+  - C_5
   supportedBy:
-  - G_1.2.2.3.3.1
-  - G_1.2.2.3.3.2
+  - G_12
+  - G_13
   text: Argument over the source of the "period is 15 mins" definition
-Sn_1.2.2.3.3.1:
+Sn_0:
   text: '"FDA Standard"'
-Sn_1.2.2.3.3.2:
+Sn_1:
   text: '"period is 15 mins"'

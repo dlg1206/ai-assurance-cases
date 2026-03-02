@@ -7,29 +7,29 @@ Goal: IM server software is acceptably secure in system
 Context: IM server software is used for instant messaging in corporation X and developed in VC
 Context: IM server software is running on normal server with Windows XP OS and has less than 500 users
 Context: Probability of user information leak caused by IM server software is less than 0.05%
-Strategy: Argument of that software assets are under protection
-Justification: Protection of software assets supports that software is acceptably secure
-	Goal: All identified software critical assets are protected
-	Strategy: Respective arguments of software critical assets
-	Context: List of IM server software critical assets: sign up information, sign up process, User account information, authentication information, login process, chat log
-	Justification: Relationship between assets is clear and can be argued separately
-		Goal: Sign up information is protected
-		Strategy: Argument of the type which the software critical asset belongs to
-		# PEDD - Process, Environment entity, Data storage, Data exchange
-		Context: List of software critical assets types in PEDD: process asset, data exchange asset, data storage asset
-		Justification: Types of software assets are according to PEDD
-			Goal: Software related threat argument. Sign up information which belongs to data exchange asset and data storage asset is protected
+	Strategy: Argument of that software assets are under protection
+	Justification: Protection of software assets supports that software is acceptably secure
+		Goal: All identified software critical assets are protected
+			Strategy: Respective arguments of software critical assets
+			Context: List of IM server software critical assets: sign up information, sign up process, User account information, authentication information, login process, chat log
+			Justification: Relationship between assets is clear and can be argued separately
+				Goal: Sign up information is protected
+					Strategy: Argument of the type which the software critical asset belongs to
+					# PEDD - Process, Environment entity, Data storage, Data exchange
+					Context: List of software critical assets types in PEDD: process asset, data exchange asset, data storage asset
+					Justification: Types of software assets are according to PEDD
+						Goal: Software related threat argument. Sign up information which belongs to data exchange asset and data storage asset is protected
 
-		Goal: Sign up process is protected
-		Goal: User account information is protected
-		Goal: Authentication information is protected
-		Goal: Login process is protected
-		Strategy: Argument of the type which the software critical asset belongs to
-		# PEDD - Process, Environment entity, Data storage, Data exchange
-		Context: List of software critical assets types in PEDD: process asset, data exchange asset, data storage asset
-		Justification: Types of software assets are according to PEDD
-			Goal: Software related threat argument. Login process which belongs to process asset is protected
+					Goal: Sign up process is protected
+					Goal: User account information is protected
+					Goal: Authentication information is protected
+					Goal: Login process is protected
+						Strategy: Argument of the type which the software critical asset belongs to
+						# PEDD - Process, Environment entity, Data storage, Data exchange
+						Context: List of software critical assets types in PEDD: process asset, data exchange asset, data storage asset
+						Justification: Types of software assets are according to PEDD
+							Goal: Software related threat argument. Login process which belongs to process asset is protected
 
-		Goal: Chat log is protected
+						Goal: Chat log is protected
 
 

@@ -1,11 +1,11 @@
 
 List of Evidence
 
-1. Sn_1.1.1.1.1.1: source
+1. Sn_0: source
 
    index_gsn_yaml
 
-2. Sn_1.1.1.1.1.2: property
+2. Sn_1: property
 
    index_gsn_yaml
 
