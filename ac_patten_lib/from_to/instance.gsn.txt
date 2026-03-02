@@ -1,0 +1,15 @@
+Goal: The PCA implementation software satisfies the GPCA safety requirements
+Context: The PCA implementation software means the software code generated from the GPCA reference model, and extended to interface with the target platform
+Context: Define the intended environment based on the environment related safety requirements (sections 2, 6 and 4) and the environment interface as defined by the GPCA reference model.
+Context: Link to the GPCA safety requirements document
+	Strategy: Argument over the GPCA timed automata model and the development mechanism
+	Justification: The model-based approach is used to develop the PCA implementation software based on the GPCA timed automata model.
+	Context: Link to the GPCA timed automata model
+		Goal: The GPCA timed automata model satisfies the GPCA safety requirements that can be formalized and verified on the model level
+		Context: Link to the GPCA safety requirements that can be formalized and verified on the model level
+
+		Goal: The used development mechanism propagates the GPCA safety requirements satisfaction from the GPCA timed automata model to the PCA implementation software
+		Context: Link to the GPCA safety requirements that can be formalized and verified on the model level
+
+	Strategy: Argument by validating the PCA implementation software against the GPCA safety requirements
+		Goal: The PCA implementation software is validated against the GPCA safety requirements

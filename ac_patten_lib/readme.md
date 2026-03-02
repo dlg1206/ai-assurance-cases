@@ -21,3 +21,17 @@
 [Software Security](software_security_top_level/pattern.gsn.txt) →
 [Software Related Threat](software_related_threat/pattern.gsn.txt)
 patterns can be chained together
+
+## Safety
+
+### [A Safety Case Pattern for Model-Based Development Approach](http://link.springer.com/10.1007/978-3-642-28891-3_14)
+
+**Cases**
+
+- [From-to](from_to/pattern.gsn.txt)
+    - [Instance](from_to/instance.gsn.txt)
+
+**Notes**
+Introduces 'From-to Pattern'
+for [General Patient Controlled Analgesic (PCA)](http://crisys.cs.umn.edu/downloads/gpca/SystemRequirements.pdf)
+infusion pump
