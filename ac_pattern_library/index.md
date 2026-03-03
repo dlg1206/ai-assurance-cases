@@ -1,0 +1,29 @@
+# Assurance Case Pattern Index
+
+> Quick reference links to example sof patterns and instances
+
+[As Low As Reasonably Practical (ALARP) - modified](alarp_modified/pattern.png)
+
+- [Instance](alarp_modified/instance.png) (Domain: UUV)
+
+[Asset Spoofing Threat Pattern](asset_spoofing_threat/pattern.png)
+
+[From-to Pattern](from_to/pattern.png)
+
+- [Instance](from_to/instance.png) (Domain: GCPA Infusion Pump)
+
+[Machine Learning Model Explainability Pattern](ml_model_explainabilty/pattern.png)
+
+- [Instance](ml_model_explainabilty/instance.png) (Domain: Retinal Scan)
+
+[Runtime Safety Evaluation in Autonomous Systems (ReSonAte)](resonate/pattern.png)
+
+- [Instance](resonate/instance.png) (Domain: UUV)
+
+[Software Security Pattern](software_security_top_level/pattern.png)
+
+- [Instance](software_security_top_level/instance.png) (Domain: IM software)
+
+[Software Related Threat Pattern](software_related_threat/pattern.png)
+
+[System Security Pattern](system_security_top_level/pattern.png)
