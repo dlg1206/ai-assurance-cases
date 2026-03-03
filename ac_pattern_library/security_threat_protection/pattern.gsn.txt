@@ -1,0 +1,12 @@
+Goal: {{System}} architecture is protected against threat {{STX}}
+Context: Description of {{Security_Threat_ST}}
+	Strategy: Argue over formal specification and verification of the threat represented as model property
+		Goal: Formulated {{Property}} is the proper specification of the {{Threat}} absence
+		Context: {{Property}} as the formulation of {{STX}} absense
+		Context: {{Formal_Method}}
+			Solution: Agreement over inspection conducted by domain and formalization experts
+
+		Goal: The model satisfies the property {{Property}}
+		Context: {{Property}} as the formulation of {{STX}} absense
+		Context: {{Formal_Method}}
+			Solution: Results of formal verification on {{Property}}

@@ -20,6 +20,12 @@
 
 - [Instance](resonate/instance.png) (Domain: UUV)
 
+[Security Threat Identification Pattern](security_threat_identification/pattern.png)
+- [Instance](security_threat_identification/instance.png) (Domain: Drone with ACAS Xu)
+
+[Security Threat Protection Pattern](security_threat_protection/pattern.png)
+- [Instance](security_threat_protection/instance.png) (Domain: Drone with ACAS Xu)
+
 [Software Security Pattern](software_security_top_level/pattern.png)
 
 - [Instance](software_security_top_level/instance.png) (Domain: IM software)
@@ -27,3 +33,6 @@
 [Software Related Threat Pattern](software_related_threat/pattern.png)
 
 [System Security Pattern](system_security_top_level/pattern.png)
+
+[Well-Defined Model Pattern](well_defined_model/pattern.png)
+- [Instance](well_defined_model/instance.png) (Domain: Drone with ACAS Xu)

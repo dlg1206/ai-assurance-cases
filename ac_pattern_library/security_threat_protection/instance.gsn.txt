@@ -1,0 +1,12 @@
+Goal: ACAS Xu architecture is protected against threat ST1
+Context: ST1: Payload tampering on messages exchanged between GPS sensors and processor
+	Strategy: Argue over formal specification and verification of the threat represented as model property
+		Goal: Formulated NotBeAltered is the proper specification of the threat absence
+		Context: NotBeAltered as the formalization of ST1
+		Context: Alloy as a formal method
+			Solution: Agreement over inspection conducted by domain and formalization experts
+
+		Goal: The model satisfies the property NotBeAltered
+		Context: NotBeAltered as the formalization of ST1
+		Context: Alloy as a formal method
+			Solution: Results of model checking on NotBeAltered

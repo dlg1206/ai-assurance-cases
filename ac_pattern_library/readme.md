@@ -17,10 +17,27 @@
 - [Asset Spoofing Threat Pattern](asset_spoofing_threat/pattern.gsn.txt)
 
 **Notes**
+
 [System Security](system_security_top_level/pattern.gsn.txt) →
 [Software Security](software_security_top_level/pattern.gsn.txt) →
 [Software Related Threat](software_related_threat/pattern.gsn.txt)
 patterns can be chained together
+
+### [Formal model-based argument patterns for security cases](https://dl.acm.org/doi/10.1145/3628034.3628044)
+
+**Cases**
+
+- [Security Threat Identification Pattern](security_threat_identification/pattern.gsn.txt)
+    - [Instance](security_threat_identification/instance.gsn.txt) (Domain: Drone with ACAS Xu)
+- [Security Threat Protection Pattern](security_threat_protection/pattern.gsn.txt)
+    - [Instance](security_threat_protection/instance.gsn.txt) (Domain: Drone with ACAS Xu)
+- [Well-Defined Model Pattern](well_defined_model/pattern.gsn.txt)
+    - [Instance](well_defined_model/instance.gsn.txt) (Domain: Drone with ACAS Xu)
+
+**Notes**
+
+Instances are for [Aircraft Collision Avoidance System (ACAS) Xu](https://ieeexplore.ieee.org/document/7778055) for
+unmanned aircraft (ie drones)
 
 ## Safety
 
@@ -53,13 +70,15 @@ retinal disease from scans of the eye
 ### [Automated Method for Assurance Case Construction from System Design Models](https://ieeexplore.ieee.org/document/9660735/)
 
 **Cases**
-- [As Low As Reasonably Practical (ALARP) - modified](alarp_modified/pattern.gsn.txt)
-  - [Instance](alarp_modified/instance.gsn.txt) (Domain: UUV)
-- [Runtime Safety Evaluation in Autonomous Systems (ReSonAte)](resonate/pattern.gsn.txt)
-  - [Instance](resonate/instance.gsn.txt) (Domain: UUV)
+
+- [As Low As Reasonably Practical (ALARP) - modified Pattern](alarp_modified/pattern.gsn.txt)
+    - [Instance](alarp_modified/instance.gsn.txt) (Domain: UUV)
+- [Runtime Safety Evaluation in Autonomous Systems (ReSonAte) Pattern](resonate/pattern.gsn.txt)
+    - [Instance](resonate/instance.gsn.txt) (Domain: UUV)
 
 **Notes**
 
-Instances an unmanned underwater vehicle (UUV) based on [BlueROV2](https://bluerobotics.com/wp-content/uploads/2025/04/BROV2-DATASHEET.pdf).
+Instances use an unmanned underwater vehicle (UUV) based
+on [BlueROV2](https://bluerobotics.com/wp-content/uploads/2025/04/BROV2-DATASHEET.pdf).
 
 ReSonAte can be used to argue safety for each hazard identified in ALRAP - modified
