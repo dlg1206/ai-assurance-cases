@@ -2,7 +2,7 @@
 
 > Collection of Assurance Case Patterns and Example Instantiations from Literature.
 > Cases have been manually converting into text GSN notation and left mostly unchanged. Placeholders have been
-> normalized to '{{Placeholder_Name}}' for future work
+> normalized to '{{Placeholder_Name}}' for future work. For a unified list, see [index.md](index.md)
 
 ## Security
 
@@ -32,6 +32,7 @@ patterns can be chained together
     - [Instance](from_to/instance.gsn.txt) (Domain: GCPA Infusion Pump)
 
 **Notes**
+
 Introduces 'From-to Pattern'
 for [General Patient Controlled Analgesic (PCA)](http://crisys.cs.umn.edu/downloads/gpca/SystemRequirements.pdf)
 infusion pump
@@ -41,9 +42,24 @@ infusion pump
 **Cases**
 
 - [Machine Learning Model Explainability Pattern](ml_model_explainabilty/pattern.gsn.txt)
-    - [Instance](ml_model_explainabilty/instance.gsn.txt)
+    - [Instance](ml_model_explainabilty/instance.gsn.txt) (Domain: Retinal Scan)
 
 **Notes**
+
 Argues over interoperability of model and the correct context it operates in. Instance
 uses [DeepMind](https://www.nature.com/articles/s41591-018-0107-6): a model to predict
 retinal disease from scans of the eye
+
+### [Automated Method for Assurance Case Construction from System Design Models](https://ieeexplore.ieee.org/document/9660735/)
+
+**Cases**
+- [As Low As Reasonably Practical (ALARP) - modified](alarp_modified/pattern.gsn.txt)
+  - [Instance](alarp_modified/instance.gsn.txt) (Domain: UUV)
+- [Runtime Safety Evaluation in Autonomous Systems (ReSonAte)](resonate/pattern.gsn.txt)
+  - [Instance](resonate/instance.gsn.txt) (Domain: UUV)
+
+**Notes**
+
+Instances an unmanned underwater vehicle (UUV) based on [BlueROV2](https://bluerobotics.com/wp-content/uploads/2025/04/BROV2-DATASHEET.pdf).
+
+ReSonAte can be used to argue safety for each hazard identified in ALRAP - modified

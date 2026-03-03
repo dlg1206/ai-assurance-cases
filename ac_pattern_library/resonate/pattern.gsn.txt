@@ -1,0 +1,13 @@
+Strategy: Apply ReSonAte to estimate level of risk from hazard condition {{Hazard}}
+# Bow-Tie Diagram (BTD)
+Assumption: Function {{Function}} required by {{BTD}} is available
+
+    Goal: Model {{BTD}} accurately describes possible propagation of hazard {{Hazard}}
+        Goal: Possible hazard propagation paths correctly captured in BTD
+        Goal: Barriers in the BTD correctly describe their respective control action including any required system functions
+        Goal: All non-negligible threats have been identified
+
+    Goal: Quantitative risk estimates are accurate and below acceptable threshold
+        Goal: State probability distribution used for risk estimation is an accurate representation of expected system states
+        Goal: Estimated probability of {{Consequence}} is below allowable threshold for severity class
+            Solution: Estimated risk level {{RiskEstimate}}
