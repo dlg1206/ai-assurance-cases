@@ -46,12 +46,12 @@ unmanned aircraft (ie drones)
 **Cases**
 
 - [From-to Pattern](from_to/pattern.gsn.txt)
-    - [Instance](from_to/instance.gsn.txt) (Domain: GCPA Infusion Pump)
+    - [Instance](from_to/instance.gsn.txt) (Domain: FDA GPCA Infusion Pump)
 
 **Notes**
 
 Introduces 'From-to Pattern'
-for [General Patient Controlled Analgesic (PCA)](http://crisys.cs.umn.edu/downloads/gpca/SystemRequirements.pdf)
+for [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/gip-UPenn/gip-docs/GPCA%20Pump%20Model.doc)
 infusion pump
 
 ### [An Assurance Case Pattern for the Interpretability of Machine Learning in Safety-Critical Systems](https://link.springer.com/10.1007/978-3-030-55583-2_30)
@@ -82,3 +82,16 @@ Instances use an unmanned underwater vehicle (UUV) based
 on [BlueROV2](https://bluerobotics.com/wp-content/uploads/2025/04/BROV2-DATASHEET.pdf).
 
 ReSonAte can be used to argue safety for each hazard identified in ALRAP - modified
+
+### [Safety-Assured Development of the GPCA Infusion Pump Software](https://dl.acm.org/doi/10.1145/3076125.3076130)
+
+**Cases**
+
+- [SPIRIT Pattern](spirit/pattern.gsn.txt)
+    - [Instance](spirit/instance.gsn.txt) (Domain: FDA GPCA Pump Model)
+
+**Notes**
+SPIRIT is a system for safety case generation, the pattern is not named 'SPIRIT', just the pattern that is used in the
+paper
+
+For [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/gip-UPenn/gip-docs/GPCA%20Pump%20Model.doc)

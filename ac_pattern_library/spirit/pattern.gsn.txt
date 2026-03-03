@@ -1,0 +1,30 @@
+Goal: Operational safety is verified in {{System}}
+	Strategy: Argument over the satisfaction specs over {{System}}
+	Context: All specs are given by {{spec.allInstances()}}
+
+	Strategy: Argument over the reliability in all suitable levels of {{System}}
+
+	Goal: All operational hazards are mitigated
+		Strategy: Argument over operational hazards
+		Context: Operational hazards are given by {{operationalhazard.allInstances()}}
+			# 1..*
+			Goal: {{Operational Hazard}} is mitigated
+				Strategy: Argument over the applied scenarios of {{Operational Hazard}}
+				Context: All related scenarios are given by {{Operational Hazard.scenario.allInstances()}}
+					# 1..*
+					Goal: {{Operational Hazard}} is mitigated under {{Scenario}}
+						Strategy: Argument over all specs related to {{Scenario}}
+						Context: All related specs are given by {{scenario.spec.allInstances()}}
+							# 1..*
+							Goal: {{Property}} is appropriate for {{Spec}}
+								Strategy: Argument the appropriateness of {{Spec}} over properties
+								Context: All related specs are given by {{spec.property.allInstances()}}
+									# 1..*
+									Goal: {{Property}} is appropriate for {{Spec}}
+										Strategy: Argument over the source of the {{Property Definition}} definition
+										Context: Source is given by {{property.source}}
+											Goal: {{Source}} is appropriate and trustworthy
+												Solution: source
+
+											Goal: {{Property}} definition is sufficient
+												Solution: property

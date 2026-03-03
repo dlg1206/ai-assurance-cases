@@ -1,6 +1,6 @@
 # Assurance Case Pattern Index
 
-> Quick reference links to example sof patterns and instances
+> Quick reference links to examples of patterns and instances
 
 [As Low As Reasonably Practical (ALARP) - modified](alarp_modified/pattern.png)
 
@@ -10,7 +10,7 @@
 
 [From-to Pattern](from_to/pattern.png)
 
-- [Instance](from_to/instance.png) (Domain: GCPA Infusion Pump)
+- [Instance](from_to/instance.png) (Domain: FDA GPCA Infusion Pump)
 
 [Machine Learning Model Explainability Pattern](ml_model_explainabilty/pattern.png)
 
@@ -21,9 +21,11 @@
 - [Instance](resonate/instance.png) (Domain: UUV)
 
 [Security Threat Identification Pattern](security_threat_identification/pattern.png)
+
 - [Instance](security_threat_identification/instance.png) (Domain: Drone with ACAS Xu)
 
 [Security Threat Protection Pattern](security_threat_protection/pattern.png)
+
 - [Instance](security_threat_protection/instance.png) (Domain: Drone with ACAS Xu)
 
 [Software Security Pattern](software_security_top_level/pattern.png)
@@ -32,7 +34,12 @@
 
 [Software Related Threat Pattern](software_related_threat/pattern.png)
 
+[SPIRIT Pattern](spirit/pattern.png)
+
+- [Instance](spirit/instance.png) (Domain: FDA GPCA Pump Model)
+
 [System Security Pattern](system_security_top_level/pattern.png)
 
 [Well-Defined Model Pattern](well_defined_model/pattern.png)
+
 - [Instance](well_defined_model/instance.png) (Domain: Drone with ACAS Xu)
