@@ -95,3 +95,18 @@ SPIRIT is a system for safety case generation, the pattern is not named 'SPIRIT'
 paper
 
 For [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/gip-UPenn/gip-docs/GPCA%20Pump%20Model.doc)
+
+### [A Pattern for Arguing the Assurance of Machine Learning in Medical Diagnosis Systems](http://link.springer.com/10.1007/978-3-030-26601-1_12)
+
+**Cases**
+
+- [Machine Learning Model Performance Pattern](ml_model_performance/pattern.gsn.txt)
+  - [Instance 1](ml_model_performance/instance_1.gsn.txt) (Domain: Segmentation Network)
+  - [Instance 2](ml_model_performance/instance_2.gsn.txt) (Domain: Classification Network)
+- [Machine Learning Model Confidence Pattern](ml_model_performance/pattern.gsn.txt)
+- [Data Confidence Pattern](data_confidence/pattern.gsn.txt)
+
+**Notes**
+Performance is the model's ability to perform to an expected standard, confidence is the model has been reliably trained
+
+Uses Assurance Claim Points (ACP) to argue confidence in claims. Optional but encouraged

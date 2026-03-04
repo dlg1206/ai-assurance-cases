@@ -1,0 +1,16 @@
+# Used for ACP 3 in ml_model_performance
+
+# Machine Learnt Model (MLM)
+# MLM confidence
+Goal: There is sufficient confidence in the MLM generation process
+	# Model Development Strategy
+	Strategy: Adopted development strategy is sufficient to create an artefact that satisfies the safety property
+	# Model Type
+	Context: {{Description_Of_Model_Type}}
+	# Hyperparameters
+	Context: {{Values_Of_Hyperparameters}}
+
+	# Features of Learned Model
+	Strategy: The MLM has all required features
+	# Required Features
+	Context: {List of required features}

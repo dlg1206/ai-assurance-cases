@@ -1,0 +1,15 @@
+# used for ACP 4 and 5 in ml_model_performance
+
+# Data Confidence
+Goal: {{Data}} is sufficient to create an artefact that satisfies the safety property
+# Data
+Context: {{Data_Type_And_Quantity}}
+	# Data Rqts Satisfied
+	Goal: {{Data}} satisfies the defined data requirements
+	# Data Rqts
+	Context: {{Data_Requirements}}
+
+	# Data Rqts
+	Goal: There is sufficient confidence in the defined {{Data}} requirements
+	# Data Rqts
+	Context: {{Data_Requirements}}

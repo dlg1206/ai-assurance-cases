@@ -8,13 +8,21 @@
 
 [Asset Spoofing Threat Pattern](asset_spoofing_threat/pattern.png)
 
+[Data Confidence Pattern](data_confidence/pattern.png)
+
 [From-to Pattern](from_to/pattern.png)
 
 - [Instance](from_to/instance.png) (Domain: FDA GPCA Infusion Pump)
 
+[Machine Learning Model Confidence Pattern](ml_model_performance/pattern.png)
+
 [Machine Learning Model Explainability Pattern](ml_model_explainabilty/pattern.png)
 
 - [Instance](ml_model_explainabilty/instance.png) (Domain: Retinal Scan)
+
+[Machine Learning Model Performance Pattern](ml_model_performance/pattern.png)
+- [Instance 1](ml_model_performance/instance_1.png) (Domain: Segmentation Network)
+- [Instance 2](ml_model_performance/instance_2.png) (Domain: Classification Network)
 
 [Runtime Safety Evaluation in Autonomous Systems (ReSonAte)](resonate/pattern.png)
 
