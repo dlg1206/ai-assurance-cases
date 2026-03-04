@@ -286,12 +286,3 @@ class Solution(GSNNode):
     @classmethod
     def gsn2x_attribute(cls) -> gsn2xAttribute:
         return gsn2xAttribute.SUPPORTED_BY
-
-    def __hash__(self):
-        """
-        :return: Hash of node type and content
-        """
-        return hash(f"{self.__class__.__name__}_{self._text.lower()}")
-
-    def __eq__(self, other):
-        return isinstance(other, self.__class__) and hash(other) == hash(self)
