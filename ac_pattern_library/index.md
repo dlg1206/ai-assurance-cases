@@ -33,6 +33,11 @@
 
 - [Instance](safety2design/instance.png) (Domain: FDA GPCA Pump Model)
 
+[Security Property Decomposition Pattern](security_property_decomposition/pattern.png)
+
+- [Instance](security_property_decomposition/instance.png) (Domain: ISO/SAE DIS 21434: Road Vehicles Headlight
+  System)
+
 [Security Threat Identification Pattern](security_threat_identification/pattern.png)
 
 - [Instance](security_threat_identification/instance.png) (Domain: Drone with ACAS Xu)

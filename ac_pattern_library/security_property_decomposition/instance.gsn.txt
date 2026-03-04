@@ -1,0 +1,88 @@
+# assetProtReq
+Goal: Asset protection requirements are satisfied
+# system
+Context: The headlamp system turns the headlamp on/off according to the switch by demand of the driver. If the headlamp is in high-beam mode, the headlamp system switches the headlamp automatically to the low-beam mode when an oncoming vehicle is detected and it returns automatically the headlamp to the high-beam mode if the oncoming vehicle is no longer detected.
+# assetProtReqs
+Assumption: Asset protection requirements are complete, adequate, and consistent
+	# secPropDecomp
+	Strategy: Argue that satisfaction of all security properties of system implies that asset protection requirements are satisfied
+	# secPropDef
+	Context: Security property is defined as in 3.1.17 of ISO/SAE 21434 and refers to goals and/or constraints that establish the protection needs for the headlamp system functionality.
+	# secPropSat
+	Justification: The system cannot completely satisfy a security property if a requirement is not satisfied
+		# confReq
+		Goal: System satisfies confidentiality requirements
+		# confDesc
+		Context: Confidentiality is defined as a security property in ISO/SAE 21434
+
+		# intReq
+		Goal: System satisfies integrity requirements
+		# intDesc
+		Context: Integrity is defined as a security property in ISO/SAE 21434
+
+		# availReq
+		Goal: System satisfies availability requirements
+		# availDesc
+		Context: Availability is defined as a security property in ISO/SAE 21434
+
+		# authReq
+		Goal: System satisfies authenticity requirements
+		# authDesc
+		Context: Authenticity is defined as a security property in SAE J3061
+			# authReq1
+			Goal: Unauthenticated entities are prevented from accessing the cellular network (operational environment).
+				Solution: Testing Evidence
+			# authReq2
+			Goal: The Navigation ECU verifies that the received data is sent from valid entity.
+				Solution: Testing Evidence
+
+			# authReq3
+			Goal: The Navigation ECU detects malicious control signals, and prevents them from being transmitted to the Headlamp system.
+				# malSigDetGwECU
+				Goal: An algorithm for detecting malicious control signals is implemented in the Navigation ECU
+					# malSigDetCell
+					Goal: An algorithm for detecting malicious control signals from the cellular interface is integrated in the Navigation ECU
+						Solution: Testing Evidence
+					# malSigDetBT
+					Goal: An algorithm for detecting malicious control signals from the Bluetooth interface is integrated in the Navigation ECU
+						Solution: Testing Evidence
+				# malSigPrevNavECU
+				Goal: An algorithm for preventing malicious control signals from being transmitted is implemented in the Navigation ECU
+					Solution: Testing Evidence
+
+			# authReq4
+			Goal: The Gateway ECU detects malicious control signals and drops them.
+				# malSigDetGwECU
+				Goal: An algorithm for detecting malicious control signals is implemented in the Gateway ECU
+					# malSigDetOBD
+					Goal: An algorithm for detecting malicious control signals from the OBD-II connector is integrated in the Gateway ECU
+						Solution: Design Evidence
+					# malSigDetECU
+					Goal: An algorithm for detecting malicious control signals from the Other ECUs is integrated in the Gateway ECU
+						Solution: Design Evidence
+
+				# malSigPrevGwECU
+				Goal: An algorithm for preventing malicious control signals from being transmitted is implemented in the Gateway ECU
+					Solution: Testing Evidence
+
+			# authReq5
+			Goal: The Body Control ECU generates a message authentication code (MAC) for a lamp switch off/on request and send it with its MAC.
+				# MACprotect
+				Goal: A suitable MAC generation algorithm is integrated in the Body Control ECU
+				# MACalg
+				Context: NIST SP 800-175B specifies approved MAC algorithms
+					Solution: Design Evidence
+
+			# authReq6
+			Goal: The Power Switch Actuator detects spoofed or tampered lamp switch off/on requests by verifying its MAC.
+				# MACverify
+				Goal: A suitable MAC verification algorithm is integrated in the Power Switch Actuator
+				# MACalg
+				Context: NIST SP 800-175B specifies approved MAC algorithms
+					Solution: Design Evidence
+
+
+		# acctReq
+		Goal: System satisfies accountability requirements
+		# acctDesc
+		Context: Accountability is defined as a security property in SAE J3061

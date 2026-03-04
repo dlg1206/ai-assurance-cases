@@ -116,7 +116,7 @@ Uses Assurance Claim Points (ACP) to argue confidence in claims. Optional but en
 
 **Cases**
 
-- [safety2design](safety2design/pattern.gsn.txt)
+- [safety2design Pattern](safety2design/pattern.gsn.txt)
     - [Instance](safety2design/instance.gsn.txt) (Domain: FDA GPCA Pump Model)
 
 **Notes**
@@ -125,3 +125,11 @@ Generated custom hazards and system requirements
 for [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/gip-UPenn/gip-docs/GPCA%20Pump%20Model.doc),
 does not appear to use
 the [official safety requirements](https://rtg.cis.upenn.edu/gip-UPenn/gip-docs/Safety_Requirements_GPCA.doc)
+
+### [A Security Property Decomposition Argument Pattern for Structured Assurance Case Models](https://dl.acm.org/doi/10.1145/3489449.3490001)
+
+**Cases**
+
+- [Security Property Decomposition Pattern](security_property_decomposition/pattern.gsn.txt)
+    - [Instance](security_property_decomposition/instance.gsn.txt) (Domain: ISO/SAE DIS 21434: Road Vehicles Headlight
+      System)
