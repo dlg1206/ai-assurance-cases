@@ -110,7 +110,9 @@ For [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/g
 
 Performance is the model's ability to perform to an expected standard, confidence is the model has been reliably trained
 
-Uses Assurance Claim Points (ACP) to argue confidence in claims. Optional but encouraged
+Uses Assurance Claim Points (ACP) to argue confidence in claims. Optional but encouraged.
+
+[Perspectives on Assurance Case Development for Retinal Disease Diagnosis Using Deep Learning](http://link.springer.com/10.1007/978-3-030-21642-9_46) has more complete assurance cases the instances were derived from.
 
 ### [Automated Method for Assurance Case Construction from System Design Models](https://ieeexplore.ieee.org/document/9660735/)
 
