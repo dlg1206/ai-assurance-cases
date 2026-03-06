@@ -2,21 +2,21 @@ Goal: System is acceptably safe
 	Strategy: Argument over {{Hazards}}
 	Assumption: All {{Hazards}} are completely and correctly identified
 	Context: Define {{Hazards}}
-	    # 1..*
+		# 1..*
 		Goal: {{Hazard}} is mitigated
 			Strategy: Argument over {{Safety_Properties}}
 			Assumption: {{Hazard}} can be mitigated by {{Safety_Properties}}
 			Context: Define {{Safety_Properties}}
-			    # 1..*
+				# 1..*
 				Goal: {{Safety_Property}} is satisfied by system design via {{Functional_Requirements}}
 				Context: Define {{Functional_Requirements}}
 					Strategy: Argument the satisfaction of system design by {{Tool}}
 					Context: Define {{Tool}}
-					    # 1..*
+						# 1..*
 						Goal: {{Safety_Property}} can be translated to {{Property}} recognized by {{Tool}}
 						Context: Define {{Property}}
 							Strategy: Argument over {{Property}} derived from {{Safety_Property}}
-							    # 1..*
+								# 1..*
 								Goal: The {{Property}} is generated
 								Assumption: {{Property}} is equivalent to {{Safety_Property}}
 									Solution: {{Property}}
@@ -33,4 +33,3 @@ Goal: System is acceptably safe
 							Context: Define {{Activity}}
 								Goal: Check the {{Activity}} result
 									Solution: {{Activity}}
-

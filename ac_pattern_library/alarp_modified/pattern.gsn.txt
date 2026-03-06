@@ -10,4 +10,3 @@ Goal: Hazards for {{System}} addressed in accordance with ALARP principle.
 		Goal: Risk from {{Hazard}} has been reduced as low as reasonably practicable
 		# Argue safety with ReSonAte here
 		Context: Assigned severity class is {{Hazard_Severity}}
-

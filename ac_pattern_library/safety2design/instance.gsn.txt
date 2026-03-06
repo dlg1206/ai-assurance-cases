@@ -33,4 +33,3 @@ Goal: System is acceptably safe
 							Context: Activity is Uppaal validation
 								Goal: Check the Uppaal validation result
 									Solution: Uppaal validation
-

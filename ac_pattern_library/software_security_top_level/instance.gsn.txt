@@ -28,5 +28,3 @@ Context: Probability of user information leak caused by IM server software is le
 						Goal: Software related threat argument. Login process which belongs to process asset is protected
 
 				Goal: Chat log is protected
-
-
