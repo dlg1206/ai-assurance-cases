@@ -10,6 +10,10 @@
 
 [Data Confidence Pattern](data_confidence/pattern.png)
 
+[Formal Method Assurance Case (FMAC) Pattern](fmac/pattern.png)
+
+[Formal Method Assurance Case (FMAC) Extension Pattern](fmac_extension/pattern.png)
+
 [From-to Pattern](from_to/pattern.png)
 
 - [Instance](from_to/instance.png) (Domain: FDA GPCA Infusion Pump)

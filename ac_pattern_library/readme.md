@@ -112,7 +112,8 @@ Performance is the model's ability to perform to an expected standard, confidenc
 
 Uses Assurance Claim Points (ACP) to argue confidence in claims. Optional but encouraged.
 
-[Perspectives on Assurance Case Development for Retinal Disease Diagnosis Using Deep Learning](http://link.springer.com/10.1007/978-3-030-21642-9_46) has more complete assurance cases the instances were derived from.
+[Perspectives on Assurance Case Development for Retinal Disease Diagnosis Using Deep Learning](http://link.springer.com/10.1007/978-3-030-21642-9_46)
+has more complete assurance cases the instances were derived from.
 
 ### [Automated Method for Assurance Case Construction from System Design Models](https://ieeexplore.ieee.org/document/9660735/)
 
@@ -135,3 +136,11 @@ the [official safety requirements](https://rtg.cis.upenn.edu/gip-UPenn/gip-docs/
 - [Security Property Decomposition Pattern](security_property_decomposition/pattern.gsn.txt)
     - [Instance](security_property_decomposition/instance.gsn.txt) (Domain: ISO/SAE DIS 21434: Road Vehicles Headlight
       System)
+
+### [Evolution of Formal Model-Based Assurance Cases for Autonomous Robots](http://link.springer.com/10.1007/978-3-030-30446-1_5)
+
+**Cases**
+
+- [Formal Method Assurance Case (FMAC) Pattern](fmac/pattern.gsn.txt)
+- [Formal Method Assurance Case (FMAC) Extension Pattern](fmac_extension/pattern.gsn.txt)
+
