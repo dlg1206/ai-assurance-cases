@@ -2,7 +2,7 @@
 
 > Quick reference links to examples of patterns and instances
 
-[As Low As Reasonably Practical (ALARP) - modified](alarp_modified/pattern.png)
+[As Low As Reasonably Practical (ALARP) - modified Pattern](alarp_modified/pattern.png)
 
 - [Instance](alarp_modified/instance.png) (Domain: UUV)
 
@@ -29,11 +29,11 @@
 - [Instance 1](ml_model_performance/instance_1.png) (Domain: Segmentation Network)
 - [Instance 2](ml_model_performance/instance_2.png) (Domain: Classification Network)
 
-[Runtime Safety Evaluation in Autonomous Systems (ReSonAte)](resonate/pattern.png)
+[Runtime Safety Evaluation in Autonomous Systems (ReSonAte) Pattern](resonate/pattern.png)
 
 - [Instance](resonate/instance.png) (Domain: UUV)
 
-[safety2design](safety2design/pattern.png)
+[safety2design Pattern](safety2design/pattern.png)
 
 - [Instance](safety2design/instance.png) (Domain: FDA GPCA Pump Model)
 
@@ -49,6 +49,10 @@
 [Security Threat Identification Pattern](security_threat_identification/pattern.png)
 
 - [Instance](security_threat_identification/instance.png) (Domain: Drone with ACAS Xu)
+
+[Security Pattern](simple_security/pattern.png)
+
+- [Instance](simple_security/instance.png) (Domain: Software Security)
 
 [Security Threat Protection Pattern](security_threat_protection/pattern.png)
 

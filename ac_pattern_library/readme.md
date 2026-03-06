@@ -46,6 +46,21 @@ unmanned aircraft (ie drones)
 - [Security Capability Pattern](security_capability/pattern.gsn.txt)
     - [Instance](security_capability/instance.gsn.txt) (Domain: Automatic Log Off capability)
 
+### [A Security Property Decomposition Argument Pattern for Structured Assurance Case Models](https://dl.acm.org/doi/10.1145/3489449.3490001)
+
+**Cases**
+
+- [Security Property Decomposition Pattern](security_property_decomposition/pattern.gsn.txt)
+  - [Instance](security_property_decomposition/instance.gsn.txt) (Domain: ISO/SAE DIS 21434: Road Vehicles Headlight
+    System)
+
+## [Arguing Security – Creating Security Assurance Cases](https://www.sei.cmu.edu/library/arguing-security-creating-security-assurance-cases/)
+
+**Cases**
+
+- [Security Pattern](simple_security/pattern.gsn.txt)
+    - [Instance](simple_security/instance.gsn.txt) (Domain: Software Security)
+
 ## Safety
 
 ### [A Safety Case Pattern for Model-Based Development Approach](http://link.springer.com/10.1007/978-3-642-28891-3_14)
@@ -136,13 +151,6 @@ for [FDA General Patient Controlled Analgesic (GPCA)](http://rtg.cis.upenn.edu/g
 does not appear to use
 the [official safety requirements](https://rtg.cis.upenn.edu/gip-UPenn/gip-docs/Safety_Requirements_GPCA.doc)
 
-### [A Security Property Decomposition Argument Pattern for Structured Assurance Case Models](https://dl.acm.org/doi/10.1145/3489449.3490001)
-
-**Cases**
-
-- [Security Property Decomposition Pattern](security_property_decomposition/pattern.gsn.txt)
-    - [Instance](security_property_decomposition/instance.gsn.txt) (Domain: ISO/SAE DIS 21434: Road Vehicles Headlight
-      System)
 
 ### [Evolution of Formal Model-Based Assurance Cases for Autonomous Robots](http://link.springer.com/10.1007/978-3-030-30446-1_5)
 

@@ -1,0 +1,47 @@
+Goal: The system is acceptably secure
+# Acceptably Secure
+Context: Acceptably secure for this system is defined in requirements document {{R}}
+	# Software Development Life Cycle (SDLC)
+	Strategy: Address security deficiencies that can be introduced in the different stages of the software development life cycle
+		# Requirements Deficiencies
+		Goal: There are no missing or existing requirements that create security vulnerabilities
+		# Design Deficiencies
+		Goal: There are no errors of design that create security vulnerabilities
+		# Coding Defects
+		Goal: There are no implementation errors that create security vulnerabilities
+			# Prevention / Detection
+			Strategy: Argue considering competency of the workforce and types of defects in the system's code
+				# Programmers Trained
+				Goal: Programmers have been trained in best coding practices that help to ensure that security vulnerabilities are not introduced into code
+				# Coding Practices
+				Context: Description of best coding practices addressed in the training
+					# Coding defects
+					Strategy: Argue over the various classes of coding defects that may introduce security vulnerabilities
+						# Race conditions
+						Goal: There are no race conditions in the system code
+						# Buffer overflow
+						Goal: There are no buffer overflow possibilities in the code
+							# Code Review
+							Goal: Code reviews show no potential buffer overflow conditions
+							# Code Scanned
+							Goal: Application of a static analysis tool shows no buffer overflow possibilities
+								Goal: The tool detected no buffer overflow possibilities
+									Solution: Results from running the static analysis tool
+								# Warnings OK
+								Goal: All warnings produced by the tool are false alarms; there are no potential buffer overflow situations
+									# Warning resultant
+									Solution: Evidence showing why each warning of a buffer overflow possibility was a false alarm
+							# Robustness Testing
+							Goal: The results of testing the code with incorrect input show that all invalid input was rejected or caused no harm
+							# Test Selection Analysis
+							Context: Reference to a justification that the selected tests are sufficiently powerful to demonstrate the absense of buffer overflow conditions
+								# Test Results
+								Solution: Results of buffer overflow tests
+						# Improper error handling
+						Goal: Errors are handled properly by the system code
+						# Other Defects
+						Goal: All other common security-related defects have been addressed
+
+
+		# Operational Deficiencies
+		Goal: Operational procedures guard against security vulnerabilities
