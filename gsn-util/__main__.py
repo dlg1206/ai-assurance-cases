@@ -1,3 +1,11 @@
+"""
+File: __main__.py
+
+Description: Util scripts for converting GSN text-based notation to gsn2x syntax for a graphically representation
+
+@author Derek Garcia
+"""
+
 import subprocess
 import sys
 from argparse import ArgumentParser
@@ -11,14 +19,6 @@ from parser.node import ComplexGSNNode, GSNNode, Goal, Context, \
     Assumption, Justification, gsn2xAttribute, Strategy, Solution
 from parser.parser import GSNObjectParser, InvalidNodeSyntaxException
 from parser.tokenizer import tokenize_gsn, InvalidTagException
-
-"""
-File: __main__.py
-
-Description: Util scripts for converting GSN text-based notation to gsn2x syntax for a graphically representation
-
-@author Derek Garcia
-"""
 
 PROG_NAME = "gsn-util"
 DEFAULT_GSN2X_YAML = "index.gsn.yaml"
@@ -268,9 +268,13 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
 
     # lint in place: replace spaces with tabs and remove whitespace
     print(f"Linting '{gsn_outline_file_path}' in place")
-    linted_lines = []
+
+    # remove trailing newlines
+    while not lines[-1].strip():
+        lines.pop(len(lines) - 1)
 
     # lint each line
+    linted_lines = []
     for l in lines:
         # enforce tabs
         cur_line = l.replace(4 * ' ', '\t')
@@ -278,6 +282,7 @@ def lint_file(gsn_outline_file_path: str, format_inplace: bool = False) -> None:
         tab_prefix = _current_depth(cur_line) * '\t'
         cur_line = f"{tab_prefix}{cur_line.removeprefix(tab_prefix).strip()}\n"
         linted_lines.append(cur_line)
+    linted_lines[-1] = linted_lines[-1].rstrip('\n')
 
     # verify ok
     try:
