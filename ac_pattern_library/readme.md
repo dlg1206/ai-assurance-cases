@@ -39,6 +39,13 @@ patterns can be chained together
 Instances are for [Aircraft Collision Avoidance System (ACAS) Xu](https://ieeexplore.ieee.org/document/7778055) for
 unmanned aircraft (ie drones)
 
+### [A Security Argument Pattern for Medical Device Assurance Cases](https://ieeexplore.ieee.org/document/6983842)
+
+**Cases**
+
+- [Security Capability Pattern](security_capability/pattern.gsn.txt)
+    - [Instance](security_capability/instance.gsn.txt) (Domain: Automatic Log Off capability)
+
 ## Safety
 
 ### [A Safety Case Pattern for Model-Based Development Approach](http://link.springer.com/10.1007/978-3-642-28891-3_14)
