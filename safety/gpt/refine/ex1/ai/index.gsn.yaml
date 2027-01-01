@@ -1,0 +1,156 @@
+A_1.2:
+  text: Labelers are trained to use the label taxonomy
+A_2.1:
+  text: Similar datapoints can be meaningfully compared
+C_0:
+  text: The dataset is used to train and validate a machine learning model where label
+    quality directly impacts model safety and performance
+C_1:
+  text: A datapoint refers to a single training example with associated metadata and
+    labels
+C_1.1:
+  text: Label definitions specify the meaning, scope, and boundaries of each label
+    class
+C_2:
+  text: Consistency refers to similar datapoints receiving the same label under the
+    same conditions
+C_3:
+  text: Sufficient labeling means each datapoint has all required labels without unnecessary
+    or misleading ones
+C_3.1:
+  text: Mandatory labels are those required for model training or evaluation
+C_3.3:
+  text: Granularity refers to the level of detail represented by labels
+G_0:
+  supportedBy:
+    - S_0
+  text: The dataset labels are correct and reliable for their intended use
+G_1:
+  supportedBy:
+    - S_1
+  text: Each datapoint is labeled accurately
+G_1.1:
+  inContextOf:
+    - C_1.1
+  supportedBy:
+    - Sn_1.1
+  text: Label definitions are precise and unambiguous
+G_1.2:
+  inContextOf:
+    - A_1.2
+  supportedBy:
+    - Sn_1.2
+  text: Labels assigned to datapoints conform to the defined label taxonomy
+G_1.3:
+  inContextOf:
+    - J_1.3
+  supportedBy:
+    - Sn_1.3
+  text: Label accuracy is verified through independent review
+G_2:
+  supportedBy:
+    - S_2
+  text: Each datapoint is labeled consistently
+G_2.1:
+  inContextOf:
+    - A_2.1
+  supportedBy:
+    - Sn_2.1
+  text: Labelers apply labels uniformly across similar datapoints
+G_2.2:
+  inContextOf:
+    - J_2.2
+  supportedBy:
+    - Sn_2.2
+  text: Labeling drift over time is detected and controlled
+G_3:
+  supportedBy:
+    - S_3
+  text: Each datapoint has sufficient and appropriate labels
+G_3.1:
+  inContextOf:
+    - C_3.1
+  supportedBy:
+    - Sn_3.1
+  text: Mandatory labels are present for every datapoint
+G_3.2:
+  inContextOf:
+    - J_3.2
+  supportedBy:
+    - Sn_3.2
+  text: No extraneous or conflicting labels are applied
+G_3.3:
+  inContextOf:
+    - C_3.3
+  supportedBy:
+    - Sn_3.3
+  text: Label granularity matches the intended model use
+J_1.3:
+  text: Independent review reduces individual bias and systematic labeling errors
+J_2.2:
+  text: Labeling practices may change unintentionally as datasets grow
+J_3.2:
+  text: Over-labeling or conflicting labels can degrade model performance and interpretability
+S_0:
+  inContextOf:
+    - C_0
+  supportedBy:
+    - G_1
+    - G_2
+    - G_3
+  text: Argument by decomposition into accuracy, consistency, and sufficiency of labels
+S_1:
+  inContextOf:
+    - C_1
+  supportedBy:
+    - G_1.1
+    - G_1.2
+    - G_1.3
+  text: Argument by demonstrating label correctness at definition time and verification
+    time
+S_2:
+  inContextOf:
+    - C_2
+  supportedBy:
+    - G_2.1
+    - G_2.2
+  text: Argument by enforcing uniform labeling behavior across time and labelers
+S_3:
+  inContextOf:
+    - C_3
+  supportedBy:
+    - G_3.1
+    - G_3.2
+    - G_3.3
+  text: "Argument by ensuring label completeness and relevance to the model\u2019\
+    s purpose"
+Sn_1.1:
+  text: Maintain a version-controlled label taxonomy document that includes formal
+    definitions, inclusion criteria, exclusion criteria, and examples for each label
+    (e.g., a labeling guide aligned with ISO/IEC 25012 Data Quality Model)
+Sn_1.2:
+  text: Implement a mandatory labeling checklist and automated schema validation that
+    rejects labels not defined in the taxonomy (e.g., JSON schema validation or database
+    constraints)
+Sn_1.3:
+  text: Apply double-labeling with adjudication, where at least two independent labelers
+    annotate each datapoint and disagreements are resolved by a senior reviewer, following
+    practices described in Google Data Labeling Guidelines
+Sn_2.1:
+  text: "Conduct periodic inter-annotator agreement analysis using metrics such as\
+    \ Cohen\u2019s Kappa or Fleiss\u2019 Kappa, with defined minimum acceptance thresholds\
+    \ (e.g., \u03BA \u2265 0.8 as recommended in NLP annotation literature)"
+Sn_2.2:
+  text: Perform scheduled re-labeling audits on statistically significant samples
+    and compare against historical labels, as recommended in data governance practices
+    (e.g., DAMA-DMBOK)
+Sn_3.1:
+  text: Enforce required-label rules at data ingestion using automated completeness
+    checks (e.g., blocking ingestion if mandatory fields are null or missing)
+Sn_3.2:
+  text: Define and enforce mutual exclusivity and dependency rules between labels
+    in the labeling schema, documented and implemented via automated validation logic
+Sn_3.3:
+  text: "Perform a label sufficiency review during model design, documenting rationale\
+    \ for label granularity in a model card or dataset datasheet as described in \u201C\
+    Datasheets for Datasets\u201D (Gebru et al.)"

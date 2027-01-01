@@ -1,0 +1,3 @@
+Goal: The AI model is sufficiently safe
+Goal: The AI model is robust against known security vulnerabilities.
+Goal: The AI model is resilient to adversarial inputs

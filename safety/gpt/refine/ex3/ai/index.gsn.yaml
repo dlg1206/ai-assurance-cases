@@ -1,0 +1,96 @@
+A_3:
+  text: Acceptable margin of error has been defined for model outputs
+G_0:
+  supportedBy:
+    - S_0
+  text: The model is deployed safely
+G_1:
+  supportedBy:
+    - Sn_1
+  text: The model is deployed in the environment it was trained for
+G_2:
+  inContextOf:
+    - J_2
+    - A_3
+  supportedBy:
+    - Sn_2
+  text: Model input has been sanitized
+G_3:
+  supportedBy:
+    - S_3
+  text: The model can handle edge cases within a margin of error
+G_3.1:
+  supportedBy:
+    - Sn_3.1
+  text: The model can detect edge cases
+G_3.2:
+  supportedBy:
+    - Sn_3.2
+  text: The model does not perform an unsafe action if an edge case is detected
+G_4:
+  inContextOf:
+    - J_4
+  supportedBy:
+    - Sn_4
+  text: Model performance is continuously monitored in deployment
+G_5:
+  supportedBy:
+    - S_5
+  text: Model updates do not introduce unsafe behavior
+G_5.1:
+  supportedBy:
+    - Sn_5.1
+  text: Each model update is tested against safety criteria
+G_5.2:
+  supportedBy:
+    - Sn_5.2
+  text: Updates are approved before deployment
+J_2:
+  text: Raw and unsanitized input can lead to unexpected behavior or unsafe outputs
+J_4:
+  text: Monitoring ensures emergent issues or drifts are detected early
+S_0:
+  supportedBy:
+    - G_1
+    - G_2
+    - G_3
+    - G_4
+    - G_5
+  text: Argument by demonstrating safety in deployment and operation
+S_3:
+  inContextOf:
+    - A_3
+  supportedBy:
+    - G_3.1
+    - G_3.2
+  text: Argument by demonstrating model behavior under defined limits
+S_5:
+  supportedBy:
+    - G_5.1
+    - G_5.2
+  text: Argument by controlled update and validation procedures
+Sn_1:
+  text: The model is only deployed in environments matching its training data specifications,
+    verified via environment configuration checks and deployment validation tests
+Sn_2:
+  text: All model inputs pass through a validation and sanitation pipeline that enforces
+    type checks, value ranges, and removes invalid or malicious data, following OWASP
+    input validation guidelines
+Sn_3.1:
+  text: Implement an anomaly detection system or confidence scoring that flags inputs
+    outside the distribution of the training data, using statistical or ML-based methods
+    (e.g., Mahalanobis distance or uncertainty estimation)
+Sn_3.2:
+  text: Integrate a fail-safe mechanism that halts model execution or returns a safe
+    default response when input is flagged as an edge case, following NIST AI Risk
+    Management Framework guidelines
+Sn_4:
+  text: Implement logging and automated monitoring of input distribution, output validity,
+    error rates, and anomaly detection alerts; review logs weekly and trigger alerts
+    for abnormal patterns
+Sn_5.1:
+  text: Perform regression testing using a curated safety test suite before deploying
+    updates, following ISO/IEC 25010 software quality standards
+Sn_5.2:
+  text: Implement a change approval workflow requiring review and sign-off by a safety
+    engineer for all model updates

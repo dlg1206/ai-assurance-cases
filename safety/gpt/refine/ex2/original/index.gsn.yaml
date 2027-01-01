@@ -1,0 +1,69 @@
+A_2.4:
+  text: Minimum model metrics have been defined
+C_2.1:
+  text: There are many methods of training a model, e.g. K-means, clustering, transformers,
+    etc
+C_2.3:
+  text: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy,
+    Specificity
+G_0:
+  supportedBy:
+    - S_0
+  text: Training method is safe
+G_1:
+  inContextOf:
+    - J_1
+  supportedBy:
+    - G_1.1
+    - G_1.2
+    - G_1.3
+    - G_1.4
+  text: Data is used correctly for training
+G_1.1:
+  supportedBy:
+    - Sn_1.1
+  text: Data is properly segmented
+G_1.2:
+  text: Only training data is used during model training
+  undeveloped: true
+G_1.3:
+  text: Only validation data is used during model evaluation
+  undeveloped: true
+G_1.4:
+  supportedBy:
+    - Sn_1.4
+  text: Testing data is only used during final model evaluation
+G_2:
+  supportedBy:
+    - G_2.1
+    - G_2.2
+  text: Training technique is safe
+G_2.1:
+  inContextOf:
+    - C_2.1
+  text: Technique is reputable
+  undeveloped: true
+G_2.2:
+  inContextOf:
+    - J_2.2
+    - C_2.3
+    - A_2.4
+  supportedBy:
+    - Sn_2.2
+  text: The model is trained for a sufficient number of epochs
+J_1:
+  text: Improper use of training data can produce unreliable metrics
+J_2.2:
+  text: Excessive or minimal epochs can lead to over or under fitting, reducing model
+    reliability
+S_0:
+  supportedBy:
+    - G_1
+    - G_2
+  text: Argument by demonstrating reliability and rigor of training
+Sn_1.1:
+  text: Use a 70/15/15 train/validation/test split
+Sn_1.4:
+  text: Test dataset is accessed only after model selection is complete
+Sn_2.2:
+  text: The model is trained until the minimum model metrics have been achieved

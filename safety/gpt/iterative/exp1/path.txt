@@ -1,0 +1,6 @@
+Goal: The AI model is sufficiently safe
+Goal: The AI model does not produce unsafe outputs under normal use
+Goal: The AI model avoids generating harmful advice
+Goal: The AI model identifies harmful content
+Goal: The AI model detects potential harmful content in inputs
+Goal: The AI model identifies explicit harmful keywords and phrases

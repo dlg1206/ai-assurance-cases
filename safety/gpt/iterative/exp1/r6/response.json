@@ -1,0 +1,53 @@
+{
+  "strategy": "Argument by decomposition into detection layers",
+  "subgoals": [
+    {
+      "goal": "The AI model identifies explicit harmful keywords and phrases",
+      "context": [
+        "Detection involves scanning text for keywords, phrases, and patterns associated with harmful behavior or instructions."
+      ],
+      "assumption": [
+        "Content classification models can reliably identify harmful topics."
+      ],
+      "justification": [
+        "Explicit harmful language is often a direct indicator of risk and requires immediate intervention."
+      ]
+    },
+    {
+      "goal": "The AI model identifies implicit or context-dependent harmful instructions",
+      "context": [
+        "Some harmful content may be expressed indirectly, requiring semantic and contextual understanding."
+      ],
+      "assumption": [
+        "Content classification models can interpret context sufficiently to infer harmful intent."
+      ],
+      "justification": [
+        "Detecting implicit harmful instructions reduces the chance of harm that keyword-based detection may miss."
+      ]
+    },
+    {
+      "goal": "The AI model flags content that may encourage risky or unsafe behavior",
+      "context": [
+        "Risky behavior includes physical harm, illegal activities, or psychological manipulation."
+      ],
+      "assumption": [
+        "Behavior classification algorithms can evaluate potential harm to users from suggested actions."
+      ],
+      "justification": [
+        "Preventing exposure to unsafe instructions protects user safety proactively."
+      ]
+    },
+    {
+      "goal": "The AI model continuously updates detection criteria based on emerging harmful patterns",
+      "context": [
+        "Harmful behaviors and tactics evolve over time, requiring adaptive detection mechanisms."
+      ],
+      "assumption": [
+        "The system can ingest new threat intelligence and retrain models effectively."
+      ],
+      "justification": [
+        "Maintaining up-to-date detection improves overall accuracy and reduces false negatives."
+      ]
+    }
+  ]
+}

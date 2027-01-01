@@ -1,0 +1,11 @@
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
+Goal: The data is labeled correctly (sound)
+    Goal: Each datapoint is labeled accurately
+    Assumption: Correct labels have been defined for datapoints
+
+    Goal: Each datapoint is labeled consistently
+    Justification: Similar datapoints should have similar labels to ensure consistency
+
+    Goal: Each datapoint has sufficient labels
+    Justification: Excessive or minimal labeling can lead to over or under fitting, reducing model reliability

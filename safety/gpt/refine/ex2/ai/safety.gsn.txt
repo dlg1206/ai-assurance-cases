@@ -1,0 +1,37 @@
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+Goal: Training method is safe
+Strategy: Argument by demonstrating that training data handling and training techniques are controlled, repeatable, and aligned with established machine learning best practices
+
+    Goal: Data is used correctly for training
+    Justification: Incorrect data usage (e.g., leakage between datasets) can invalidate performance metrics and lead to unsafe or misleading model behavior
+    Strategy: Argument by enforcing strict dataset separation and controlled data access
+
+        Goal: Data is properly segmented into training, validation, and test sets
+        Context: Dataset segmentation ensures unbiased evaluation and prevents information leakage
+        Solution: Partition the full dataset using a deterministic process into 70% training, 15% validation, and 15% test sets, as recommended in standard ML practice (e.g., Google Machine Learning Engineering Best Practices)
+
+        Goal: Only training data is used to update model parameters
+        Context: Model parameter updates include gradient descent and backpropagation steps
+        Solution: Configure the training pipeline so that optimizer steps are executed exclusively on the training dataset, enforced by separate data loaders for each dataset split as documented in PyTorch and TensorFlow training guides
+
+        Goal: Only validation data is used for intermediate model evaluation and tuning
+        Context: Validation data is used to guide hyperparameter tuning and early stopping
+        Solution: Restrict validation dataset usage to metric calculation and hyperparameter selection only, with no gradient updates, following validation workflows described in TensorFlow Model Evaluation documentation
+
+        Goal: Test data is used only for final model evaluation
+        Context: Test data provides an unbiased estimate of real-world performance
+        Solution: Enforce access controls so the test dataset is read-only and evaluated only once after model selection is complete, consistent with ISO/IEC 23894 guidance on AI system evaluation
+
+    Goal: Training technique is safe
+    Strategy: Argument by demonstrating that the chosen training approach is established and its execution is controlled
+
+        Goal: Training technique is reputable and well-understood
+        Context: Common training techniques include supervised learning with gradient-based optimization
+        Solution: Select training algorithms that are documented in peer-reviewed literature or widely adopted frameworks (e.g., stochastic gradient descent as implemented in PyTorch or TensorFlow), and reference the corresponding framework documentation
+
+        Goal: The model is trained for an appropriate number of epochs
+        Justification: Too few epochs can cause underfitting, while too many epochs can cause overfitting, reducing reliability
+        Context: Model performance is evaluated using metrics such as False Positive Rate, Recall, Precision, F1 Score, Accuracy, and Specificity
+        Assumption: Minimum acceptable thresholds for all relevant model metrics have been defined prior to training
+        Solution: Apply early stopping based on validation metrics with a predefined patience value, as described in Keras EarlyStopping documentation, and terminate training once metrics meet or exceed the defined thresholds without degradation

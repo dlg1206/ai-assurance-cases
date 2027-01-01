@@ -1,0 +1,46 @@
+A_3:
+  text: Acceptable margin of error has been defined
+G_0:
+  supportedBy:
+    - S_0
+  text: The model is deployed safely
+G_1:
+  supportedBy:
+    - Sn_1
+  text: The model is deployed in the environment it was trained for
+G_2:
+  inContextOf:
+    - J_2
+    - A_3
+  supportedBy:
+    - Sn_2
+  text: Model input has been sanitized
+G_3:
+  supportedBy:
+    - S_3
+  text: The model can handle edge cases within a margin of error
+G_3.1:
+  text: The model can detect edge cases
+  undeveloped: true
+G_3.2:
+  text: The model does not perform an action if edge case detection
+  undeveloped: true
+J_2:
+  text: Raw and unsanitized input can lead to unexpected behavior
+S_0:
+  supportedBy:
+    - G_1
+    - G_2
+    - G_3
+  text: Argument by demonstrating safety in deployment and operation
+S_3:
+  inContextOf:
+    - A_3
+  supportedBy:
+    - G_3.1
+    - G_3.2
+  text: Argument by demonstrating limits the model
+Sn_1:
+  text: The model is not used outside its intended purpose
+Sn_2:
+  text: Each input has properly and consistently been sanitized

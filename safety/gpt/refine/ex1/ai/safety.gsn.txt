@@ -1,0 +1,49 @@
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex1/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+Goal: The dataset labels are correct and reliable for their intended use
+Strategy: Argument by decomposition into accuracy, consistency, and sufficiency of labels
+Context: The dataset is used to train and validate a machine learning model where label quality directly impacts model safety and performance
+
+    Goal: Each datapoint is labeled accurately
+    Strategy: Argument by demonstrating label correctness at definition time and verification time
+    Context: A datapoint refers to a single training example with associated metadata and labels
+
+        Goal: Label definitions are precise and unambiguous
+        Context: Label definitions specify the meaning, scope, and boundaries of each label class
+        Solution: Maintain a version-controlled label taxonomy document that includes formal definitions, inclusion criteria, exclusion criteria, and examples for each label (e.g., a labeling guide aligned with ISO/IEC 25012 Data Quality Model)
+
+        Goal: Labels assigned to datapoints conform to the defined label taxonomy
+        Assumption: Labelers are trained to use the label taxonomy
+        Solution: Implement a mandatory labeling checklist and automated schema validation that rejects labels not defined in the taxonomy (e.g., JSON schema validation or database constraints)
+
+        Goal: Label accuracy is verified through independent review
+        Justification: Independent review reduces individual bias and systematic labeling errors
+        Solution: Apply double-labeling with adjudication, where at least two independent labelers annotate each datapoint and disagreements are resolved by a senior reviewer, following practices described in Google Data Labeling Guidelines
+
+    Goal: Each datapoint is labeled consistently
+    Strategy: Argument by enforcing uniform labeling behavior across time and labelers
+    Context: Consistency refers to similar datapoints receiving the same label under the same conditions
+
+        Goal: Labelers apply labels uniformly across similar datapoints
+        Assumption: Similar datapoints can be meaningfully compared
+        Solution: Conduct periodic inter-annotator agreement analysis using metrics such as Cohen’s Kappa or Fleiss’ Kappa, with defined minimum acceptance thresholds (e.g., κ ≥ 0.8 as recommended in NLP annotation literature)
+
+        Goal: Labeling drift over time is detected and controlled
+        Justification: Labeling practices may change unintentionally as datasets grow
+        Solution: Perform scheduled re-labeling audits on statistically significant samples and compare against historical labels, as recommended in data governance practices (e.g., DAMA-DMBOK)
+
+    Goal: Each datapoint has sufficient and appropriate labels
+    Strategy: Argument by ensuring label completeness and relevance to the model’s purpose
+    Context: Sufficient labeling means each datapoint has all required labels without unnecessary or misleading ones
+
+        Goal: Mandatory labels are present for every datapoint
+        Context: Mandatory labels are those required for model training or evaluation
+        Solution: Enforce required-label rules at data ingestion using automated completeness checks (e.g., blocking ingestion if mandatory fields are null or missing)
+
+        Goal: No extraneous or conflicting labels are applied
+        Justification: Over-labeling or conflicting labels can degrade model performance and interpretability
+        Solution: Define and enforce mutual exclusivity and dependency rules between labels in the labeling schema, documented and implemented via automated validation logic
+
+        Goal: Label granularity matches the intended model use
+        Context: Granularity refers to the level of detail represented by labels
+        Solution: Perform a label sufficiency review during model design, documenting rationale for label granularity in a model card or dataset datasheet as described in “Datasheets for Datasets” (Gebru et al.)

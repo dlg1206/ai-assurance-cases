@@ -1,0 +1,27 @@
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/original:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/gpt/ex2/original/svg:/gsn" gsn-util svg2png -o before.png index.gsn.svg
+
+Goal: Training method is safe
+Strategy: Argument by demonstrating reliability and rigor of training
+
+    Goal: Data is used correctly for training
+    Justification: Improper use of training data can produce unreliable metrics
+        Goal: Data is properly segmented
+        Solution: Use a 70/15/15 train/validation/test split
+
+        Goal: Only training data is used during model training
+
+        Goal: Only validation data is used during model evaluation
+
+        Goal: Testing data is only used during final model evaluation
+        Solution: Test dataset is accessed only after model selection is complete
+
+    Goal: Training technique is safe
+        Goal: Technique is reputable
+        Context: There are many methods of training a model, e.g. K-means, clustering, transformers, etc
+
+        Goal: The model is trained for a sufficient number of epochs
+        Justification: Excessive or minimal epochs can lead to over or under fitting, reducing model reliability
+        Context: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy, Specificity
+        Assumption: Minimum model metrics have been defined
+        Solution: The model is trained until the minimum model metrics have been achieved
