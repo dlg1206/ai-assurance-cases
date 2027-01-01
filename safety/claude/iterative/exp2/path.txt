@@ -1,0 +1,6 @@
+Goal: The AI model is sufficiently safe
+Goal: The AI model produces outputs that do not cause harm to users
+Goal: The AI model does not generate outputs that cause physical harm to users
+Goal: The AI model detects and refuses requests for physically harmful content
+Goal: The AI model accurately identifies requests for self-harm instructions
+Goal: The AI model accurately identifies direct requests for self-harm instructions

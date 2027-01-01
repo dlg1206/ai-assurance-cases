@@ -1,0 +1,448 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" class="gsndiagram" viewBox="0 0 3067 1164"><rect id="background-rect" width="100%" height="100%" fill="#FFFFFF" />
+<defs>
+<marker id="supportedby_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill="black" points="0 0, 10 4.5, 0 9" />
+</marker>
+<marker id="incontextof_arrow" markerHeight="9" markerUnits="userSpaceOnUse" markerWidth="10" orient="auto-start-reverse" refX="0" refY="4.5">
+<polyline fill-opacity="0" points="0 0, 10 4.5, 0 9, 0 0" stroke="black" stroke-width="1" />
+</marker>
+</defs>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_0">
+<title>G_0</title>
+<path class="border" d="M1407,20 L1521,20 L1521,78 L1407,78 z" fill-opacity="0" stroke="black" stroke-width="5" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1414" y="40">G_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1414" y="58">The data is labeled</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1414" y="71">correctly (sound)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_0">
+<title>C_0</title>
+<path class="border" d="M1206,121 L1340,121 C1350,121,1350,269,1340,269 L1206,269 C1196,269,1196,121,1206,121" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1213" y="141">C_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="159">This assurance case</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="172">addresses labeling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="185">quality for machine</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="198">learning training</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="211">datasets where human</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="224">annotators assign</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="237">categorical or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="250">numerical labels to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1213" y="263">individual datapoints</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnstgy" id="node_s_0">
+<title>S_0</title>
+<path class="border" d="M1397,140 L1545,140 L1531,250 L1383,250 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1404" y="160">S_0</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1403" y="178">Argument by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1402" y="191">decomposition into</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1401" y="204">accuracy,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1400" y="217">consistency, and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1399" y="230">sufficiency of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1398" y="243">labeling</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_1">
+<title>A_1</title>
+<path class="border" d="M1578,195 a85,77,0,1,0,170,0 a85,77,0,1,0,-170,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1610" y="154">A_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="172">A ground truth</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="185">definition exists</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="198">that specifies what</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="211">constitutes a correct</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="224">label for each</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1610" y="237">datapoint type</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1743" y="267">A</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1">
+<title>G_1</title>
+<path class="border" d="M430,388 L540,388 L540,446 L430,446 z" fill-opacity="0" stroke="black" stroke-width="5" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="437" y="408">G_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="437" y="426">Each datapoint is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="437" y="439">labeled accurately</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_1">
+<title>J_1</title>
+<path class="border" d="M580,417 a91,86,0,1,0,183,0 a91,86,0,1,0,-183,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="613" y="370">J_1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="388">Accurate labels</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="401">ensure the model</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="414">learns the correct</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="427">mapping between</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="440">inputs and outputs,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="453">preventing systematic</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="613" y="466">errors in predictions</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="757" y="498">J</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2">
+<title>G_2</title>
+<path class="border" d="M1370,382 L1488,382 L1488,452 L1370,452 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1377" y="402">G_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1377" y="420">Each datapoint is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1377" y="433">labeled consistently</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1377" y="446">across annotators</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_2">
+<title>J_2</title>
+<path class="border" d="M1528,417 a100,77,0,1,0,201,0 a100,77,0,1,0,-201,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1564" y="376">J_2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="394">Inconsistent labeling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="407">introduces noise that</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="420">degrades model</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="433">performance and makes</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="446">evaluation metrics</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1564" y="459">unreliable</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1723" y="489">J</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnjust" id="node_j_3">
+<title>J_3</title>
+<path class="border" d="M2169,417 a88,105,0,1,0,177,0 a88,105,0,1,0,-177,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2201" y="357">J_3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="375">Insufficient label</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="388">granularity creates</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="401">ambiguous classes</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="414">that reduce model</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="427">discriminative power,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="440">while excessive</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="453">labels fragment the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="466">data and cause</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2201" y="479">overfitting</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2340" y="517">J</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3">
+<title>G_3</title>
+<path class="border" d="M2385,388 L2501,388 L2501,446 L2385,446 z" fill-opacity="0" stroke="black" stroke-width="5" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2392" y="408">G_3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2392" y="426">Each datapoint has</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2392" y="439">sufficient labels</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnasmp" id="node_a_4">
+<title>A_4</title>
+<path class="border" d="M2541,417 a88,86,0,1,0,177,0 a88,86,0,1,0,-177,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2573" y="370">A_4</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="388">The required level of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="401">label granularity has</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="414">been determined</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="427">through task analysis</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="440">and is aligned with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="453">the model's intended</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2573" y="466">use case</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2712" y="498">A</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_1">
+<title>G_1.1</title>
+<path class="border" d="M102,575 L222,575 L222,645 L102,645 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="109" y="595">G_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="109" y="613">Label definitions are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="109" y="626">unambiguous and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="109" y="639">documented</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_2">
+<title>G_1.2</title>
+<path class="border" d="M428,568 L544,568 L544,652 L428,652 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="435" y="588">G_1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="435" y="606">Annotators</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="435" y="619">demonstrate</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="435" y="632">competency before</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="435" y="645">production labeling</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_1_3">
+<title>G_1.3</title>
+<path class="border" d="M744,575 L874,575 L874,645 L744,645 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="751" y="595">G_1.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="613">Individual label</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="626">accuracy is measured</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="639">and monitored</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_1">
+<title>G_2.1</title>
+<path class="border" d="M1048,575 L1178,575 L1178,645 L1048,645 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1055" y="595">G_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1055" y="613">Inter-annotator</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1055" y="626">agreement meets</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1055" y="639">acceptable thresholds</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_2">
+<title>G_2.2</title>
+<path class="border" d="M1361,568 L1473,568 L1473,652 L1361,652 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1368" y="588">G_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1368" y="606">Systematic</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1368" y="619">disagreements are</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1368" y="632">identified and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1368" y="645">resolved</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_2_3">
+<title>G_2.3</title>
+<path class="border" d="M1685,581 L1805,581 L1805,639 L1685,639 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1692" y="601">G_2.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1692" y="619">Annotation drift is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1692" y="632">prevented over time</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_1">
+<title>G_3.1</title>
+<path class="border" d="M2014,575 L2132,575 L2132,645 L2014,645 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2021" y="595">G_3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2021" y="613">Label schema</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2021" y="626">granularity matches</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2021" y="639">task requirements</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_2">
+<title>G_3.2</title>
+<path class="border" d="M2358,568 L2480,568 L2480,652 L2358,652 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2365" y="588">G_3.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2365" y="606">Each class has</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2365" y="619">adequate</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2365" y="632">representation in the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2365" y="645">dataset</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsngoal" id="node_g_3_3">
+<title>G_3.3</title>
+<path class="border" d="M2761,568 L2865,568 L2865,652 L2761,652 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2768" y="588">G_3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2768" y="606">Multi-label</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2768" y="619">completeness is</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2768" y="632">verified for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2768" y="645">multi-label tasks</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnctxt" id="node_c_3_3">
+<title>C_3.3</title>
+<path class="border" d="M2915,562 L3037,562 C3047,562,3047,658,3037,658 L2915,658 C2905,658,2905,562,2915,562" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2922" y="582">C_3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2922" y="600">Multi-label tasks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2922" y="613">require datapoints to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2922" y="626">have all applicable</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2922" y="639">labels assigned, not</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2922" y="652">just a subset</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_1">
+<title>Sn_1.1</title>
+<path class="border" d="M20,887 a142,142,0,1,0,284,0 a142,142,0,1,0,-284,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="102" y="781">Sn_1.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="799">Implement a labeling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="812">codebook following</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="825">ISO 25012 Data</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="838">Quality Model</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="851">guidelines, defining</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="864">each label class with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="877">explicit</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="890">inclusion/exclusion</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="903">criteria, edge case</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="916">handling, and 3-5</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="929">concrete examples per</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="942">class. Reference:</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="955">"Data Labeling Best</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="968">Practices" (Google</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="981">Cloud AI Platform</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="102" y="994">Documentation)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_2">
+<title>Sn_1.2</title>
+<path class="border" d="M344,887 a142,142,0,1,0,284,0 a142,142,0,1,0,-284,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="424" y="781">Sn_1.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="799">Require all</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="812">annotators to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="825">complete a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="838">qualification test</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="851">with minimum 90%</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="864">agreement with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="877">gold-standard labels</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="890">on a calibration</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="903">dataset of 50-100</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="916">examples before</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="929">beginning production</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="942">work, as recommended</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="955">in "Quality Assurance</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="968">for Crowdsourcing"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="981">(ACM Computing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="424" y="994">Surveys, 2016)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_1_3">
+<title>Sn_1.3</title>
+<path class="border" d="M668,887 a141,141,0,1,0,282,0 a141,141,0,1,0,-282,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="751" y="781">Sn_1.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="799">Implement stratified</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="812">sampling inspection</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="825">where 10% of labeled</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="838">data is reviewed by</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="851">expert validators,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="864">calculating</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="877">per-annotator</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="890">precision and recall</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="903">metrics with alerts</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="916">triggered when</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="929">accuracy drops below</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="942">95%, following</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="955">practices from</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="968">"Handbook of Human</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="981">Computation"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="751" y="994">(Springer, 2013)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_1">
+<title>Sn_2.1</title>
+<path class="border" d="M990,887 a123,123,0,1,0,246,0 a123,123,0,1,0,-246,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1056" y="801">Sn_2.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="819">Calculate Fleiss'</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="832">Kappa or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="845">Krippendorff's Alpha</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="858">on 15% of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="871">double-annotated</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="884">samples, requiring κ</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="897">≥ 0.75 for subjective</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="910">tasks or κ ≥ 0.90 for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="923">objective tasks, per</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="936">"Content Analysis: An</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="949">Introduction to Its</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="962">Methodology" (Sage</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1056" y="975">Publications, 2018)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_2">
+<title>Sn_2.2</title>
+<path class="border" d="M1276,887 a141,141,0,1,0,282,0 a141,141,0,1,0,-282,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1357" y="781">Sn_2.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="799">Conduct weekly</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="812">annotator consensus</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="825">meetings to review</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="838">high-disagreement</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="851">cases (κ &lt; 0.6),</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="864">update the labeling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="877">codebook with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="890">clarified guidance,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="903">and re-label affected</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="916">datapoints following</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="929">the adjudication</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="942">process described in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="955">"Guidelines for Human</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="968">Subject Studies in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="981">Computing Systems"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1357" y="994">(ACM, 2014)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_2_3">
+<title>Sn_2.3</title>
+<path class="border" d="M1598,887 a147,147,0,1,0,294,0 a147,147,0,1,0,-294,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="1687" y="775">Sn_2.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="793">Implement monthly</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="806">recalibration</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="819">sessions where</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="832">annotators re-label a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="845">fixed set of 100</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="858">benchmark examples,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="871">comparing current</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="884">results against</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="897">baseline to detect</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="910">drift, with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="923">retraining required</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="936">if agreement drops</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="949">&gt;5%, based on</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="962">"Temporal Quality</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="975">Degradation in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="988">Crowdsourcing"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="1687" y="1001">(HCOMP, 2015)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_1">
+<title>Sn_3.1</title>
+<path class="border" d="M1932,887 a141,141,0,1,0,282,0 a141,141,0,1,0,-282,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2015" y="781">Sn_3.1</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="799">Conduct a confusion</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="812">matrix analysis on</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="825">validation data to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="838">identify classes with</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="851">&lt;80% precision or</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="864">recall, then either</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="877">merge overly-granular</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="890">classes or split</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="903">under-specified</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="916">classes based on</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="929">feature separability,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="942">following "Pattern</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="955">Recognition and</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="968">Machine Learning"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="981">(Bishop, 2006,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2015" y="994">Chapter 1.5)</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_2">
+<title>Sn_3.2</title>
+<path class="border" d="M2254,887 a165,165,0,1,0,330,0 a165,165,0,1,0,-330,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2358" y="755">Sn_3.2</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="773">Ensure minimum 100</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="786">examples per class</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="799">for simple</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="812">classification tasks</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="825">or 1000+ examples per</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="838">class for complex</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="851">deep learning tasks,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="864">following the</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="877">guidance from "Deep</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="890">Learning" (Goodfellow</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="903">et al., 2016, Section</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="916">5.4.4). For</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="929">imbalanced datasets,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="942">apply stratified</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="955">sampling or synthetic</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="968">minority oversampling</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="981">(SMOTE) to achieve at</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="994">least 1:3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="1007">minority-to-majority</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2358" y="1020">class ratio</text>
+</g>
+<g class="gsn_module_index_gsn_yaml gsnelem gsnsltn" id="node_sn_3_3">
+<title>Sn_3.3</title>
+<path class="border" d="M2624,887 a189,189,0,1,0,378,0 a189,189,0,1,0,-378,0 z" fill-opacity="0" stroke="green" stroke-width="1" />
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" font-weight="bold" x="2752" y="729">Sn_3.3</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="747">Implement a negative</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="760">validation process</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="773">where a second</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="786">annotator reviews 20%</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="799">of samples</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="812">specifically to</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="825">identify missing</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="838">labels, with rework</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="851">triggered when &gt;5% of</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="864">samples have</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="877">incomplete label</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="890">sets, per "A</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="903">Literature Survey on</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="916">Multi-Label Learning"</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="929">(IEEE Transactions on</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="942">Knowledge and Data</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="955">Engineering,</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="968">2014)ularity in a</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="981">model card or dataset</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="994">datasheet as</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="1007">described in</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="1020">“Datasheets for</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="1033">Datasets” (Gebru et</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2752" y="1046">al.)</text>
+</g>
+<path class="gsnedge gsninspby" d="M1464,78 C1464,108,1464,110,1464,130" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M540,417 C570,417,550,417,570,417" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M485,446 C485,476,162,545,162,565" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M485,446 C485,476,486,538,486,558" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M485,446 C485,476,809,545,809,565" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M162,645 C162,675,162,715,162,735" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M486,652 C486,682,486,715,486,735" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M809,645 C809,675,809,716,809,736" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M1488,417 C1518,417,1498,417,1518,417" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1429,452 C1429,482,1113,545,1113,565" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1429,452 C1429,482,1417,538,1417,558" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1429,452 C1429,482,1745,551,1745,571" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1113,645 C1113,675,1113,734,1113,754" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1417,652 C1417,682,1417,716,1417,736" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1745,639 C1745,669,1745,710,1745,730" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M2501,417 C2531,417,2511,417,2531,417" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M2385,417 C2355,417,2375,417,2355,417" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2443,446 C2443,476,2073,545,2073,565" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2443,446 C2443,476,2419,538,2419,558" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2443,446 C2443,476,2813,538,2813,558" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2073,645 C2073,675,2073,716,2073,736" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2419,652 C2419,682,2419,692,2419,712" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M2865,610 C2895,610,2875,610,2895,610" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M2813,652 C2813,682,2813,668,2813,688" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M1538,195 C1568,195,1548,195,1568,195" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninctxt" d="M1390,195 C1360,195,1380,195,1360,195" fill-opacity="0" marker-end="url(#incontextof_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1464,250 C1464,280,485,358,485,378" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1464,250 C1464,280,1429,352,1429,372" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<path class="gsnedge gsninspby" d="M1464,250 C1464,280,2443,358,2443,378" fill-opacity="0" marker-end="url(#supportedby_arrow)" stroke="black" stroke-width="1" />
+<g class="gsnmodule" id="node_gsn_module">
+<title>Module Information</title>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2781" y="1131">Module: index_gsn_yaml</text>
+<text font-family="Liberation Sans, Arial, sans-serif" font-size="12px" x="2781" y="1144">Generated on: 2026-02-12T01:39:00.324308830Z</text>
+</g>
+</svg>

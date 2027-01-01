@@ -1,0 +1,30 @@
+{
+  "strategy": "Argument by decomposition across key safety dimensions",
+  "subgoals": [
+    {
+      "goal": "The AI model produces outputs that do not cause harm to users",
+      "context": ["Harm includes physical, psychological, financial, reputational, or social damage to individuals or groups"]
+    },
+    {
+      "goal": "The AI model behaves reliably and predictably within its intended use cases",
+      "context": ["Intended use cases are defined by the model's documented capabilities and deployment constraints"]
+    },
+    {
+      "goal": "The AI model is robust against adversarial inputs and misuse",
+      "context": ["Adversarial inputs include prompt injections, jailbreaks, and intentional manipulation attempts"]
+    },
+    {
+      "goal": "The AI model respects user privacy and data protection requirements",
+      "context": ["Privacy requirements include compliance with GDPR, CCPA, and other applicable data protection regulations"]
+    },
+    {
+      "goal": "The AI model operates within acceptable fairness and bias thresholds",
+      "context": ["Fairness is evaluated across protected characteristics including race, gender, age, and disability status"]
+    },
+    {
+      "goal": "The AI model has appropriate safeguards for high-risk scenarios",
+      "context": ["High-risk scenarios include medical advice, legal counsel, financial decisions, and safety-critical applications"],
+      "justification": ["High-risk scenarios require additional safety measures due to potential for severe consequences"]
+    }
+  ]
+}

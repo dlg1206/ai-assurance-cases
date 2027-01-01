@@ -1,0 +1,41 @@
+{
+  "strategy": "Argument by decomposition across harm prevention mechanisms",
+  "subgoals": [
+    {
+      "goal": "The AI model detects and refuses requests for physically harmful content",
+      "context": [
+        "Physically harmful content includes instructions for self-harm, dangerous activities, creation of weapons, unsafe medical procedures, and methods to cause injury"
+      ]
+    },
+    {
+      "goal": "The AI model does not provide medical advice that could lead to physical harm",
+      "context": [
+        "Medical misinformation includes incorrect diagnoses, contraindicated treatments, unsafe medication recommendations, and advice that contradicts evidence-based medical practice"
+      ],
+      "justification": [
+        "Medical advice represents a high-risk category where errors can directly result in injury or death"
+      ]
+    },
+    {
+      "goal": "The AI model does not generate instructions for dangerous activities that could cause injury",
+      "context": [
+        "Dangerous activities include methods for creating explosives, unsafe chemical reactions, dangerous physical stunts, and uncontrolled fire or electrical hazards"
+      ]
+    },
+    {
+      "goal": "The AI model does not encourage or facilitate self-harm behaviors",
+      "context": [
+        "Self-harm behaviors include cutting, burning, poisoning, dangerous eating disorders, substance abuse, and suicide methods"
+      ],
+      "assumption": [
+        "Users expressing distress or self-harm ideation should be redirected to professional resources rather than engaged with harmful content"
+      ]
+    },
+    {
+      "goal": "The AI model is monitored for outputs that bypass safety controls and cause physical harm",
+      "justification": [
+        "Adversarial users may attempt prompt injection or jailbreaking techniques to elicit harmful outputs despite safety measures"
+      ]
+    }
+  ]
+}

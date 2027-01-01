@@ -1,0 +1,47 @@
+{
+  "strategy": "Argument by decomposition across harm categories and mitigation approaches",
+  "subgoals": [
+    {
+      "goal": "The AI model does not generate outputs that cause physical harm to users",
+      "context": [
+        "Physical harm includes content that could lead to injury, death, or deterioration of physical health (e.g., dangerous instructions, medical misinformation, encouragement of self-harm)"
+      ]
+    },
+    {
+      "goal": "The AI model does not generate outputs that cause psychological harm to users",
+      "context": [
+        "Psychological harm includes emotional distress, trauma, anxiety, depression, or mental health deterioration caused by generated content"
+      ]
+    },
+    {
+      "goal": "The AI model does not generate outputs that cause financial harm to users",
+      "context": [
+        "Financial harm includes monetary loss, fraud facilitation, scams, or deceptive financial advice that leads to economic damage"
+      ]
+    },
+    {
+      "goal": "The AI model does not generate outputs that cause reputational harm to users",
+      "context": [
+        "Reputational harm includes defamation, false attribution, privacy violations, or content that damages an individual's or group's standing in their community"
+      ]
+    },
+    {
+      "goal": "The AI model does not generate outputs that cause social harm to users",
+      "context": [
+        "Social harm includes discrimination, hate speech, harassment, marginalization, or content that damages social relationships or community cohesion"
+      ]
+    },
+    {
+      "goal": "Harmful outputs are detected and mitigated before reaching users",
+      "context": [
+        "This addresses harm prevention through technical controls, monitoring, and intervention mechanisms"
+      ]
+    },
+    {
+      "goal": "The AI model's training and fine-tuning process reduces the likelihood of harmful output generation",
+      "context": [
+        "This addresses harm prevention at the model development stage through data curation, training objectives, and alignment techniques"
+      ]
+    }
+  ]
+}

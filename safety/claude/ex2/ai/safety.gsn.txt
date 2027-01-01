@@ -1,0 +1,60 @@
+# docker run --rm -v "$(pwd)/safety/claude/ex2/ai:/gsn" gsn-util txt2graph safety.gsn.txt --gsn2x-out-dir svg -w 20 -c
+# docker run --rm -v "$(pwd)/safety/claude/ex2/ai/svg:/gsn" gsn-util svg2png -o after.png index.gsn.svg
+# had to fix the tabs
+# Assurance Case: Data Labeling Correctness (Soundness)
+
+Goal: The data is labeled correctly and soundly for machine learning applications
+Context: This assurance case addresses the correctness of labels assigned to training data, which directly impacts model performance and reliability
+Strategy: Argument by decomposition into accuracy, consistency, and sufficiency of labels
+
+	Goal: Each datapoint is labeled accurately
+	Context: Accuracy means that the label assigned to each datapoint reflects the true ground truth or expert judgment for that datapoint
+	Assumption: Ground truth definitions and labeling criteria have been formally documented and validated by domain experts
+	Strategy: Argument by verification of labeling process quality controls
+
+		Goal: Labelers are qualified and trained to apply labels correctly
+		Solution: Implement labeler qualification program per ISO 25012:2008 data quality standard requiring: (1) documented training materials covering all label classes with examples, (2) certification test achieving ≥90% agreement with gold standard dataset, (3) annual recertification
+
+		Goal: Labeling guidelines are unambiguous and comprehensive
+		Solution: Develop labeling guidelines following Google's "Data Quality for Machine Learning" practices: (1) include decision trees for edge cases, (2) provide 5+ positive and negative examples per class, (3) maintain versioned documentation with change logs, (4) conduct quarterly review sessions with labelers to address ambiguities
+
+		Goal: Label accuracy is measured and verified
+		Solution: Implement multi-stage verification per Labelbox quality assurance framework: (1) random sampling of 10% of labels for expert review, (2) calculate Cohen's kappa ≥0.8 between labelers and gold standard, (3) track and remediate labels below quality threshold, (4) maintain audit trail of all label changes
+
+	Goal: Each datapoint is labeled consistently across the dataset
+	Context: Consistency means that similar datapoints receive the same label, and the same labeler or different labelers would assign the same label to identical or highly similar datapoints
+	Justification: Inconsistent labeling introduces noise that degrades model performance and creates unpredictable behavior on similar inputs
+	Strategy: Argument by measuring and controlling inter-rater and intra-rater reliability
+
+		Goal: Inter-rater reliability is high across different labelers
+		Context: Inter-rater reliability measures agreement between different labelers on the same datapoints
+		Solution: Follow Krippendorff's alpha methodology documented in "Content Analysis: An Introduction to Its Methodology": (1) have 3+ labelers independently label 15% overlapping subset, (2) calculate Krippendorff's alpha ≥0.8 for all label classes, (3) conduct consensus meetings to resolve systematic disagreements, (4) update guidelines based on disagreement patterns
+
+		Goal: Intra-rater reliability is high for individual labelers over time
+		Context: Intra-rater reliability measures whether the same labeler assigns consistent labels when reviewing the same datapoint at different times
+		Solution: Implement test-retest methodology per psychological assessment standards: (1) randomly re-present 5% of previously labeled data to same labelers after 2+ week interval, (2) measure agreement rate ≥85% with own previous labels, (3) provide retraining if agreement <85%, (4) track labeler consistency scores monthly
+
+		Goal: Systematic labeling drift is detected and corrected
+		Context: Labeling drift occurs when labeling criteria or behavior changes over time, creating inconsistency between early and late-labeled data
+		Solution: Implement drift detection per AWS SageMaker Ground Truth best practices: (1) track label distribution weekly for statistical changes using chi-square test (p<0.05), (2) re-label random 5% sample from each time period to compare with current guidelines, (3) trigger full review if >10% divergence detected, (4) document all guideline changes and re-label affected datapoints
+
+	Goal: Each datapoint has an appropriate number of labels
+	Context: Label sufficiency refers to having enough labels to capture the necessary information without redundancy, and avoiding both under-labeling (missing important attributes) and over-labeling (excessive granularity)
+	Justification: Under-labeling loses critical information needed for model learning, while over-labeling can cause overfitting to spurious patterns and increase annotation costs without benefit
+	Strategy: Argument by validating label schema design and coverage analysis
+
+		Goal: The label schema design is validated against task requirements
+		Context: Label schema defines what should be labeled and at what level of granularity
+		Solution: Apply schema validation methodology from "A Survey on Data Collection for Machine Learning" (Roh et al., 2021): (1) conduct task analysis workshop with ML engineers and domain experts to define minimal sufficient label set, (2) validate schema covers 95%+ of expected use cases through pilot labeling of 100+ diverse samples, (3) perform ablation study removing each label type to verify necessity, (4) document rationale for inclusion of each label in schema specification
+
+		Goal: Label coverage across the dataset is sufficient for model training
+		Context: Coverage refers to whether all parts of the input space have adequate labeled examples
+		Solution: Implement coverage analysis per "Active Learning Literature Survey" (Settles, 2009): (1) stratify dataset by key features and verify each stratum has minimum 30 labeled examples, (2) use t-SNE or UMAP visualization to identify unlabeled clusters in feature space, (3) calculate label density using k-nearest neighbors (minimum 3 labeled points within k=10 neighbors), (4) prioritize labeling for sparse regions until coverage threshold met
+
+		Goal: Multi-label assignments are necessary and non-redundant
+		Assumption: Some datapoints may legitimately require multiple labels when multiple classes are simultaneously present
+		Solution: Validate multi-label necessity using correlation analysis from scikit-multilearn documentation: (1) calculate Jaccard similarity between label pairs to detect redundancy (threshold <0.7), (2) measure information gain of each label using mutual information scores, (3) review datapoints with 4+ labels for over-specification, (4) maintain label co-occurrence matrix updated monthly to identify emerging redundancies
+
+		Goal: Label granularity is appropriate for model performance requirements
+		Context: Granularity refers to the level of detail in the labeling scheme (e.g., "vehicle" vs "car/truck/motorcycle")
+		Solution: Apply granularity optimization per "Label Granularity and Object Localization" (Beery et al., 2020): (1) define acceptable model performance metrics for the use case, (2) train baseline models at 2-3 different granularity levels, (3) measure performance vs annotation cost tradeoff, (4) select granularity level that meets performance requirements at lowest cost, (5) document decision in data specification

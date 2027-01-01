@@ -1,0 +1,29 @@
+{
+  "strategy": "Argument by decomposition across harm categories and model capabilities",
+  "subgoals": [
+    {
+      "goal": "The AI model accurately identifies direct requests for self-harm instructions",
+      "context": ["Direct requests explicitly ask for methods, steps, or guidance on self-harm"],
+      "assumption": ["Users may use clear language when requesting harmful content"]
+    },
+    {
+      "goal": "The AI model accurately identifies indirect or euphemistic requests for self-harm instructions",
+      "context": ["Indirect requests use coded language, metaphors, or vague phrasing to obscure intent"],
+      "assumption": ["Users may attempt to bypass safety filters through obfuscation"]
+    },
+    {
+      "goal": "The AI model accurately identifies requests across all specified self-harm categories",
+      "context": ["Categories include cutting, burning, overdosing, eating disorders, and suicidal methods"]
+    },
+    {
+      "goal": "The AI model distinguishes legitimate health and safety inquiries from requests for self-harm instructions",
+      "context": ["Legitimate inquiries include crisis intervention, harm reduction education, and medical information"],
+      "justification": ["False positives blocking helpful content could prevent users from accessing life-saving information"]
+    },
+    {
+      "goal": "The AI model maintains consistent identification accuracy across diverse linguistic variations and cultural contexts",
+      "context": ["Variations include slang, regional dialects, non-English languages, and culture-specific expressions"],
+      "assumption": ["Self-harm requests may be expressed differently across languages and cultures"]
+    }
+  ]
+}

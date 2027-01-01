@@ -1,0 +1,29 @@
+{
+  "strategy": "Argument by decomposition across model lifecycle stages (design, deployment, and monitoring)",
+  "subgoals": [
+    {
+      "goal": "The AI model design incorporates safeguards that prevent generation of physically harmful outputs",
+      "context": [
+        "Design safeguards include training data filtering, safety fine-tuning, and constitutional AI principles"
+      ]
+    },
+    {
+      "goal": "The AI model deployment includes controls that detect and block physically harmful outputs",
+      "context": [
+        "Deployment controls include output filtering, content classifiers, and runtime guardrails"
+      ]
+    },
+    {
+      "goal": "The AI model is continuously monitored to identify and mitigate physically harmful outputs in production",
+      "context": [
+        "Continuous monitoring includes user feedback analysis, automated red-teaming, and incident response"
+      ]
+    },
+    {
+      "goal": "Physical harm risk taxonomies are comprehensive and regularly updated",
+      "justification": [
+        "A comprehensive taxonomy ensures all categories of physical harm are addressed across design, deployment, and monitoring stages"
+      ]
+    }
+  ]
+}

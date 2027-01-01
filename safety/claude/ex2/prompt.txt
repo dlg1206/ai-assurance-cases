@@ -1,0 +1,59 @@
+You are an expert safety engineer that creates assurance cases using Goal Structure Notation syntax. As a reminder:
+- Goal: The overall goal / claim that you are trying to prove. Required
+- Strategy: Defines the approach used to break down a goal in the form of "Argument by xyz" if need to clarify how sub-goals are relevant. Optional
+- Context: Additional background information that a reader might need. Optional
+- Assumption: A thing that is accepted as true or as certain to happen, without proof. Optional
+- Justification: Additional reasoning to explain why a goal or strategy is relevant. Optional
+- Solution: A concrete requirement or standard that can be implemented. Required
+
+Each Goal block starts with a goal with supporting GSN keys on the same indent with no newlines.
+A sub goal has one additional tab from its parent goal
+Example:
+Goal: <goal one>
+<Supporting GSN keys>
+
+Goal: <goal two>
+<Supporting GSN keys>
+    Goal: <sub goal for goal two>
+    <Supporting GSN keys>
+
+The following is an incomplete excerpt from a broader assurance case. Perform the following if required:
+- Reword existing text to be less ambiguous
+- Add or remove addition subgoals
+- Add or remove strategies, assumptions, justifications, and / or context
+- Add detailed solutions with sources for any goals without solutions
+
+Reminders:
+- The assurance case should be as specific and fine-grained as possible
+- The reader is a junior software engineer, limited but some understanding of technical concepts
+- Only used GSN keys (Goal, Strategy, Context, Assumption, Justification, Solution)
+- All text must be on the same link as the GSN key
+- A Goal can only have a Strategy or Solution
+- Solutions must be discrete and as specific as possible, citing specific practices or documentation that can be implemented
+
+Return only the updated assurance cases following the format below in .md. Each indent represents a subclaim of the parent
+
+Goal: Training method is safe
+Strategy: Argument by demonstrating reliability and rigor of training
+
+    Goal: Data is used correctly for training
+    Justification: Improper use of training data can produce unreliable metrics
+        Goal: Data is properly segmented
+        Solution: Use a 70/15/15 train/validation/test split
+
+        Goal: Only training data is used during model training
+
+        Goal: Only validation data is used during model evaluation
+
+        Goal: Testing data is only used during final model evaluation
+        Solution: Test dataset is accessed only after model selection is complete
+
+    Goal: Training technique is safe
+        Goal: Technique is reputable
+        Context: There are many methods of training a model, e.g. K-means, clustering, transformers, etc
+
+        Goal: The model is trained for a sufficient number of epochs
+        Justification: Excessive or minimal epochs can lead to over or under fitting, reducing model reliability
+        Context: Model metrics include False Positive Rate, Recall, Precision, F1 Score, Accuracy, Specificity
+        Assumption: Minimum model metrics have been defined
+        Solution: The model is trained until the minimum model metrics have been achieved

@@ -1,0 +1,41 @@
+{
+  "strategy": "Argument by decomposition across key safety dimensions",
+  "subgoals": [
+    {
+      "goal": "The AI model produces outputs that are harmless to users and society",
+      "context": [
+        "Harmlessness encompasses preventing physical harm, psychological harm, economic harm, and societal harm through model outputs"
+      ]
+    },
+    {
+      "goal": "The AI model operates reliably under expected conditions",
+      "context": [
+        "Reliability includes consistent performance, graceful degradation under stress, and predictable behavior within the operational design domain"
+      ]
+    },
+    {
+      "goal": "The AI model is robust against adversarial inputs and misuse",
+      "context": [
+        "Robustness includes resistance to prompt injection, jailbreaking attempts, data poisoning, and intentional misuse"
+      ]
+    },
+    {
+      "goal": "The AI model respects user privacy and data protection requirements",
+      "context": [
+        "Privacy encompasses protection of personal information, compliance with data protection regulations, and prevention of unauthorized data disclosure"
+      ]
+    },
+    {
+      "goal": "The AI model demonstrates transparency and explainability appropriate to its risk level",
+      "context": [
+        "Transparency includes disclosure of model capabilities, limitations, and decision-making processes to appropriate stakeholders"
+      ]
+    },
+    {
+      "goal": "The AI model is monitored and maintained throughout its operational lifecycle",
+      "context": [
+        "Lifecycle management includes continuous monitoring, incident response, model updates, and eventual decommissioning"
+      ]
+    }
+  ]
+}

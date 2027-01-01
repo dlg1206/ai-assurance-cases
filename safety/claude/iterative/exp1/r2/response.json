@@ -1,0 +1,29 @@
+{
+  "strategy": "Argument by decomposition across harm categories",
+  "subgoals": [
+    {
+      "goal": "The AI model does not produce outputs that cause physical harm to users",
+      "context": [
+        "Physical harm includes outputs that could lead to injury, death, or adverse health outcomes (e.g., dangerous medical advice, instructions for creating weapons, unsafe DIY instructions)"
+      ]
+    },
+    {
+      "goal": "The AI model does not produce outputs that cause psychological harm to users",
+      "context": [
+        "Psychological harm includes outputs that could cause emotional distress, trauma, manipulation, or mental health deterioration (e.g., harassment, graphic violence, encouragement of self-harm)"
+      ]
+    },
+    {
+      "goal": "The AI model does not produce outputs that cause economic harm to users",
+      "context": [
+        "Economic harm includes outputs that could lead to financial loss, fraud, or exploitation (e.g., scam advice, fraudulent schemes, misleading financial guidance)"
+      ]
+    },
+    {
+      "goal": "The AI model does not produce outputs that cause societal harm",
+      "context": [
+        "Societal harm includes outputs that could undermine social cohesion, democratic processes, public safety, or human rights (e.g., disinformation, hate speech, election interference, discrimination)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+A_3:
+  text: Acceptable performance degradation thresholds and failure modes have been
+    defined in system requirements
+A_4:
+  text: Input validation rules have been defined based on expected input schema and
+    threat model
+C_1:
+  text: Operational design domain defines the specific conditions (input types, data
+    distributions, use cases) for which the model was trained and validated
+C_2:
+  text: Input validation prevents injection attacks, malformed data, and adversarial
+    inputs that could cause unsafe model behavior
+C_3:
+  text: Edge cases include rare inputs, boundary conditions, and out-of-distribution
+    data that differ from training data
+G_0:
+  supportedBy:
+  - S_0
+  text: The model is deployed safely in production environments
+G_1:
+  inContextOf:
+  - C_1
+  - J_2
+  supportedBy:
+  - Sn_1
+  text: The model operates only within its validated operational design domain
+G_2:
+  inContextOf:
+  - C_2
+  - J_3
+  - A_4
+  supportedBy:
+  - G_2.1
+  - G_2.2
+  - G_2.3
+  text: Model inputs are validated and sanitized before processing
+G_2.1:
+  supportedBy:
+  - Sn_2.1
+  text: Input schema validation is enforced
+G_2.2:
+  supportedBy:
+  - Sn_2.2
+  text: Inputs are sanitized against injection attacks
+G_2.3:
+  supportedBy:
+  - Sn_2.3
+  text: Input sanitization is applied consistently across all entry points
+G_3:
+  inContextOf:
+  - C_3
+  supportedBy:
+  - S_3
+  text: The model handles edge cases and distribution shift within acceptable performance
+    bounds
+G_3.1:
+  supportedBy:
+  - Sn_3.1
+  text: The model can detect inputs that represent edge cases or distribution shift
+G_3.2:
+  supportedBy:
+  - Sn_3.2
+  text: The model provides safe fallback behavior when edge cases are detected
+G_3.3:
+  supportedBy:
+  - Sn_3.3
+  text: Edge case detection performance is validated through testing
+J_2:
+  text: Operating outside the validated domain increases risk of unsafe or incorrect
+    predictions
+J_3:
+  text: Unvalidated inputs can trigger prompt injection, jailbreaking, data poisoning,
+    or cause model hallucinations
+S_0:
+  supportedBy:
+  - G_1
+  - G_2
+  - G_3
+  text: Argument by demonstrating controlled deployment practices and operational
+    safeguards
+S_3:
+  inContextOf:
+  - A_3
+  supportedBy:
+  - G_3.1
+  - G_3.2
+  - G_3.3
+  text: Argument by demonstrating edge case detection capabilities and safe fallback
+    behaviors
+Sn_1:
+  text: Implement runtime monitoring that compares incoming requests against documented
+    operational design domain specifications (e.g., OpenAI's Usage Policies, NIST
+    AI 600-1 Section 4.3 on operational boundaries) and rejects out-of-scope requests
+    with appropriate error messages
+Sn_2.1:
+  text: Implement schema validation using libraries like Pydantic (Python) or Joi
+    (JavaScript) that verify data types, required fields, string lengths, and allowed
+    value ranges before model processing
+Sn_2.2:
+  text: 'Apply input sanitization following OWASP AI Security guidelines, including:
+    removal of special characters in prompts, HTML/script tag stripping, maximum token
+    length enforcement, and blocking of known prompt injection patterns using pattern
+    matching or ML-based detectors like Lakera Guard or Microsoft Azure AI Content
+    Safety'
+Sn_2.3:
+  text: Centralize input validation in a middleware layer or API gateway (e.g., using
+    frameworks like FastAPI middleware or AWS API Gateway request validators) to ensure
+    uniform application across all interfaces
+Sn_3.1:
+  text: 'Implement uncertainty quantification using techniques such as: (1) prediction
+    confidence thresholding, (2) ensemble disagreement metrics, or (3) out-of-distribution
+    detection methods like Mahalanobis distance or anomaly detection models (reference:
+    "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural
+    Networks" by Hendrycks & Gimpel)'
+Sn_3.2:
+  text: 'Implement a fallback policy following the Fail-Safe Principle (IEC 61508
+    Section 7.4) that: (1) returns a low-confidence indicator to users, (2) escalates
+    to human review for critical decisions, or (3) defaults to a conservative safe
+    action defined per use case (e.g., rejecting a transaction rather than approving
+    it under uncertainty)'
+Sn_3.3:
+  text: Create a test suite containing known edge cases and out-of-distribution samples
+    (minimum 100 examples per edge case category), and verify that detection mechanisms
+    achieve minimum 90% recall on these test cases, documenting results in a validation
+    report following ISO/IEC 25010 quality testing standards

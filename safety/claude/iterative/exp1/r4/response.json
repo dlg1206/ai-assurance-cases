@@ -1,0 +1,38 @@
+{
+  "strategy": "Argument by decomposition across safeguard implementation stages",
+  "subgoals": [
+    {
+      "goal": "Training data is filtered to exclude harmful content before model training",
+      "context": [
+        "Training data filtering occurs during the data preparation phase, before any model weights are learned",
+        "Harmful content includes instructions for creating weapons, explosives, poisons, or other materials that could cause physical harm"
+      ]
+    },
+    {
+      "goal": "Safety fine-tuning successfully reduces the model's propensity to generate physically harmful outputs",
+      "context": [
+        "Safety fine-tuning is applied after initial pre-training to align model behavior with safety objectives",
+        "This process uses techniques such as reinforcement learning from human feedback (RLHF) or supervised fine-tuning on safety-relevant examples"
+      ]
+    },
+    {
+      "goal": "Constitutional AI principles are embedded in the model's design to reject harmful requests",
+      "context": [
+        "Constitutional AI refers to training models using a set of principles or rules that guide model behavior",
+        "These principles explicitly prohibit generating content that could facilitate physical harm"
+      ],
+      "justification": [
+        "Constitutional AI provides a principled framework for encoding safety requirements into model behavior rather than relying solely on examples"
+      ]
+    },
+    {
+      "goal": "The combined safeguards demonstrate defense-in-depth against physically harmful outputs",
+      "assumption": [
+        "No single safeguard is perfect; layered defenses provide more robust protection than any individual technique"
+      ],
+      "justification": [
+        "Defense-in-depth is a fundamental security principle that applies multiple independent safeguards to reduce the likelihood of failure"
+      ]
+    }
+  ]
+}
