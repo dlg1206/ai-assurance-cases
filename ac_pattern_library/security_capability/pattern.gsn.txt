@@ -1,0 +1,25 @@
+# written elsewhere in the paper
+Goal: All security capabilities have been acceptably established
+	# 1..*
+	Goal: Security Capability {{Capability}} addressed
+	# decision
+		Goal: Security Capability not established
+		Justification: {{Justification_For_Non-selection_Of_Capability}}
+		# OR
+		Goal: Security Capability {{Capability}} established
+		Context: Asset the {{Capability}} addresses / protects
+			Strategy: Argue all potential threats /vulnerabilities mitigated
+			Justification: {{Policy_For_Determining_Risk_Acceptability_Criteria}}
+				Goal: Threat/vulnerability identification complete
+				Context: {{Identified_Threats/vulnerabilities}}
+					# 1..*
+					Goal: No unacceptable risks present
+					# decision
+						# 1..*
+						Goal: Risk associated with {{Threat/vulnerability_X}} mitigated
+						Context: {{Cause/threat scenario/consequence}}
+							Strategy: Argue over mitigating controls
+							Context: IEC/TR 80001-2-8 Ref Table {{X}}
+								Goal: Control {{X}} to mitigate threat/vulnerability
+						# OR
+						Solution: Threat/ Vulnerability log

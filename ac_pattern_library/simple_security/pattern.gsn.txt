@@ -1,0 +1,46 @@
+Goal: The system is acceptably secure
+# Acceptably Secure
+Context: Acceptably secure for this system is defined in requirements document {{R}}
+	# Software Development Life Cycle (SDLC)
+	Strategy: Address security deficiencies that can be introduced in the different stages of the software development life cycle
+		# Requirements Deficiencies
+		Goal: There are no missing or existing requirements that create security vulnerabilities
+		# Design Deficiencies
+		Goal: There are no errors of design that create security vulnerabilities
+		# Coding Defects
+		Goal: There are no implementation errors that create security vulnerabilities
+			# Prevention / Detection
+			Strategy: Argue considering competency of the workforce and types of defects in the system's code
+				# Programmers Trained
+				Goal: Programmers have been trained in best coding practices that help to ensure that security vulnerabilities are not introduced into code
+				# Coding Practices
+				Context: Description of best coding practices addressed in the training
+					# Coding defects
+					Strategy: Argue over the various classes of coding defects that may introduce security vulnerabilities
+						# 1..*
+						# Coding defect type x
+						Goal: There are no {{Coding_Defect_Type_X}} possibilities in the code
+						# at least 1
+							# Code Review
+							Goal: Code reviews show no potential {{Coding_Defect_Type_X}} conditions
+							# Code Scanned
+							Goal: Application of a static analysis tool shows no {{Coding_Defect_Type_X}} possibilities
+								Goal: The tool detected no {{Coding_Defect_Type_X}} possibilities
+									Solution: Results from running the static analysis tool
+								# 1 of 2
+								# No Warnings
+								Goal: The tool produced no warnings about {{Coding_Defect_Type_X}} possibilities
+									Solution: Results from running the static analysis tool
+								# OR
+								# Warnings OK
+								Goal: All warnings produced by the tool are false alarms; there are no potential {{Coding_Defect_Type_X}} situations
+									# Warning resultant
+									Solution: Evidence showing why each warning of a {{Coding_Defect_Type_X}} possibility was a false alarm
+							# Robustness Testing
+							Goal: The results of testing the code with incorrect input show that all invalid input was rejected or caused no harm
+							# Test Selection Analysis
+							Context: Reference to a justification that the selected tests are sufficiently powerful to demonstrate the absense of {{Coding_Defect_Type_X}} conditions
+								# Test Results
+								Solution: Results of {{Coding_Defect_Type_X}} tests
+		# Operational Deficiencies
+		Goal: Operational procedures guard against security vulnerabilities

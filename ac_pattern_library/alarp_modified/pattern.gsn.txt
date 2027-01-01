@@ -1,0 +1,12 @@
+Goal: Hazards for {{System}} addressed in accordance with ALARP principle.
+	Strategy: Argument by risk reduction/elimination of each hazard
+
+		Goal: No intolerable risks present in the system.
+		Context: Definition of "intolerable"
+			# Choose ONE strategy below
+			Strategy: Argue that risk posed by any remaining hazards is negligible
+			Strategy: Argue that no other risks have been identified
+
+		Goal: Risk from {{Hazard}} has been reduced as low as reasonably practicable
+		# Argue safety with ReSonAte here
+		Context: Assigned severity class is {{Hazard_Severity}}

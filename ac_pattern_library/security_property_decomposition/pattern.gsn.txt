@@ -1,0 +1,17 @@
+# assetProtReq
+Goal: Asset protection requirements are satisfied
+# system
+Context: Description of the {{System}}
+# assetProtReqs
+Assumption: Asset protection requirements are complete, adequate, and consistent
+	# secPropDecomp
+	Strategy: Argue that satisfaction of all security properties of system implies that asset protection requirements are satisfied
+	# secPropDef
+	Context: Definition of security property is provided
+	# secPropSat
+	Justification: The system cannot completely satisfy a security property if a requirement is not satisfied
+		# 1..*
+		# SecPropReq
+		Goal: System satisfies {{Security_Property}} requirements
+		# secPropDesc
+		Context: Description of {{Security_Property}} that system must satisfy

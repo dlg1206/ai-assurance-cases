@@ -1,0 +1,19 @@
+Goal: The assurance case {{FMAC2}} is an extension of the assurance case {{FMAC1}}
+# Formal_Model
+Context: {{M}} consists of the transition relation {{T}}, the state space {{A}}, and the invariant {{Inv}}
+# FMAC1 - assumed typo?
+Context: The assurance case {{FMAC1}} has a formal model {{M1}}
+# FMAC2 - assumed typo?
+Context: The assurance case {{FMAC2}} has a formal model {{M2}}
+	Strategy: Argument by assurance case extension
+	# RET_FUN
+	Context: Retrieve function {{ρ}}
+	# AC2 -> FMAC2?
+	Justification: In addition to the original assumptions {{As1}} of {{FMAC1}}, new assumptions {{As2}} are added to {{FMAC2}}
+	Justification: Any newly identified hazards {{H2}} are assed and justified
+	Justification: In addition to the original guarantees {{Gr1}} of {{FMCA1}}, new guarantees {{Gr2}} are added to {{FMAC2}}
+		Goal: The model {{M2}} satisfies {{Gr2}}
+		Goal: The new guarantees {{Gr2}} strengthen the old guarantees {{Gr1}}
+		Goal: The new assumptions {{As2}} weaken the original assumptions {{As1}}
+		Goal: The model {{M1}} is refined by the model {{M2}}
+		Goal: Additional hazards {{H2}} are mitigated by {{Gr1}} and {{Gr2}}

@@ -1,0 +1,13 @@
+Goal: Formal development of {{System}} model is well-defined
+Context: Formal specification of the system architecture
+Context: Well-defined means that it conforms to the specification and it's without errors
+	Strategy: Argue over correctness, consistency, and conformity of the model
+	Justification: The meaning of a consistent model according to {{Formal_Method}} semantics.
+	Context: {{Formal_Method}}
+		Goal: The model is free from syntax errors
+			Solution: The model is automatically validated using {{Formal_Tool}}
+		Goal: The model is consistent
+			# J2: Justification: The meaning of a consistent model according to {{Formal_Method}} semantics.
+			Solution: Verification results of {{Condition_In_J2}}
+		Goal: The model accurately reflect the intended behavior
+			Solution: Results of formal verification of the model

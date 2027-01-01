@@ -1,0 +1,18 @@
+Goal: Hazards for BlueROV2 addressed in accordance with ALARP principle.
+	Strategy: Argument by risk reduction/elimination of each hazard
+
+		Goal: No intolerable risks present in the system.
+		Context: Definition of "intolerable"
+			# Choose ONE strategy below
+			Strategy: Argue that risk posed by any remaining hazards is negligible
+			Strategy: Argue that no other risks have been identified
+
+		Goal: Risk from Loss of Pipeline hazard has been reduced as low as reasonably practicable
+		Context: Assigned severity class is Minor
+
+		Goal: Risk from Deviation from Area hazard has been reduced as low as reasonably practicable
+		Context: Assigned severity class is Minor
+
+		Goal: Risk from Obstacle Encounter hazard has been reduced as low as reasonably practicable
+		Context: Assigned severity class is Major
+		# Argument continued with resonate/instance.gsn.txt

@@ -1,0 +1,13 @@
+Goal: Formal development of ACAS Xu model is well-defined
+Context: Formal specification of the system architecture
+Context: Well-defined means that it conforms to the specification and it's without errors
+	Strategy: Argue over correctness, consistency, and conformity of the model
+	Justification: A consistent model, according to Alloy semantics, contains at least on core instance.
+	Context: Alloy
+		Goal: The model is free from syntax errors
+			Solution: The model is automatically validated using Alloy Analyzer
+		Goal: The model is consistent
+			# J2: Justification: The meaning of a consistent model according to Alloy Analyzer semantics.
+			Solution: Alloy Analyzer finds a core instance
+		Goal: The model accurately reflect the intended behavior
+			Solution: Results of formal verification of the model

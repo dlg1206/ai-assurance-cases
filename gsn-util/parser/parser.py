@@ -189,7 +189,10 @@ class GSNObjectParser:
 
         :return: Root base goal
         """
-        return self._parse_goal_node(True)
+        root_goal = self._parse_goal_node(True)
+        # ensure no tokens left to parse
+        _validate_token(self._peek(), TokenType.EOF)
+        return root_goal
 
 
 def _validate_token(actual: Token, *expected) -> None:

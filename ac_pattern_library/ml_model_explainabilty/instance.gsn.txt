@@ -1,0 +1,38 @@
+# https://link.springer.com/10.1007/978-3-030-55583-2_30
+
+# Interpretability Claim
+Goal: The ML system is sufficiently interpretable in the intended context
+Context: Dual NN system
+Context: Interpretable = transparency of system logic
+# setting time and audience
+Context: Context: setting - retinal diagnosis pathway; time-alongside diagnosis predictions; audience - retinal/clinicians
+
+	Strategy: Argument based on the essential aspects of interpretability
+	Context: Essential aspects of interoperability: method, context & format
+		# Right Method - the correct information is faithfully being explained
+		Goal: The system structure and segmentation map provide transparency of the system logic and allow clinicians to understand decisions
+		Context: System structure and segmentation map
+			Strategy: Argument over interpretability methods
+				# e.g local/global (i.e the correct thing is being explained)
+				Goal: Interpretability method is right type
+					Goal: The system structure closely resembles the normal decision-process taken by clinicians (first producing the segmentation map then the diagnosis)
+				Goal: Interpretability method is suitably faithful to the system process
+					Goal: The interpretability method is the comprehensible structure of the system and the production of the segmentation map
+
+		# Right Context
+		Goal: Segmentation map produced in the retinal diagnosis pathway
+		Context: Segmentation map
+			# Right Time
+			Goal: Segmentation map is produced alongside diagnosis prediction
+				Goal: Clinicians need an explanation alongside every diagnoses prediction
+			# Right Setting
+			Goal: Explanations are available in the clinical setting
+				Goal: Clearly clinicians need to be able to access these explanations within the clinical setting
+			# Right Audience
+			Goal: Explanations produced for the retinal clinicians
+				Goal: The clinicians need an explanation to understand and trust system predictions
+
+		# Right Format
+		Goal: The format of the interpretation is the transparent system logic, including the segmentation map
+		Context: Segmentation map
+			Goal: The system structure, including production of the segmentation map, closely resembles the normal clinical decision-making process & offers comprehensible insight into system logic

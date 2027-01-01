@@ -1,0 +1,21 @@
+# Assurance Claim Points (ACP) X are points in the argument at which further assurance is required
+# through the provision of a more detailed assurance argument focusing specifically on how
+# confidence can be demonstrated
+# ACP 1 and 2 were out of scope of the paper
+# ACP 3 continued with ml_confidence pattern
+# ACP 4 and 5 continued with data_confidence pattern
+
+# Performance claim
+Goal: {{MLM}} satisfies {{Property}} to {{Required_Level_Of_Performance}} in defined operating environment
+# Operating env
+Context: {{Defined_Operating_Environment}}
+# Benchmark
+Context: {{Benchmark_For_Satisfactory_Performance}
+# Machine Learnt Model
+Context: {{MLM}}
+# Development Data - Can be split into Training and Validation
+Context: Development Data - {{Data_Type_And_Quantity}}
+# Test Data
+Context: Test Data - {{Data_Type_And_Quantity}}
+	# Performance Evidence
+	Solution: {Evidence demonstrating that claim is satisfied}

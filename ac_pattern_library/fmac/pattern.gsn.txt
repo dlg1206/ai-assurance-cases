@@ -1,0 +1,14 @@
+Goal: The model {{M}} is relatively safe and productive
+# Formal_Model
+Context: {{M}} consists of the transition relation {{T}}, the state space {{A}}, and the invariant {{Inv}}
+# Formal methods work with contracts,
+#   assumptions are conditions that must be true before application
+#   guarantees are conditions that will be true after application
+# Assumption
+Context: The assumption is represented by {{As}}
+#  Guarantees
+Context: The guarantees are represented by {{Gr}}
+	Strategy: Argument by model based hazard identification and mitigation
+		Goal: Identified hazards {{H}} are assessed and justified
+		Goal: Identified hazards {{H}} are mitigated by {{Gr}}
+		Goal: All guarantees {{Gr}} are satisfied by the model {{M}} under the assumption {{As}}

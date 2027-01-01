@@ -1,0 +1,16 @@
+# Classification Network claim
+Goal: Classification network achieves or exceeds expert performance with tissue segmentation maps as input
+# Clinical Setting
+Context: Triage in an ophthalmology referral pathway at Moorfields Eye Hospital, with more than 50 common diagnoses
+# Benchmark
+Context: 4 retina specialists with 21, 21, 13 and 12 years of experience and 4 optometrists with 15, 9, 6 and 3 years of experience, with actual diagnosis and referral pathway obtained from clinical records
+# Classification Network
+Context: 3-dimensional version of dense blocks using 3 × 3 × 1 and 1 × 1 × 3 convolutions
+# From Development Data - Training Data
+Context: Training Data - 14884 tissue maps for 7621 patients who were referred with macular pathology symptoms
+# Test Data
+Context: Test Data - 997 tissue maps included (different from training dataset)
+# From Development Data - Training Data
+Context: Validation Data - 993 tissue maps graded by 3 junior graders (disagreement in clinical labels arbitrated by a senior grader)
+	# Performance Evidence
+	Solution: Results on Patient Referral Decisions

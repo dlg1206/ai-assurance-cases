@@ -1,0 +1,35 @@
+Goal: System is acceptably safe
+	Strategy: Argument over GPCA hazards
+	Assumption: GPCA hazards are completely and correctly identified
+	Context: Hazards are GPCA
+		# 1..*
+		Goal: High pump speed is mitigated
+			Strategy: Argument over GPCA safety requirements
+			Assumption: The GPCA hazard can be mitigated by GPCA safety requirements
+			Context: Safety properties are GPCA safety requirements
+				# 1..*
+				Goal: Safety requirement 1.2.3 is satisfied by system design via GPCA system requirements
+				Context: Functional requirements are GPCA system requirements
+					Strategy: Argument the satisfaction of system design by Uppaal tool
+					Context: Tool is Uppaal tool
+						# 1..*
+						Goal: Safety requirement 1.2.3 can be translated to Uppaal query recognized by Uppaal tool
+						Context: Property is Uppaal query
+							Strategy: Argument over Uppaal query derived from GPCA safety requirements
+								# 1..*
+								Goal: Uppaal query 2 is generated
+								Assumption: Uppaal query 2 is equivalent to safety requirement 1.2.3
+									Solution: Uppaal query 2 is stored
+
+						Goal: The state machine of System design can be validated by Uppaal tool
+						Context: Notion is state machine
+							Strategy: Argument over state machine derived from GPCA system requirements
+								Goal: The state machines is generated
+								Assumption: State machine is equivalent to GPCA system requirements
+									Solution: GPCA State machine
+
+						Goal: The state machine can be validated by Uppaal tool against Uppaal queries
+							Strategy: Argument by Uppaal validation result
+							Context: Activity is Uppaal validation
+								Goal: Check the Uppaal validation result
+									Solution: Uppaal validation

@@ -1,0 +1,15 @@
+Goal: The {{To}} satisfies {{Specific_Property}} in {{Intended_Environment}}
+Context: Define to {{To}}
+Context: Define the {{Intended_Environment}}
+Context: Define the {{Specific_Property}}
+	Strategy: Argument over the {{From}} and the development mechanism
+	Justification: Justify this strategy by defining the mechanism that was used to develop {{To}} from {{From}}
+	Context: Define the {{From}}
+		Goal: The {{From}} satisfies {{Part_Of_The_Specific_Property}}
+		Context: Define the {{Part_Of_The_Specific_Property}}
+
+		Goal: The used development mechanism guarantees the consistency between the {{From}} part and the {{To}} part
+		Context: Define the {{Part_Of_The_Specific_Property}}
+
+	Strategy: Argument by validation
+		Goal: The {{To}} is validated against the {{Specific_Property}}

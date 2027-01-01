@@ -1,0 +1,16 @@
+# Segmentation Network claim
+Goal: Segmentation network creates tissue-segmentation maps, with the Area Under ROC Curve (AUC) of 99.21 and 99.93 achieved for the 1st and the 2nd device respectively
+# Clinical Setting
+Context: Triage in an ophthalmology referral pathway at Moorfields Eye Hospital, with more than 50 common diagnoses, considering urgent referral
+# Benchmark
+Context: Manual segmentation by trained ophthalmologists & then reviewed and edited by a senior ophthalmologist with over 10 years of experience
+# Segmentation Network
+Context: 3-dimensional U-Net architecture to translate a raw OCT scan to a tissue-segmentation map
+# From Development Data - Training Data
+Context: Training Data - Scans from two different devices Topcon 3D (877) & Spectralis (152)
+# Test Data
+Context: Test Data - Scans from two different devices Topcon 3D (997) & Spectralis (116)
+# From Development Data - Training Data
+Context: Validation Data - Scans from two different devices Topcon 3D (224) & Spectralis (112)
+	# Performance Evidence
+	Solution: Performance Results
